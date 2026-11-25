@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+    <record id="x_deceased_name_field_sale_order" model="ir.model.fields">
+        <field name="name">x_deceased_name</field>
+        <field name="field_description">Deceased</field>
+        <field name="model_id" ref="sale.model_sale_order"/>
+        <field name="ttype">char</field>
+    </record>
+    <record id="x_deceased_birth_date_field_sale_order" model="ir.model.fields">
+        <field name="name">x_deceased_birth_date</field>
+        <field name="field_description">Date of Birth</field>
+        <field name="model_id" ref="sale.model_sale_order"/>
+        <field name="ttype">date</field>
+    </record>
+    <record id="x_deceased_death_date_field_sale_order" model="ir.model.fields">
+        <field name="name">x_deceased_death_date</field>
+        <field name="field_description">Date of Death</field>
+        <field name="model_id" ref="sale.model_sale_order"/>
+        <field name="ttype">date</field>
+    </record>
+    <record id="x_deceased_death_place_field_sale_order" model="ir.model.fields">
+        <field name="name">x_deceased_death_place</field>
+        <field name="field_description">Place of Death</field>
+        <field name="model_id" ref="sale.model_sale_order"/>
+        <field name="ttype">char</field>
+    </record>
+
+    <record id="x_is_crematorium_field_res_partner" model="ir.model.fields">
+        <field name="name">x_is_crematorium</field>
+        <field name="field_description">Crematorium</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="ttype">boolean</field>
+    </record>
+    <record id="x_crematorium_id_field_sale_order" model="ir.model.fields">
+        <field name="name">x_crematorium_id</field>
+        <field name="field_description">Crematorium</field>
+        <field name="model_id" ref="sale.model_sale_order"/>
+        <field name="ttype">many2one</field>
+        <field name="relation">res.partner</field>
+        <field name="domain">[('x_is_crematorium', '=', True)]</field>
+    </record>
+</odoo>

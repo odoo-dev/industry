@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+    <record id="res_partner_crematorium_westlede" model="res.partner">
+        <field name="name">Crematorium Westlede</field>
+        <field name="is_company" eval="True"/>
+        <field name="city">Lochristi</field>
+        <field name="country_id" ref="base.be"/>
+        <field name="x_is_crematorium" eval="True"/>
+    </record>
+    <record id="res_partner_crematorium_heimolen" model="res.partner">
+        <field name="name">Crematorium Heimolen</field>
+        <field name="is_company" eval="True"/>
+        <field name="city">Sint-Niklaas</field>
+        <field name="country_id" ref="base.be"/>
+        <field name="x_is_crematorium" eval="True"/>
+    </record>
+    <record id="res_partner_crematorium_uccle" model="res.partner">
+        <field name="name">Crématorium d’Uccle</field>
+        <field name="is_company" eval="True"/>
+        <field name="city">Uccle</field>
+        <field name="country_id" ref="base.be"/>
+        <field name="x_is_crematorium" eval="True"/>
+    </record>
+    <record id="res_partner_crematorium_robermont" model="res.partner">
+        <field name="name">Crématorium de Robermont</field>
+        <field name="is_company" eval="True"/>
+        <field name="city">Liège</field>
+        <field name="country_id" ref="base.be"/>
+        <field name="x_is_crematorium" eval="True"/>
+    </record>
+    <record id="res_partner_crematorium_gilly" model="res.partner">
+        <field name="name">Crématorium de Gilly</field>
+        <field name="is_company" eval="True"/>
+        <field name="city">Charleroi</field>
+        <field name="country_id" ref="base.be"/>
+        <field name="x_is_crematorium" eval="True"/>
+    </record>
+</odoo>

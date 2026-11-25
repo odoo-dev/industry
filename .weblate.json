@@ -267,6 +267,11 @@
                 "new_base": "food_trucks/i18n/food_trucks.pot"
             },
             {
+                "name": "funeral_home",
+                "filemask": "funeral_home/i18n/*.po",
+                "new_base": "funeral_home/i18n/funeral_home.pot"
+            },
+            {
                 "name": "furniture_store",
                 "filemask": "furniture_store/i18n/*.po",
                 "new_base": "furniture_store/i18n/furniture_store.pot"
@@ -360,6 +365,11 @@
                 "name": "it_hardware",
                 "filemask": "it_hardware/i18n/*.po",
                 "new_base": "it_hardware/i18n/it_hardware.pot"
+            },
+            {
+                "name": "l10n_be_funeral_home",
+                "filemask": "l10n_be_funeral_home/i18n/*.po",
+                "new_base": "l10n_be_funeral_home/i18n/l10n_be_funeral_home.pot"
             },
             {
                 "name": "library",

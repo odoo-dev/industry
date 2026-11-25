@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+    <record id="field_res_config_settings_x_industry_l10n_be_funeral_home" model="ir.model.fields">
+        <field name="ttype">boolean</field>
+        <field name="field_description">Belgian Localization</field>
+        <field name="name">x_industry_l10n_be_funeral_home</field>
+        <field name="model_id" ref="base_setup.model_res_config_settings"/>
+    </record>
+</odoo>

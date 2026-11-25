@@ -1,0 +1,36 @@
+{
+    'name': 'Funeral Home',
+    'category': 'Services',
+    'depends': [
+        'base_industry_data',
+        'contacts',
+        'sale_management',
+        'web_studio',
+    ],
+    'data': [
+        'data/ir_module_module_dependency.xml',
+        'data/ir_model_fields.xml',
+        'data/ir_ui_view.xml',
+        'data/res_config_settings.xml',
+        'data/res_config_settings_views.xml',
+        'data/product_template.xml',
+        'data/knowledge_article.xml',
+        'data/knowledge_article_favorite.xml',
+        'data/mail_message.xml',
+    ],
+    'demo': [
+        'demo/res_company.xml',
+        'demo/res_partner.xml',
+        'demo/sale_order.xml',
+    ],
+    'license': 'OEEL-1',
+    'author': 'Odoo S.A.',
+    'cloc_exclude': [
+        'data/ir_module_module_dependency.xml',
+        'data/knowledge_article.xml',
+    ],
+    'application': True,
+    'images': ['images/main.png'],
+    'url': 'https://www.odoo.com/trial?industry&selected_app=funeral_home',
+    'website': 'https://www.odoo.com/all-industries',
+}

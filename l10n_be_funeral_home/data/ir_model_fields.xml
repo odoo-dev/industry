@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+    <record id="x_funeral_region_field_res_company" model="ir.model.fields">
+        <field name="name">x_funeral_region</field>
+        <field name="field_description">Region</field>
+        <field name="help">Set from the company zip code, can be changed manually.</field>
+        <field name="model_id" ref="base.model_res_company"/>
+        <field name="ttype">selection</field>
+        <field name="selection">[('flanders', 'Flanders'), ('wallonia', 'Wallonia'), ('brussels', 'Brussels-Capital')]</field>
+        <field name="readonly" eval="False"/>
+        <field name="depends">country_id, zip</field>
+        <field name="compute"><![CDATA[
+for company in self:
+    zip_code = (company.zip or '').strip()
+    if company.country_code == 'BE' and len(zip_code) == 4 and zip_code.isdigit():
+        code = int(zip_code)
+        if code < 1300:
+            company['x_funeral_region'] = 'brussels'
+        elif code < 1500 or 4000 <= code < 8000:
+            company['x_funeral_region'] = 'wallonia'
+        else:
+            company['x_funeral_region'] = 'flanders'
+]]></field>
+    </record>
+</odoo>

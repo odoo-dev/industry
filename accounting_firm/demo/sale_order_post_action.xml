@@ -1,6 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <odoo>
-    <data noupdate="1">
+    <!-- industry_refs are used by the base automations of demo/ir_actions_server.xml, triggered by the writes below -->
+    <data noupdate="1" context="{'industry_refs': {
+        'stage_1': ref('accounting_firm.project_task_type_1'),
+        'stage_2': ref('accounting_firm.project_task_type_2'),
+        'stage_3': ref('accounting_firm.project_task_type_3'),
+        'sale_orders': [ref('accounting_firm.sale_order_1'), ref('accounting_firm.sale_order_2')],
+        'user_admin': ref('base.user_admin'),
+        'activity_type_inbox': ref('documents.mail_documents_activity_data_Inbox'),
+        'product_monthly': [
+            ref('accounting_firm.product_product_12'),
+            ref('accounting_firm.product_product_13'),
+            ref('accounting_firm.product_product_7'),
+            ref('accounting_firm.product_product_10'),
+        ],
+        'product_quarterly': [
+            ref('accounting_firm.product_product_5'),
+            ref('accounting_firm.product_product_14'),
+        ],
+        'product_yearly': [
+            ref('accounting_firm.product_product_4'),
+            ref('accounting_firm.product_product_15'),
+            ref('accounting_firm.product_product_8'),
+            ref('accounting_firm.product_product_3'),
+            ref('accounting_firm.product_product_9'),
+        ],
+        'product_ubo': ref('accounting_firm.product_product_6'),
+    }}">
         <function model="project.project" name="write">
             <value model="project.project" eval="obj().search([('reinvoiced_sale_order_id', 'in', [ref('accounting_firm.sale_order_1'), ref('accounting_firm.sale_order_2')])]).ids" />
             <value eval="{

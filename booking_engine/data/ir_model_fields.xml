@@ -724,14 +724,21 @@ for record in self:
         <field name="relation">project.task.type</field>
         <field name="related">x_ongoing_task_id.stage_id</field>
     </record>
+    <record id="x_house_keeping_code_field_project_task_type" model="ir.model.fields">
+        <field name="ttype">char</field>
+        <field name="field_description">House Keeping Code</field>
+        <field name="model_id" ref="project.model_project_task_type"/>
+        <field name="name">x_house_keeping_code</field>
+        <field name="copied" eval="False"/>
+    </record>
     <record id="x_is_in_stage_clean_field_resource_resource" model="ir.model.fields">
         <field name="name">x_is_in_stage_clean</field>
         <field name="ttype">boolean</field>
         <field name="field_description">Is In House Keeping Stage Clean</field>
         <field name="model_id" ref="resource.model_resource_resource" />
-        <field name="depends">x_house_keeping_stage_id</field>
+        <field name="depends">x_house_keeping_stage_id.x_house_keeping_code</field>
         <field name="compute"><![CDATA[
-for record in self: record['x_is_in_stage_clean'] = record.x_house_keeping_stage_id and record.x_house_keeping_stage_id == record.env.ref('booking_engine.project_task_type_17', raise_if_not_found=False)
+for record in self: record['x_is_in_stage_clean'] = record.x_house_keeping_stage_id.x_house_keeping_code == 'clean'
 ]]></field>
     </record>
     <record id="x_resource_employee_id_field__resource_resource" model="ir.model.fields">

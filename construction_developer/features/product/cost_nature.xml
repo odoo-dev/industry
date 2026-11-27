@@ -41,7 +41,7 @@
         <field name="depends">categ_id,uom_id</field>
         <field name="compute"><![CDATA[
 for record in self:
-    record['x_uom_matches_category'] = record.categ_id.x_cost_nature not in ['equipment', 'labour'] or (record.uom_id and record.uom_id._has_common_reference(self.env.ref('uom.product_uom_hour')))
+    record['x_uom_matches_category'] = record.categ_id.x_cost_nature not in ['equipment', 'labour'] or (record.uom_id and record.uom_id._has_common_reference(self.env.company.project_time_mode_id))
 ]]></field>
     </record>
 

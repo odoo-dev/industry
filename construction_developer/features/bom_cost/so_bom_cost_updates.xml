@@ -109,7 +109,7 @@ for so in self: so['x_any_sol_bom'] = any(line.x_bom_id for line in so.order_lin
         <field name="code">
 for sol in record.order_line: sol['x_different_bom_cost'] = sol.currency_id.compare_amounts(sol.x_bom_id.x_bom_cost, sol.purchase_price) if sol.x_bom_id else False
 
-action = env.ref('construction_developer.window_action_view_sale_order_line_bom_list').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'construction_developer_sol_bom_costs')], limit=1)._get_action_dict()
 action['domain'] = [('x_bom_id', '!=', False), ('id', 'in', record.order_line.ids)]
 </field>
     </record>
@@ -124,5 +124,6 @@ action['domain'] = [('x_bom_id', '!=', False), ('id', 'in', record.order_line.id
         <field name="context">{'search_default_to_update': True}</field>
         <field name="view_mode">list</field>
         <field name="target">new</field>
+        <field name="path">construction_developer_sol_bom_costs</field>
     </record>
 </odoo>

@@ -7,9 +7,10 @@
     <field name="name">x_show_invoice_button</field>
     <field name="depends">invoice_count,order_line,order_line.tax_ids,state</field>
     <field name="compute"><![CDATA[
-if tax_ref := self.env.ref('electronic_refurbishment.account_tax_2', raise_if_not_found=False):
+# margin scheme purchase tax(es)
+if tax_ref := self.env['account.tax'].search([('type_tax_use', '=', 'purchase'), ('amount_type', '=', 'group'), ('tax_scope', '=', 'consu'), ('include_base_amount', '=', True)]):
     for record in self:
-        record['x_show_invoice_button'] = (record.invoice_count == 0) and (record.state =='purchase') and (tax_ref in record.order_line.tax_ids) 
+        record['x_show_invoice_button'] = (record.invoice_count == 0) and (record.state =='purchase') and bool(tax_ref & record.order_line.tax_ids) 
     ]]></field>
     <field name="store" eval="False"/>
   </record>

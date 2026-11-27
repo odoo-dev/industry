@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-website = env.ref('wine_merchant.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website_sale.carousel_product_indicators_left',
@@ -36,10 +37,17 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 MARK = '__EXPORT_FILTER_XMLID__'
 
@@ -49,10 +57,7 @@ def resolve_markers(content):
         start = new_content.index(MARK)
         end = new_content.index(MARK, start + len(MARK)) + len(MARK)
         xmlid = new_content[start + len(MARK):end - len(MARK)]
-        try:
-            resolved = str(env.ref(xmlid).id)
-        except ValueError:
-            resolved = '0'
+        resolved = str(refs['filters'].get(xmlid) or 0)
         new_content = new_content[:start] + resolved + new_content[end:]
     return new_content
 
@@ -89,6 +94,28 @@ Menu.create({
 })
         ]]></field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'filters': {
+                      'website_sale.dynamic_filter_category_list': ref('website_sale.dynamic_filter_category_list', raise_if_not_found=False),
+                      'website_sale.dynamic_filter_latest_sold_products': ref('website_sale.dynamic_filter_latest_sold_products', raise_if_not_found=False),
+                      'website_sale.dynamic_filter_newest_arrivals': ref('website_sale.dynamic_filter_newest_arrivals', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_1': ref('wine_merchant.product_public_category_1', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_10': ref('wine_merchant.product_public_category_10', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_11': ref('wine_merchant.product_public_category_11', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_12': ref('wine_merchant.product_public_category_12', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_13': ref('wine_merchant.product_public_category_13', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_2': ref('wine_merchant.product_public_category_2', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_3': ref('wine_merchant.product_public_category_3', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_4': ref('wine_merchant.product_public_category_4', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_5': ref('wine_merchant.product_public_category_5', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_6': ref('wine_merchant.product_public_category_6', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_7': ref('wine_merchant.product_public_category_7', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_8': ref('wine_merchant.product_public_category_8', raise_if_not_found=False),
+                      'wine_merchant.product_public_category_9': ref('wine_merchant.product_public_category_9', raise_if_not_found=False),
+                      'wine_merchant.product_tag_1': ref('wine_merchant.product_tag_1', raise_if_not_found=False),
+                  },
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

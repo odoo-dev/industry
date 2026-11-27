@@ -11,10 +11,12 @@
     </record>
     <record id="uninstall_hook_action_server" model="ir.actions.server">
         <field name="code"><![CDATA[
-if sale_product_template_action := env.ref('sale.product_template_action', raise_if_not_found=False):
+# restore sale.product_template_action
+if sale_product_template_action := env['ir.actions.act_window'].sudo().search([('path', '=', 'products')], limit=1):
     sale_product_template_action['domain'] = '[("sale_ok", "=", True)]'
 
-if crm_lead_action_pipeline := env.ref('crm.crm_lead_action_pipeline', raise_if_not_found=False):
+# restore crm.crm_lead_action_pipeline
+if crm_lead_action_pipeline := env['ir.actions.act_window'].sudo().search([('path', '=', 'crm')], limit=1):
     crm_lead_action_pipeline['domain'] = False
     ]]></field>
         <field name="model_id" ref="base.model_ir_module_module"/>

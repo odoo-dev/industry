@@ -9,7 +9,7 @@
         <field name="model_id" ref="sale.model_sale_order"/>
         <field name="state">code</field>
         <field name="code">
-action = env.ref('construction_developer.action_show_wbs').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'construction_developer_wbs')], limit=1)._get_action_dict()
 recs = env['sale.order'].browse(so_ids) if (so_ids := env.context.get('project_so_ids', False)) else record
 action.update({'domain': [('location_src_id', 'in', recs.partner_shipping_id.x_ws_location_id.ids), ('sale_line_id.order_id', 'in', recs.ids)]})
 </field>
@@ -46,6 +46,7 @@ action.update({'domain': [('location_src_id', 'in', recs.partner_shipping_id.x_w
 
     <record model="ir.actions.act_window" id="action_show_wbs">
         <field name="name">Work Breakdown Structure</field>
+        <field name="path">construction_developer_wbs</field>
         <field name="res_model">mrp.production</field>
         <field name="context">{}</field>
         <field name="view_mode">gantt,list,form</field>

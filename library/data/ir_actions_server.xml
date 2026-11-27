@@ -44,7 +44,7 @@ for picking in records:
 env["stock.quant"].create([{
     "product_id": variant.id,
     "inventory_quantity": 1.0,
-    "location_id": env.ref("stock.stock_location_stock").id,
+    "location_id": env["stock.warehouse"].search([("company_id", "=", env.company.id)], limit=1).lot_stock_id.id,
 } for variant in records]).action_apply_inventory()
 ]]></field>
         <field name="model_id" ref="product.model_product_product"/>

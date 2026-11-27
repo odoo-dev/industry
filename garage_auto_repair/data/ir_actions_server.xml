@@ -10,7 +10,7 @@ if record.x_appointment_type_id:
         "type": "ir.actions.act_window",
         "res_model": "calendar.event",
         "view_mode": "gantt",
-        "view_id": env.ref("appointment.calendar_event_view_gantt_booking_resource").id,
+        "view_id": env['ir.ui.view'].sudo().search([("model", "=", "calendar.event"), ("type", "=", "gantt"), ("mode", "=", "primary"), ("name", "=", "calendar.event.view.gantt.booking.resource")], limit=1).id,
         "context": {
             "default_appointment_type_id": record.x_appointment_type_id.id,
             "default_name": record.x_appointment_type_id.name,
@@ -137,7 +137,8 @@ for task in records:
         reschedule_url = "%s/calendar/view/%s?partner_id=%s" % (ap.get_base_url(), event.access_token, task.partner_id.id)
         task.write({'x_accept_url': accept_url, 'x_reschedule_url': reschedule_url, 'x_appointment_date': event.start})
     # Send appointment booking email
-    env.ref('garage_auto_repair.mail_template_task_appointment_booking').send_mail(task.id)
+    template = env['mail.template'].with_context(lang='en_US').search([('model', '=', 'project.task'), ('name', '=', 'Appointment Booking')], limit=1)
+    template.with_env(env).send_mail(task.id)
     ]]></field>
     </record>
     <record id="accept_appointment" model="ir.actions.server">

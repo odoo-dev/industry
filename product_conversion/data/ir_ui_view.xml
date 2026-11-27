@@ -17,6 +17,7 @@
         <field name="res_model">x_convert_product_wizard</field>
         <field name="view_mode">form</field>
         <field name="target">new</field>
+        <field name="path">product_conversion_convert_product</field>
     </record>
     <record id="view_picking_form_inherit_product_conversion" model="ir.ui.view">
         <field name="name">view.picking.form.inherit.product.conversion</field>

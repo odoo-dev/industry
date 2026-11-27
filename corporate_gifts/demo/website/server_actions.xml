@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-website = env.ref('corporate_gifts.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website_sale.cta_separator',
@@ -39,14 +40,22 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 
 def category_url(xmlid):
-    return env.ref(xmlid).website_url
+    category = env['product.public.category'].browse(refs['categories'].get(xmlid))
+    return category.website_url if category else '0'
 
 
 menus = env['website.menu']
@@ -73,7 +82,7 @@ for name, url, sequence in [
         })
 
 def record_id(xmlid):
-    return str(env.ref(xmlid).id)
+    return str(refs['filters'].get(xmlid) or 0)
 
 
 # Views and the mega menu reference records by database id or by url:
@@ -104,11 +113,30 @@ for view in env['ir.ui.view'].sudo().search([('website_id', '=', website.id)]):
     if new_arch != arch:
         view.write({'arch_db': new_arch})
 
-mega_menu = env.ref('corporate_gifts.website_menu_apparel')
+mega_menu = env['website.menu'].browse(refs['mega_menu'])
 mega_menu.write({'mega_menu_content': resolve_marks(str(mega_menu.mega_menu_content))})
 ]]>
         </field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'mega_menu': ref('website_menu_apparel'),
+                  'categories': {
+                      'corporate_gifts.product_public_category_1': ref('corporate_gifts.product_public_category_1'),
+                      'corporate_gifts.product_public_category_2': ref('corporate_gifts.product_public_category_2', raise_if_not_found=False),
+                      'corporate_gifts.product_public_category_3': ref('corporate_gifts.product_public_category_3', raise_if_not_found=False),
+                      'corporate_gifts.product_public_category_5': ref('corporate_gifts.product_public_category_5', raise_if_not_found=False),
+                      'corporate_gifts.product_public_category_6': ref('corporate_gifts.product_public_category_6'),
+                  },
+                  'filters': {
+                      'corporate_gifts.product_public_category_1': ref('corporate_gifts.product_public_category_1', raise_if_not_found=False),
+                      'corporate_gifts.product_public_category_2': ref('corporate_gifts.product_public_category_2', raise_if_not_found=False),
+                      'corporate_gifts.product_public_category_6': ref('corporate_gifts.product_public_category_6', raise_if_not_found=False),
+                      'website_sale.dynamic_filter_all_products': ref('website_sale.dynamic_filter_all_products', raise_if_not_found=False),
+                      'website_sale.dynamic_filter_category_list': ref('website_sale.dynamic_filter_category_list', raise_if_not_found=False),
+                      'website_sale.dynamic_filter_newest_arrivals': ref('website_sale.dynamic_filter_newest_arrivals', raise_if_not_found=False),
+                  },
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

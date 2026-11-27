@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code">
-website = env.ref('pet_groomer.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website.header_search_box',
@@ -22,10 +23,17 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 menus = env['website.menu']
 base_domain = [('website_id', '=', website.id)]
@@ -44,7 +52,7 @@ if not menus.search(base_domain + [('url', '=', '/contactus')]):
     menus.create({
         'name': 'Contact us',
         'url': '/contactus',
-        'page_id': env.ref('pet_groomer.page_contactus').id,
+        'page_id': refs['contactus_page'],
         'sequence': 20,
         'website_id': website.id,
         'parent_id': top_menu.id if top_menu else False,
@@ -52,6 +60,10 @@ if not menus.search(base_domain + [('url', '=', '/contactus')]):
         </field>
     </record>
 
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'contactus_page': ref('page_contactus'),
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

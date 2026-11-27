@@ -17,10 +17,11 @@ for so_line in records:
 if env['stock.lot'].search_count([('name', '=', record.x_serial_number),('product_id', '=', record.x_product_id.id)], limit=1):
     raise UserError('This serial number already exists for this product. Make sure to introduce a unique serial number.')
 lot = env['stock.lot'].create({'name': record.x_serial_number, 'product_id': record.x_product_id.id, })
+customer_location, supplier_location = env['stock.warehouse']._get_partner_locations()
 picking = env['stock.picking'].create({'partner_id': record.x_partner_id.id,
-    'picking_type_id': env.ref('stock.picking_type_out').id,
-    'location_id': env.ref('stock.stock_location_suppliers').id,
-    'location_dest_id': env.ref('stock.stock_location_customers').id,
+    'picking_type_id': env['stock.warehouse'].search([('company_id', '=', env.company.id)], limit=1).out_type_id.id,
+    'location_id': supplier_location.id,
+    'location_dest_id': customer_location.id,
     'scheduled_date': record.x_delivery_date,
 })
 env['stock.move.line'].create({'picking_id': picking.id, 'lot_id': lot.id, 'product_id': record.x_product_id.id, 'quantity': 1, })

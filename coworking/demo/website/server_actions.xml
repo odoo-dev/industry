@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code">
-website = env.ref('coworking.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website.header_search_box',
@@ -32,10 +33,17 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 menus = env['website.menu']
 base_domain = [('website_id', '=', website.id)]
@@ -72,37 +80,31 @@ for view in env['ir.ui.view'].sudo().search([('website_id', '=', website.id)]):
         start = new_arch.index(MARK)
         end = new_arch.index(MARK, start + len(MARK)) + len(MARK)
         xmlid = new_arch[start + len(MARK):end - len(MARK)]
-        try:
-            resolved = str(env.ref(xmlid).id)
-        except ValueError:
-            resolved = '0'
+        resolved = str(refs['filters'].get(xmlid) or 0)
         new_arch = new_arch[:start] + resolved + new_arch[end:]
     view.write({'arch_db': new_arch})
 
 # The builder exports hrefs containing database ids (/shop/day-pass-3,
 # /appointment/2). Those ids differ on every install, so the pages ship with
 # *tokens* instead and we swap in the real website_url here.
+# The record ids come from industry_refs['tokens'], keyed by token.
 tokens = {
-    '*day_pass_product*': 'coworking.product_product_3',
-    '*flex_product*': 'coworking.product_product_5',
-    '*resident_product*': 'coworking.product_product_6',
-    '*desk_appointment*': 'coworking.appointment_type_1',   # Shared desk
-    '*tour_appointment*': 'coworking.appointment_type_2',   # Free tour
-    '*room_appointment*': 'coworking.appointment_type_3',   # Meeting Room
+    '*day_pass_product*': 'product.product',
+    '*flex_product*': 'product.product',
+    '*resident_product*': 'product.product',
+    '*desk_appointment*': 'appointment.type',   # Shared desk
+    '*tour_appointment*': 'appointment.type',   # Free tour
+    '*room_appointment*': 'appointment.type',   # Meeting Room
 }
 urls = {}
-for token, xml_id in tokens.items():
-    record = env.ref(xml_id, raise_if_not_found=False)
+for token, model in tokens.items():
+    record = env[model].browse(refs['tokens'].get(token))
     if record and record.website_url:
         urls[token] = record.website_url
 
-views = [
-    'coworking.view_page_home',
-    'coworking.view_page_membership',
-    'coworking.header_call_to_action',
-]
-for xml_id in views:
-    view = env.ref(xml_id, raise_if_not_found=False)
+# view_page_home, view_page_membership, header_call_to_action
+views = env['ir.ui.view'].browse([view_id for view_id in refs['views'] if view_id])
+for view in views:
     if not view:
         continue
     arch = view.arch
@@ -113,6 +115,25 @@ for xml_id in views:
         </field>
     </record>
 
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'tokens': {
+                      '*day_pass_product*': ref('product_product_3', raise_if_not_found=False),
+                      '*flex_product*': ref('product_product_5', raise_if_not_found=False),
+                      '*resident_product*': ref('product_product_6', raise_if_not_found=False),
+                      '*desk_appointment*': ref('appointment_type_1', raise_if_not_found=False),
+                      '*tour_appointment*': ref('appointment_type_2', raise_if_not_found=False),
+                      '*room_appointment*': ref('appointment_type_3', raise_if_not_found=False),
+                  },
+                  'views': [
+                      ref('view_page_home', raise_if_not_found=False),
+                      ref('view_page_membership', raise_if_not_found=False),
+                      ref('header_call_to_action', raise_if_not_found=False),
+                  ],
+                  'filters': {
+                      'website_event.website_snippet_filter_event_list': ref('website_event.website_snippet_filter_event_list', raise_if_not_found=False),
+                  },
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

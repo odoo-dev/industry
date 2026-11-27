@@ -21,7 +21,7 @@ for picking in records:
         env['mail.activity'].create([{
             'res_model_id': env['ir.model']._get_id('stock.picking'),
             'res_id': picking.id,
-            'activity_type_id': env.ref('mail.mail_activity_data_todo').id,
+            'activity_type_id': env['mail.activity']._default_activity_type_for_model('stock.picking').id,
             'summary': 'Return',
             'date_deadline': picking.sale_id.x_auto_post_until,
         }])

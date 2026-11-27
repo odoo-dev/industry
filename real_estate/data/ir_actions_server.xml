@@ -33,8 +33,11 @@ for rec in records:
         raise UserError("Missing signer: Customer or Owner is not set.")
     if not (offer_template := rec.env['sign.template'].search([('x_is_offer', '=', True)], limit=1)):
         raise UserError("No offer template found. Please configure a sign template with 'Is Offer' checked.")
+    # signer roles of the offer template, in signing order (same ordering as sign's own server actions)
+    if len(roles := offer_template.sign_item_ids.responsible_id.sorted(lambda r: (r.sequence, r.id))) < 2:
+        raise UserError("The offer template must have two signer roles: the customer first, then the owner.")
 
-    action = rec.env['ir.actions.act_window']._for_xml_id('sign.action_sign_send_request')
+    action = offer_template.open_sign_send_dialog()
     action['context'] = {
         'default_template_id': offer_template.id,
         "active_id": rec.id,
@@ -43,8 +46,8 @@ for rec in records:
         'default_set_sign_order': True,
         'default_property': rec.x_interested_in_id,
         'default_signer_ids': [
-            (0, 0, {'partner_id': rec.partner_id.id, 'role_id': env.ref('real_estate.sign_item_role_9').id}),
-            (0, 0, {'partner_id': rec.x_interested_in_id.x_owner_id.id, 'role_id': env.ref('real_estate.sign_item_role_10').id}),
+            (0, 0, {'partner_id': rec.partner_id.id, 'role_id': roles[0].id}),
+            (0, 0, {'partner_id': rec.x_interested_in_id.x_owner_id.id, 'role_id': roles[1].id}),
         ],
         "default_reference_doc": f"crm.lead,{rec.id}",
     }

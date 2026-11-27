@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-website = env.ref('members_club.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website_blog.opt_blog_cover_post',
@@ -41,14 +42,23 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 
 def record_url(xmlid):
-    return env.ref(xmlid).website_url
+    model, res_id = refs['slugs'].get(xmlid) or ('website', False)
+    record = env[model].browse(res_id)
+    return record.website_url if record else '0'
 
 
 menus = env['website.menu']
@@ -79,7 +89,7 @@ for name, url, sequence in [
         })
 
 def record_id(xmlid):
-    return str(env.ref(xmlid).id)
+    return str(refs['ids'].get(xmlid) or 0)
 
 
 # Views reference records by database id or by url: replace the exported
@@ -113,6 +123,20 @@ for view in env['ir.ui.view'].sudo().search([('website_id', '=', website.id)]):
 ]]>
         </field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'slugs': {
+                      'members_club.blog_blog_1': ('blog.blog', ref('members_club.blog_blog_1')),
+                      'members_club.product_template_4': ('product.template', ref('members_club.product_template_4', raise_if_not_found=False)),
+                      'members_club.product_template_5': ('product.template', ref('members_club.product_template_5', raise_if_not_found=False)),
+                      'members_club.product_template_6': ('product.template', ref('members_club.product_template_6', raise_if_not_found=False)),
+                  },
+                  'ids': {
+                      'mass_mailing.mailing_list_data': ref('mass_mailing.mailing_list_data', raise_if_not_found=False),
+                      'members_club.event_event_1': ref('members_club.event_event_1', raise_if_not_found=False),
+                      'website_blog.dynamic_filter_latest_blog_posts': ref('website_blog.dynamic_filter_latest_blog_posts', raise_if_not_found=False),
+                  },
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

@@ -41,12 +41,14 @@
         <field name="res_model">res.partner</field>
         <field name="view_mode">form</field>
         <field name="context">{'create': False}</field>
+        <field name="path">condominium_company_partner</field>
     </record>
     <record id="split_act_window" model="ir.actions.act_window">
         <field name="name">Split</field>
         <field name="res_model">x_split_analytic_items_wizard</field>
         <field name="view_mode">form</field>
         <field name="target">new</field>
+        <field name="path">condominium_split_analytic_items</field>
     </record>
     <record id="properties_act_window_account" model="ir.actions.act_window">
         <field name="name">Accounts</field>

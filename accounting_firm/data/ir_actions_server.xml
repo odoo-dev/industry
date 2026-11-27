@@ -16,10 +16,12 @@ action = {
         <field name="model_id" ref="base.model_res_partner"/>
         <field name="state">code</field>
         <field name="name">Request Identity Document</field>
+        <field name="path">accounting_firm-request-identity-document</field>
         <field name="binding_model_id" ref="base.model_res_partner"/>
         <field name="binding_view_types">form,list</field>
         <field name="code"><![CDATA[
-folder = env.ref('documents.document_inbox_folder')
+folder = env['documents.document'].search([('type', '=', 'folder'), ('alias_name', '=', 'inbox')], limit=1)
+folder.ensure_one()
 req_docs = env['documents.request_wizard'].create([{
     "folder_id": folder.id,
     "res_id": partner.id,
@@ -35,17 +37,19 @@ req_docs = env['documents.request_wizard'].create([{
 if len(req_docs) == 1 and not env.context.get('from_cron'):
     action = {'type': 'ir.actions.act_window', 'res_model': 'documents.request_wizard', 'view_mode': 'form', 'res_id': req_docs.id, 'target': 'new'}
 else:
-    env.ref('accounting_firm.server_action_request_document_with_chatter_message').with_context(active_model='documents.request_wizard', active_ids=req_docs.ids).run()
+    env['ir.actions.server'].sudo().search([('path', '=', 'accounting_firm-request-document-chatter')], limit=1).with_env(env).with_context(active_model='documents.request_wizard', active_ids=req_docs.ids).run()
 ]]></field>
     </record>
     <record id="server_action_request_document_with_chatter_message" model="ir.actions.server">
         <field name="model_id" ref="documents.model_documents_request_wizard"/>
         <field name="state">code</field>
         <field name="name">Request Document with Chatter Message</field>
+        <field name="path">accounting_firm-request-document-chatter</field>
         <field name="code"><![CDATA[
+tag = env['documents.tag'].with_context(lang='en_US').search([('name', '=', 'Identity Document')], limit=1)
 for record in records:
     doc = record.request_document()
-    doc.write({'x_is_identity_document_request': True, 'tag_ids': [(4, (env.ref('accounting_firm.documents_tag_1') or env['documents.tag']).id)]})
+    doc.write({'x_is_identity_document_request': True, 'tag_ids': [(4, tag.id)]})
     record.partner_id.message_post(body="Document request has been sent")
 ]]></field>
     </record>

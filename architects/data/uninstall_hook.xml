@@ -11,7 +11,8 @@
     </record>
     <record id="uninstall_hook_action_server" model="ir.actions.server">
         <field name="code"><![CDATA[
-if contacts_action_contacts := env.ref('contacts.action_contacts', raise_if_not_found=False):
+# restore contacts.action_contacts
+if contacts_action_contacts := env['ir.actions.act_window'].sudo().search([('path', '=', 'contacts')], limit=1):
     contacts_action_contacts['context'] = {'default_is_company': True}
     ]]></field>
         <field name="model_id" ref="base.model_ir_module_module"/>

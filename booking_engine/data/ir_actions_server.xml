@@ -23,6 +23,7 @@ if (total := line_sum * record.x_sale_order_id.x_nights if from_so else record.x
         <field name="res_model">x_city_tax</field>
         <field name="view_mode">form</field>
         <field name="target">new</field>
+        <field name="path">booking_engine_city_tax</field>
     </record>
     <record id="industry_limit_slot_resources" model="ir.actions.server">
         <field name="model_id" ref="planning.model_planning_slot"/>
@@ -42,7 +43,7 @@ for slot in records:
         <field name="code"><![CDATA[
 record.apply()
 if record.order_id.rental_status == "returned" and any(line.product_id.x_has_city_tax for line in record.order_id.order_line):
-    action = record.env['ir.actions.act_window']._for_xml_id('booking_engine.open_x_city_tax_action')
+    action = record.env['ir.actions.act_window'].sudo().search([('path', '=', 'booking_engine_city_tax')], limit=1)._get_action_dict()
     action['context'] = {'search_default_x_sale_order_id': record.order_id.id, 'default_x_sale_order_id': record.order_id.id}
 ]]></field>
     </record>
@@ -97,7 +98,7 @@ for slot in records.order_line.planning_slot_ids:
     <record id="server_action_set_task_ready_if_no_approvers" model="ir.actions.server">
         <field name="name">HouseKeeping: Set task ready if no approvers required after cleaning</field>
         <field name="code"><![CDATA[
-if not env['ir.config_parameter'].get_bool('booking_engine.x_approvers_setting', False) and (stage := env.ref('booking_engine.project_task_type_18', raise_if_not_found=False)):
+if not env['ir.config_parameter'].get_bool('booking_engine.x_approvers_setting', False) and (stage := env['project.task.type'].search([('x_house_keeping_code', '=', 'ready')], limit=1)):
     record.write({'stage_id': stage.id, 'state': '1_done'})
 ]]></field>
         <field name="model_id" ref="project.model_project_task"/>
@@ -156,11 +157,12 @@ if (project := env['project.project'].search([('x_is_house_keeping_project', '='
         })
     env['project.task'].create(newtasks)
     if env['ir.config_parameter'].get_bool('booking_engine.x_automated_assignment_setting', False):
-        env.ref('booking_engine.server_action_assign_house_keeping_tasks').run()
+        env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_assign_house_keeping_tasks')], limit=1).with_env(env).run()
 ]]></field>
     </record>
     <record id="server_action_assign_house_keeping_tasks" model="ir.actions.server">
         <field name="name">HouseKeeping: Task assignment action</field>
+        <field name="path">booking_engine_assign_house_keeping_tasks</field>
         <field name="model_id" ref="project.model_project_task"/>
         <field name="state">code</field>
         <field name="usage">ir_cron</field>
@@ -187,6 +189,7 @@ if (tasks := records.filtered(lambda e: not e.x_employee_id) if records else env
     -->
     <record id="server_action_update_availabilities" model="ir.actions.server">
         <field name="name">Booking Engine: Update Availabilities</field>
+        <field name="path">booking_engine_update_availabilities</field>
         <field name="model_id" ref="x_model_availability"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
@@ -255,6 +258,7 @@ if (records := env['x_availability'].search([('x_to_recompute', '=', True)])):
 
     <record id="server_action_create_500_days_availability" model="ir.actions.server">
         <field name="name">Booking Engine: Update and create Availabilities</field>
+        <field name="path">booking_engine_create_500_days_availability</field>
         <field name="model_id" ref="x_model_availability"/>
         <field name="state">code</field>
         <field name="usage">ir_cron</field>
@@ -290,12 +294,13 @@ if (offers := env['product.template'].search([('x_is_a_room_offer', '=', True)])
     # Recompute all availabilities (that are not archived) to make sure we have the correct information
     env['x_availability'].search([('x_date', '>=', today)]).write({'x_to_recompute': True})
 
-env.ref('booking_engine.server_action_update_availabilities').run()
+env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_update_availabilities')], limit=1).with_env(env).run()
 ]]></field>
     </record>
 
     <record id="server_action_helper_compute_new_avails_to_recompute" model="ir.actions.server">
         <field name="name">Booking Engine: Availability Helper - Compute New Availabilities M2M</field>
+        <field name="path">booking_engine_compute_new_avails_to_recompute</field>
         <field name="model_id" ref="base.model_ir_actions_server"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
@@ -358,7 +363,7 @@ for rec in records.filtered(lambda r: r.id in dates):
 
 new_avails_to_recompute.write({'x_to_recompute': True})
 
-env.ref('booking_engine.server_action_update_availabilities').run()
+env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_update_availabilities')], limit=1).with_env(env).run()
 ]]></field>
     </record>
 
@@ -384,7 +389,7 @@ env.ref('booking_engine.server_action_update_availabilities').run()
 records.x_availability_ids.write({'x_to_recompute': True})
 
 # Use the cron so that the current records (to delete) aren't taken into account for the recomputation
-env.ref('booking_engine.ir_cron_create_500_days_availability')._trigger()
+env['ir.cron'].sudo().search([('ir_actions_server_id.path', '=', 'booking_engine_create_500_days_availability')], limit=1).with_env(env)._trigger()
 ]]></field>
     </record>
 
@@ -398,7 +403,7 @@ env.ref('booking_engine.ir_cron_create_500_days_availability')._trigger()
 records.x_availability_ids.write({'x_to_recompute': True})
 
 # Use the cron so that the current records (to delete) aren't taken into account for the recomputation
-env.ref('booking_engine.ir_cron_create_500_days_availability')._trigger()
+env['ir.cron'].sudo().search([('ir_actions_server_id.path', '=', 'booking_engine_create_500_days_availability')], limit=1).with_env(env)._trigger()
 ]]></field>
     </record>
 
@@ -412,7 +417,7 @@ env.ref('booking_engine.ir_cron_create_500_days_availability')._trigger()
 env['x_availability'].search([('x_stay_offer_id.x_resource_ids', 'in', records.ids)]).write({'x_to_recompute': True})
 
 # Use the cron so that the current records (to delete) aren't taken into account for the recomputation
-env.ref('booking_engine.ir_cron_create_500_days_availability')._trigger()
+env['ir.cron'].sudo().search([('ir_actions_server_id.path', '=', 'booking_engine_create_500_days_availability')], limit=1).with_env(env)._trigger()
 ]]></field>
     </record>
 
@@ -443,7 +448,7 @@ records.x_availability_ids.write({'x_to_recompute': True})
 
 # Now that the resource/dates have changed, we need to propagate the info to the corresponding availabilities
 if (valid_slots := records.filtered('resource_ids')):
-    env.ref('booking_engine.server_action_helper_compute_new_avails_to_recompute').with_context(
+    env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_compute_new_avails_to_recompute')], limit=1).with_env(env).with_context(
         records=valid_slots, field_start='start_datetime', field_end='end_datetime',
         resources=valid_slots.resource_ids).run()
 ]]></field>
@@ -462,7 +467,7 @@ global_leaves = records - (resource_leaves := records.filtered('resource_id'))
 
 # Now that the resource/dates have changed, we need to propagate the info to the corresponding availabilities
 if (resources := env['resource.resource'].search(['|', ('calendar_id', 'in', global_leaves.calendar_id.ids), ('id', 'in', resource_leaves.resource_id.ids)])):
-    env.ref('booking_engine.server_action_helper_compute_new_avails_to_recompute').with_context(
+    env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_compute_new_avails_to_recompute')], limit=1).with_env(env).with_context(
         records=records, field_start='date_from', field_end='date_to', resources=resources).run()
 ]]></field>
     </record>
@@ -476,7 +481,7 @@ if (resources := env['resource.resource'].search(['|', ('calendar_id', 'in', glo
 env['x_availability'].search([('x_stay_offer_id.x_resource_ids', 'in', records.ids), ('x_date', '>=', datetime.date.today())
     ]).write({'x_to_recompute': True})
 
-env.ref('booking_engine.server_action_update_availabilities').run()
+env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_update_availabilities')], limit=1).with_env(env).run()
 ]]></field>
     </record>
 
@@ -508,7 +513,7 @@ if (new_offers := records.filtered(lambda r: r.x_is_a_room_offer and r.active) -
         {'x_stay_offer_id': offer.id, 'x_date': today + datetime.timedelta(days=i), 'x_to_recompute': True}
         for i in range(500) for offer in new_offers])
 
-env.ref('booking_engine.server_action_update_availabilities').run()
+env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_update_availabilities')], limit=1).with_env(env).run()
 ]]></field>
     </record>
     <record id="ir_actions_server_send_survey" model="ir.actions.server">
@@ -532,7 +537,7 @@ if env['ir.config_parameter'].get_param('booking_engine.x_setting_automated_surv
         ])
         orders_to_survey = orders.filtered(lambda o: today >= o.rental_return_date + datetime.timedelta(days=delay_days))
         if orders_to_survey:
-            mail_template = env.ref('survey.mail_template_user_input_invite', raise_if_not_found=False)
+            mail_template = env['mail.template'].with_context(lang='en_US', active_test=False).search([('model', '=', 'survey.user_input'), ('name', '=', 'Survey: Invite')], limit=1)
             vals_list = [{
                 'survey_id': survey.id,
                 'partner_ids': [(6, 0, [order.partner_id.id])],
@@ -553,7 +558,7 @@ current_date = record.rental_start_date
 while current_date < record.rental_return_date:
     dates_covered.append(current_date.date())
     current_date += datetime.timedelta(days=1)
-env.ref('booking_engine.server_action_method_create_daily_lines').with_context(
+env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_create_daily_lines')], limit=1).with_env(env).with_context(
     active_model='sale.order.line', active_ids=records.order_line.filtered(lambda l: l.product_id.product_tmpl_id.x_is_a_room_offer).ids, dates=dates_covered
 ).run()
 ]]></field>
@@ -584,7 +589,7 @@ current_date = record.order_id.rental_start_date
 while current_date < record.order_id.rental_return_date:
     dates_covered.append(current_date.date())
     current_date += datetime.timedelta(days=1)
-env.ref('booking_engine.server_action_method_create_daily_lines').with_context(
+env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_create_daily_lines')], limit=1).with_env(env).with_context(
     active_model='sale.order.line', active_ids=records.ids, dates=dates_covered
 ).run()
 ]]></field>
@@ -610,6 +615,7 @@ env['x_so_daily_line'].create(daily_lines_values)
         <field name="model_id" ref="sale.model_sale_order_line"/>
         <field name="state">code</field>
         <field name="name">Dashboard: Create daily lines, Method</field>
+        <field name="path">booking_engine_create_daily_lines</field>
     </record>
     <record id="server_action_modify_daily_lines_from_sol" model="ir.actions.server">
         <field name="code"><![CDATA[
@@ -636,7 +642,7 @@ for record in records:
         if current_date.date() not in represented_dates:
             to_cover_dates.append(current_date.date())
         current_date += datetime.timedelta(days=1)
-    record.env.ref('booking_engine.server_action_method_create_daily_lines').with_context(
+    record.env['ir.actions.server'].sudo().search([('path', '=', 'booking_engine_create_daily_lines')], limit=1).with_env(record.env).with_context(
         active_model='sale.order.line', active_ids=record.order_line.filtered(lambda l: l.product_id.product_tmpl_id.x_is_a_room_offer).ids, dates=to_cover_dates
     ).run()
 ]]></field>

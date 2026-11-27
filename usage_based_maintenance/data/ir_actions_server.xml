@@ -35,10 +35,10 @@ for maintenance_rule in env['x_recurring_maintenance_rules'].search([('x_active'
             project_task = env['project.task'].create({
                 'name': '[Recurrent] ' + serial.name,
                 'x_serial_id': serial.id,
-                'partner_id': env.ref('base.main_company').id,
+                'partner_id': env.company.partner_id.id,
                 'x_maintenance': 'recurrent',
                 'x_recurring_maintenance_rule_id': maintenance_rule.id,
-                'project_id': env.ref('planning_field_service_sale_timesheet.fsm_project').id,
+                'project_id': env.company.planning_project_id.id,
             })
     ]]></field>
     </record>
@@ -62,7 +62,7 @@ for record in records:
             'name': '[Corrective] ' + lot.name,
             'x_serial_id': lot.id,
             'partner_id': record.picking_id.partner_id.id,
-            'project_id': env.ref('planning_field_service_sale_timesheet.fsm_project').id,
+            'project_id': env.company.planning_project_id.id,
             'x_maintenance': 'corrective',
         })
         ]]></field>

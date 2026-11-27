@@ -5,7 +5,7 @@
         <field name="model_id" ref="hr.model_hr_job"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-action = env.ref('headhunter.open_linked_sale_order_act_window').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-linked-sale-order')], limit=1)._get_action_dict()
 action['res_id'] = record.x_quotation_sales_order_id.id
 ]]></field>
     </record>
@@ -14,7 +14,7 @@ action['res_id'] = record.x_quotation_sales_order_id.id
         <field name="model_id" ref="hr.model_hr_job"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-action = env.ref('headhunter.open_linked_opportunity_act_window').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-linked-opportunity')], limit=1)._get_action_dict()
 action['res_id'] = record.x_opportunity_id.id
 ]]></field>
     </record>
@@ -54,7 +54,7 @@ action = env['portal.wizard'].with_context(default_partner_ids=record.x_hiring_t
     <record id="ir_actions_server_for_email_pop_up" model="ir.actions.server">
         <field name="code"><![CDATA[
 template = env['mail.template'].search([('x_is_template_to_send_cv', '=', True)], limit=1)
-action = env.ref('headhunter.open_mail_compose_message_act_window').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-send-cv-composer')], limit=1)._get_action_dict()
 action['context'] =  {
     'default_model': 'hr.applicant',
     'default_res_ids': [record.id],
@@ -133,10 +133,10 @@ records['availability'] = False
         <field name="state">code</field>
         <field name="code"><![CDATA[
 if (jobs := records.mapped('x_job_position_ids').filtered(lambda job: job.active)) and len(jobs) == 1:
-    action = env.ref('headhunter.open_form_job_act_window').read()[0]
+    action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-job-form')], limit=1)._get_action_dict()
     action['res_id'] = jobs.id
 else:
-    action = env.ref('headhunter.open_list_job_act_window').read()[0]
+    action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-job-list')], limit=1)._get_action_dict()
     action['domain'] = [('id', 'in', jobs.ids)]
 ]]></field>
     </record>
@@ -158,7 +158,7 @@ if (applicants := env['hr.applicant'].search([('x_opportunities', 'in', records.
         <field name="model_id" ref="crm.model_crm_lead"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-action = env.ref('headhunter.open_sent_cvs_act_window').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-sent-cvs')], limit=1)._get_action_dict()
 action['domain'] = [('job_id', 'in', records.x_job_position_ids.ids), ('x_is_cv_sent', '=', True)]
 ]]></field>
     </record>
@@ -167,7 +167,7 @@ action['domain'] = [('job_id', 'in', records.x_job_position_ids.ids), ('x_is_cv_
         <field name="model_id" ref="crm.model_crm_lead"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-action = env.ref('headhunter.open_form_job_act_window').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-job-form')], limit=1)._get_action_dict()
 action['context'] = {
     'default_x_opportunity_id': record.id,
     'default_x_customer_id': record.partner_id.id if record.partner_id else False,
@@ -178,7 +178,7 @@ action['context'] = {
         <field name="model_id" ref="hr.model_hr_job"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-action = env.ref('headhunter.open_linked_sale_order_act_window').read()[0]
+action = env['ir.actions.act_window'].sudo().search([('path', '=', 'headhunter-linked-sale-order')], limit=1)._get_action_dict()
 action['context'] = {
     'default_x_job_id': record.id,
     'default_partner_id': record.x_customer_id.id if record.x_customer_id else False,

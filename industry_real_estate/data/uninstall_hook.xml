@@ -11,7 +11,8 @@
     </record>
         <record id="uninstall_hook_action_server" model="ir.actions.server">
         <field name="code"><![CDATA[
-if crm_crm_lead_action_pipeline := env.ref('crm.crm_lead_action_pipeline', raise_if_not_found=False):
+# restore crm.crm_lead_action_pipeline
+if crm_crm_lead_action_pipeline := env['ir.actions.act_window'].sudo().search([('path', '=', 'crm')], limit=1):
     crm_crm_lead_action_pipeline['context'] = {'default_type': 'opportunity', 'search_default_assigned_to_me': 1, 'show_user_team_stages': 1,}
     ]]></field>
         <field name="model_id" ref="base.model_ir_module_module"/>

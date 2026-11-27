@@ -11,7 +11,7 @@ contacts = model.search([('x_identity_document_expiration', '!=', False), ('x_id
 contacts_with_open_request = env['documents.document'].search_fetch([('partner_id', 'in', contacts.ids), ('x_is_identity_document_request', '!=', False), ('attachment_id', '=', False),], ['partner_id']).mapped('partner_id')
 contacts_to_request = contacts - contacts_with_open_request
 env['ir.cron']._commit_progress(remaining=len(contacts_to_request))
-action = env.ref('accounting_firm.action_server_request_identity_document')
+action = env['ir.actions.server'].sudo().search([('path', '=', 'accounting_firm-request-identity-document')], limit=1).with_env(env)
 for i in range(0, len(contacts_to_request), 50):
     batch = contacts_to_request[i:i+50]
     action.with_context(active_model='res.partner', active_ids=batch.ids, from_cron=True).run()

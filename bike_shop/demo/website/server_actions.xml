@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code">
-website = env.ref('bike_shop.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     # Presets
@@ -28,10 +29,17 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 menus = env['website.menu']
 base_domain = [('website_id', '=', website.id)]
@@ -42,7 +50,7 @@ menus.search(base_domain + [('url', '=', '/')]).unlink()
 # Rename /shop menu to "Bikes" and point it to the "Bike" category
 menus.search(base_domain + [('url', '=', '/shop')], limit=1).write({
     'name': 'Bikes',
-    'url': '/shop/category/%s' % env.ref('bike_shop.product_public_category_bike').id,
+    'url': '/shop/category/%s' % refs['category_bike'],
     'sequence': 1,
 })
 
@@ -59,7 +67,7 @@ if not services_menu:
 
 # Add the remaining top level menu items
 for name, url, sequence in [
-    ('Accessories', '/shop/category/%s' % env.ref('bike_shop.product_public_category_5').id, 1),
+    ('Accessories', '/shop/category/%s' % refs['category_accessories'], 1),
     ('About', '/about', 4),
     ('Contact', '/contactus', 5),
 ]:
@@ -78,7 +86,7 @@ for name, url, sequence in [
 # so we take over the existing record instead of skipping it.
 for name, url, sequence in [
     ('Free Test Rides', '/appointment', 1),
-    ('Warranty &amp; Support', '/helpdesk/%s' % env.ref('bike_shop.helpdesk_team_1').id, 2),
+    ('Warranty &amp; Support', '/helpdesk/%s' % refs['helpdesk_team'], 2),
     ('Maintenance &amp; Repairs', '/maintenance-repairs', 10),
 ]:
     existing_menu = menus.search(base_domain + [('url', '=', url)], limit=1)
@@ -99,6 +107,12 @@ for name, url, sequence in [
         </field>
     </record>
 
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'category_bike': ref('product_public_category_bike'),
+                  'category_accessories': ref('product_public_category_5'),
+                  'helpdesk_team': ref('helpdesk_team_1'),
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

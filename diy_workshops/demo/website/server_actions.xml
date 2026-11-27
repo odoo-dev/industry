@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code">
-website = env.ref('diy_workshops.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website_event.opt_event_location_block',
@@ -47,10 +48,17 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 menus = env['website.menu']
 base_domain = [('website_id', '=', website.id)]
@@ -78,16 +86,11 @@ if not menus.search(base_domain + [('url', '=', '/the-studio')]):
     })
 
 def resolve_db_id(xmlid):
-    try:
-        return str(env.ref(xmlid).id)
-    except ValueError:
-        return '0'
+    return str(refs['filters'].get(xmlid) or 0)
 
 def resolve_product_url(xmlid):
-    try:
-        return env.ref(xmlid).website_url
-    except ValueError:
-        return '/shop'
+    product = env['product.product'].browse(refs['products'].get(xmlid))
+    return product.website_url if product else '/shop'
 
 # Wraps an xml id wherever a snippet needs a raw database id, which is not
 # stable across installs: dynamic snippet filter ids (data-filter-id) and
@@ -110,6 +113,17 @@ for view in env['ir.ui.view'].sudo().search([('website_id', '=', website.id)]):
         view.write({'arch_db': new_arch})
         </field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'filters': {
+                      'website_event.website_snippet_filter_event_list_unfinished': ref('website_event.website_snippet_filter_event_list_unfinished', raise_if_not_found=False),
+                  },
+                  'products': {
+                      'diy_workshops.product_product_12': ref('diy_workshops.product_product_12', raise_if_not_found=False),
+                      'diy_workshops.product_product_22': ref('diy_workshops.product_product_22', raise_if_not_found=False),
+                      'loyalty.gift_card_product_50': ref('loyalty.gift_card_product_50', raise_if_not_found=False),
+                  },
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

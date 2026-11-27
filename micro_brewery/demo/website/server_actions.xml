@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code">
-website = env.ref('micro_brewery.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website.template_header_default',
@@ -24,10 +25,17 @@ to_activate = [
 ctx = {'website_id': website.id}
 View = env['ir.ui.view'].sudo()
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 menus = env['website.menu']
 base_domain = [('website_id', '=', website.id)]
@@ -67,14 +75,17 @@ for view in env['ir.ui.view'].sudo().search([('website_id', '=', website.id)]):
         start = new_arch.index(MARK)
         end = new_arch.index(MARK, start + len(MARK)) + len(MARK)
         xmlid = new_arch[start + len(MARK):end - len(MARK)]
-        try:
-            resolved = str(env.ref(xmlid).id)
-        except ValueError:
-            resolved = '0'
+        resolved = str(refs['filters'].get(xmlid) or 0)
         new_arch = new_arch[:start] + resolved + new_arch[end:]
     view.write({'arch_db': new_arch})
         </field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'filters': {
+                      'website_sale.dynamic_filter_newest_arrivals': ref('website_sale.dynamic_filter_newest_arrivals', raise_if_not_found=False),
+                  },
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

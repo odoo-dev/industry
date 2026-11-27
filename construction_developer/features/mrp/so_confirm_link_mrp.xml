@@ -41,6 +41,7 @@ for sol in self:
     <!-- helper function -->
     <record model="ir.actions.server" id="action_duplicate_bom">
         <field name="name">Construction Developer: Duplicate BOM</field>
+        <field name="path">construction_developer_duplicate_bom</field>
         <field name="model_id" ref="mrp.model_mrp_bom"/>
         <field name="state">code</field>
         <field name="code">
@@ -65,7 +66,7 @@ for mo in records:
     # case A: this BOM was already duplicated
     if (custom_bom := (bom := sol.x_bom_id)).x_original_sol_id.id != sol.id:
         # case B: it's a BOM that was reused and it not yet copied. Create a new one.
-        custom_bom = env.ref('construction_developer.action_duplicate_bom').with_context(bom=bom, bom_sol=sol).run()
+        custom_bom = env['ir.actions.server'].sudo().search([('path', '=', 'construction_developer_duplicate_bom')], limit=1).with_env(env).with_context(bom=bom, bom_sol=sol).run()
 
     mo.write({'bom_id': custom_bom.id, 'location_src_id': so.partner_shipping_id.x_ws_location_id.id, 'project_id': so.project_id})
     mo.action_confirm()

@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-website = env.ref('clothing_boutique.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'website_sale.product_add_to_compare',
@@ -35,14 +36,21 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 
-def record_url(xmlid):
-    return env.ref(xmlid).website_url
+def category_url(key):
+    return env['product.public.category'].browse(refs[key]).website_url
 
 
 menus = env['website.menu']
@@ -53,9 +61,9 @@ menus.search(base_domain + [('url', 'in', ['/', '/shop', '/appointment', '/event
 
 # Menu items of the design, in navbar order. /contactus is added by website.
 for name, url, sequence in [
-    ('Knits', record_url('clothing_boutique.product_public_category_14'), 10),
-    ('Tops', record_url('clothing_boutique.product_public_category_15'), 20),
-    ('Shoes', record_url('clothing_boutique.product_public_category_16'), 30),
+    ('Knits', category_url('category_knits'), 10),
+    ('Tops', category_url('category_tops'), 20),
+    ('Shoes', category_url('category_shoes'), 30),
     ('Tradition', '/tradition', 40),
     ('Contact us', '/contactus', 50),
 ]:
@@ -73,6 +81,12 @@ for name, url, sequence in [
 ]]>
         </field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'category_knits': ref('product_public_category_14'),
+                  'category_tops': ref('product_public_category_15'),
+                  'category_shoes': ref('product_public_category_16'),
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

@@ -6,7 +6,7 @@
         <field name="state">code</field>
         <field name="usage">ir_cron</field>
         <field name="code"><![CDATA[
-model.env.ref('esg.esg_database_ademe').action_load_data()
+model.search([('name', '=', 'ADEME')], limit=1).action_load_data()
 model.env['ir.cron']._commit_progress(processed=1, remaining=0, deactivate=True)
     ]]></field>
     </record>

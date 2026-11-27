@@ -124,7 +124,7 @@ for idx, tax in enumerate(all_taxes, start=1):
     <record id="action_update_procurement_scheduler_nextcall" model="ir.actions.server">
         <field name="code"><![CDATA[
 nextcall_datetime = datetime.datetime.today()+dateutil.relativedelta.relativedelta(minutes=15)
-if cron := records.env.ref('stock.ir_cron_scheduler_action', raise_if_not_found=False):
+if cron := records.env['ir.cron'].with_context(active_test=False).sudo().search([('model_id.model', '=', 'stock.rule'), ('code', 'ilike', 'model.run_scheduler(')], limit=1).with_env(records.env):
     if cron.nextcall > nextcall_datetime:   cron['nextcall'] = nextcall_datetime
         ]]></field>
         <field name="model_id" ref="stock.model_stock_move"/>

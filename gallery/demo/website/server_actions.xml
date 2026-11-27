@@ -5,7 +5,8 @@
         <field name="model_id" ref="website.model_website"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-website = env.ref('gallery.website_industry')
+refs = env.context['industry_refs']
+website = env['website'].browse(refs['website'])
 
 to_deactivate = [
     'portal.user_sign_in',
@@ -55,10 +56,17 @@ to_activate = [
 
 ctx = {'website_id': website.id}
 
-for xml_id in to_deactivate:
-    env.ref(xml_id).with_context(**ctx).write({'active': False})
-for xml_id in to_activate:
-    env.ref(xml_id).with_context(**ctx).write({'active': True})
+View = env['ir.ui.view'].with_context(active_test=False)
+
+def get_view(key):
+    view = View.search([('key', '=', key), ('website_id', '=', False)], limit=1)
+    view.ensure_one()
+    return view
+
+for key in to_deactivate:
+    get_view(key).with_context(**ctx).write({'active': False})
+for key in to_activate:
+    get_view(key).with_context(**ctx).write({'active': True})
 
 # Pages link to shop categories by database id, which is only known at install
 # time: the page files ship a marker around the xmlid instead.
@@ -70,10 +78,7 @@ def resolve_markers(content):
         start = new_content.index(MARK)
         end = new_content.index(MARK, start + len(MARK)) + len(MARK)
         xmlid = new_content[start + len(MARK):end - len(MARK)]
-        try:
-            resolved = str(env.ref(xmlid).id)
-        except ValueError:
-            resolved = '0'
+        resolved = str(refs['filters'].get(xmlid) or 0)
         new_content = new_content[:start] + resolved + new_content[end:]
     return new_content
 
@@ -84,18 +89,12 @@ for view in env['ir.ui.view'].sudo().search([('website_id', '=', website.id)]):
 
 # The contact form files a crm.lead: its "You are ...?" checkboxes carry the
 # database ids of the crm tags, so they are patched in the same way.
-contactus = env.ref('gallery.view_page_contactus')
-tags = {
-    '*artist_tag*': 'gallery.crm_tag_1',
-    '*vendor_tag*': 'gallery.crm_tag_2',
-    '*museum_tag*': 'gallery.crm_tag_3',
-    '*press_tag*': 'gallery.crm_tag_5',
-    '*buyer*': 'gallery.crm_tag_6',
-    '*other_tag*': 'sales_team.categ_oppor8',
-}
+contactus = env['ir.ui.view'].browse(refs['contactus'])
+# marker -> crm.tag id, see industry_refs['tags']
+tags = refs['tags']
 arch = contactus.arch_db or ''
-for marker, xml_id in tags.items():
-    arch = arch.replace(marker, str(env.ref(xml_id).id))
+for marker, tag_id in tags.items():
+    arch = arch.replace(marker, str(tag_id))
 contactus.write({'arch_db': arch})
 
 menus = env['website.menu']
@@ -134,6 +133,27 @@ for name, url, sequence in [
 ]]>
         </field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"
+              context="{'industry_refs': {
+                  'website': ref('website_industry'),
+                  'contactus': ref('view_page_contactus'),
+                  'tags': {
+                      '*artist_tag*': ref('crm_tag_1'),
+                      '*vendor_tag*': ref('crm_tag_2'),
+                      '*museum_tag*': ref('crm_tag_3'),
+                      '*press_tag*': ref('crm_tag_5'),
+                      '*buyer*': ref('crm_tag_6'),
+                      '*other_tag*': ref('sales_team.categ_oppor8'),
+                  },
+                  'filters': {
+                      'gallery.product_public_category_1': ref('gallery.product_public_category_1', raise_if_not_found=False),
+                      'gallery.product_public_category_2': ref('gallery.product_public_category_2', raise_if_not_found=False),
+                      'gallery.product_public_category_3': ref('gallery.product_public_category_3', raise_if_not_found=False),
+                      'gallery.product_public_category_4': ref('gallery.product_public_category_4', raise_if_not_found=False),
+                      'gallery.product_public_category_5': ref('gallery.product_public_category_5', raise_if_not_found=False),
+                      'gallery.product_public_category_6': ref('gallery.product_public_category_6', raise_if_not_found=False),
+                      'gallery.product_public_category_7': ref('gallery.product_public_category_7', raise_if_not_found=False),
+                  },
+              }}"/>
     <function name="unlink" model="ir.actions.server" eval="[ref('server_action_presets', raise_if_not_found=False)]"/>
 </odoo>

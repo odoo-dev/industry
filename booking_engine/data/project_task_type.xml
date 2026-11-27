@@ -12,10 +12,12 @@
     <record id="project_task_type_17" model="project.task.type">
         <field name="name">Clean</field>
         <field name="x_color">4</field>
+        <field name="x_house_keeping_code">clean</field>
     </record>
     <record id="project_task_type_18" model="project.task.type">
         <field name="name">Ready</field>
         <field name="fold" eval="True"/>
         <field name="x_color">10</field>
+        <field name="x_house_keeping_code">ready</field>
     </record>
 </odoo>

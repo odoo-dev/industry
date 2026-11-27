@@ -176,6 +176,7 @@ def get_original_name_from_pot(module_name, model_name, xmlid, is_industry):
         None,
     )
 
+
 def _find_xmlid_references(code):
     """Yield (lineno, snippet) for every xmlid resolution in a Python snippet.
 

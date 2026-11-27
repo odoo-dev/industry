@@ -7,24 +7,34 @@
         <field name="code"><![CDATA[
 # in case mitchell admin was created in the db in a previous version
 # or the user created their own admin employee from the admin user 
-if not (admin_user := env.ref('base.user_admin')).employee_id: admin_user.action_create_employee()
-env['ir.model.data']._update_xmlids([{'xml_id': 'hr.employee_admin', 'record': admin_user.employee_id}])
-fetch = lambda id: env['ir.model.data']._xmlid_to_res_id(id, raise_if_not_found=False)
+refs = env.context['industry_refs']
+if not (admin_user := env['res.users'].browse(refs['user_admin'])).employee_id: admin_user.action_create_employee()
 vals = [('name', "Casey Admin"),
-        ('department_id', fetch('hr.dep_administration')),
+        ('department_id', refs['dep_administration']),
         ('job_title', "Chief Executive Administrator"),
-        ('address_id', fetch('base.main_partner')),
+        ('address_id', refs['main_partner']),
         ('work_phone', "+1 555-555-5555"),
         ('private_email', "administrator@private.example.com"),
         ('work_email', "administrator@yourcompany.example.com"),
-        ('structure_type_id', fetch('hr.structure_type_employee')),
-        ('image_1920', env.ref('base.partner_admin').image_1920)]
-admin = env.ref('hr.employee_admin')
+        ('structure_type_id', refs['structure_type_employee']),
+        ('image_1920', env['res.partner'].browse(refs['partner_admin']).image_1920)]
+admin = admin_user.employee_id
 if (vals_to_write := {field: val for field, val in vals if not admin[field]}):
     admin.write(vals_to_write)
 ]]></field>
     </record>
-    <function name="run" model="ir.actions.server" eval="[ref('server_action_create_admin_employee_in_demo')]"/>
+    <function name="run" model="ir.actions.server" eval="[ref('server_action_create_admin_employee_in_demo')]"
+              context="{'industry_refs': {
+                  'user_admin': ref('base.user_admin'),
+                  'partner_admin': ref('base.partner_admin'),
+                  'dep_administration': ref('hr.dep_administration', raise_if_not_found=False),
+                  'main_partner': ref('base.main_partner', raise_if_not_found=False),
+                  'structure_type_employee': ref('hr.structure_type_employee', raise_if_not_found=False),
+              }}"/>
+    <!-- bind hr.employee_admin to the admin user's employee (ensured by the action above) -->
+    <function model="ir.model.data" name="_update_xmlids">
+        <value model="res.users" eval="[{'xml_id': 'hr.employee_admin', 'record': obj(ref('base.user_admin')).employee_id}]"/>
+    </function>
     <function model="ir.actions.server" name="unlink">
         <value model="ir.actions.server" eval="ref('server_action_create_admin_employee_in_demo')"/>
     </function>

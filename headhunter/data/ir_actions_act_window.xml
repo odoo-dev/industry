@@ -31,16 +31,19 @@
         <field name="context">{'default_move_type': 'out_invoice'}</field>
     </record>
     <record id="open_linked_sale_order_act_window" model="ir.actions.act_window">
+        <field name="path">headhunter-linked-sale-order</field>
         <field name="name">Sales Order</field>
         <field name="res_model">sale.order</field>
         <field name="view_mode">form</field>
     </record>
     <record id="open_linked_opportunity_act_window" model="ir.actions.act_window">
+        <field name="path">headhunter-linked-opportunity</field>
         <field name="name">Opportunity</field>
         <field name="res_model">crm.lead</field>
         <field name="view_mode">form</field>
     </record>
     <record id="open_mail_compose_message_act_window" model="ir.actions.act_window">
+        <field name="path">headhunter-send-cv-composer</field>
         <field name="res_model">mail.compose.message</field>
         <field name="view_mode">form</field>
         <field name="target">new</field>
@@ -50,16 +53,19 @@
         ]"/>
     </record>
     <record id="open_form_job_act_window" model="ir.actions.act_window">
+        <field name="path">headhunter-job-form</field>
         <field name="name">Job</field>
         <field name="res_model">hr.job</field>
         <field name="view_mode">form</field>
     </record>
     <record id="open_list_job_act_window" model="ir.actions.act_window">
+        <field name="path">headhunter-job-list</field>
         <field name="name">Job</field>
         <field name="res_model">hr.job</field>
         <field name="view_mode">list,form</field>
     </record>
     <record id="open_sent_cvs_act_window" model="ir.actions.act_window">
+        <field name="path">headhunter-sent-cvs</field>
         <field name="name">Sent CVs</field>
         <field name="res_model">hr.applicant</field>
         <field name="view_mode">list,form</field>

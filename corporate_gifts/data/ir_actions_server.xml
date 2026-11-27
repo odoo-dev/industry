@@ -6,10 +6,13 @@
         <field name="state">code</field>
         <field name="base_automation_id" ref="automation_set_serigraphy_task"/>
         <field name="code"><![CDATA[
+# Serigraphy project, whose stages ordered by sequence are: Todo, Frame Received, In Printing, Done
+serigraphy_project = env['project.project'].with_context(lang='en_US').search([('name', '=', 'Serigraphy')], limit=1)
+todo_stage, frame_received_stage = serigraphy_project.type_ids.sorted(lambda s: (s.sequence, s.id))[:2]
 for record in records:
-    tasks = record.sale_order_id.tasks_ids.filtered(lambda r: r.project_id.id == env.ref('corporate_gifts.project_project_2').id and r.stage_id == env.ref('corporate_gifts.project_task_type_5'))
+    tasks = record.sale_order_id.tasks_ids.filtered(lambda r: r.project_id == serigraphy_project and r.stage_id == todo_stage)
     tasks.write({
-        'stage_id': env.ref('corporate_gifts.project_task_type_6').id,
+        'stage_id': frame_received_stage.id,
         'state':'03_approved'
     })
 ]]></field>

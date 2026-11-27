@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 17:35+0000\n"
-"PO-Revision-Date: 2026-10-23 15:30+0000\n"
+"PO-Revision-Date: 2026-11-24 09:27+0000\n"
 "Last-Translator: Hanna Kharraziha <hakha@odoo.com>\n"
 "Language-Team: Swedish <https://translate.odoo.com/projects/odoo-20/"
 "accounting_firm/sv/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -523,13 +523,15 @@ msgstr "Klar"
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
 msgid "Easily request identity document and follow up on expired ones."
-msgstr ""
+msgstr "Begär enkelt identitetshandlingar och följ upp om de som förfallit."
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
 msgid ""
 "Easily request identity document from the gear icon (⚙️) near the bread crumb."
 msgstr ""
+"Begär enkelt identitetshandlingar genom kugghjulsikonen (⚙️) bredvid "
+"brödsmulorna."
 
 #. module: accounting_firm
 #: model:hr.department,name:accounting_firm.hr_department_2
@@ -557,7 +559,7 @@ msgstr "Undantagen"
 #: model:ir.model.fields,field_description:accounting_firm.x_id_expiration_date_field_document_document
 #: model_terms:ir.ui.view,arch_db:accounting_firm.documents_view_list_main
 msgid "Expiration Date"
-msgstr ""
+msgstr "Förfallodatum"
 
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_explanation_field_x_aml_risk
@@ -653,17 +655,17 @@ msgstr ""
 #. module: accounting_firm
 #: model:documents.tag,name:accounting_firm.documents_tag_1
 msgid "Identity Document"
-msgstr ""
+msgstr "Identitetshandling"
 
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_identity_document_expiration_field_res_partner
 msgid "Identity Document Expiration"
-msgstr ""
+msgstr "Identitetshandlings förfallodatum"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.accounting_firm_view_res_partner_search
 msgid "Identity Document Expiration Date"
-msgstr ""
+msgstr "Identitetshandlings förfallodatum"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -792,6 +794,8 @@ msgid ""
 "Leverage the contact filters to follow up on expiring documents and renew "
 "request easily."
 msgstr ""
+"Använd kontaktfilter för att följa upp om förfallna handlingar och enkelt "
+"förnya förfrågningar."
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.res_partner_form_customization_view
@@ -1370,7 +1374,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:accounting_firm.hr_timesheet_line_form_inherit_accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.hr_timesheet_line_tree_inherit_accounting_firm
 msgid "Stage"
-msgstr ""
+msgstr "Etapp"
 
 #. module: accounting_firm
 #: model:ir.model.fields.selection,name:accounting_firm.x_level_risk_field_selection_standard
@@ -1380,7 +1384,7 @@ msgstr "Standard"
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_task_state_field_project_task
 msgid "State"
-msgstr ""
+msgstr "Status"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -1611,6 +1615,10 @@ msgid ""
 "                Capture the document expiration if willing to follow up from "
 "the list view."
 msgstr ""
+"När handlingen är tillgänglig, så hamnar den i inkorgen i <strong>Dokument</"
+"strong>.<br/>\n"
+"                Hämta handlingens förfallodatum om möjligt för att göra "
+"uppföljningar direkt genom list-vyn."
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body

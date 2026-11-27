@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 17:35+0000\n"
-"PO-Revision-Date: 2026-11-17 13:33+0000\n"
+"PO-Revision-Date: 2026-11-23 09:33+0000\n"
 "Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
 "Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
 "accounting_firm/fr/>\n"
@@ -534,12 +534,16 @@ msgstr "Fait"
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
 msgid "Easily request identity document and follow up on expired ones."
 msgstr ""
+"Demandez facilement un document d’identité et assurez le suivi des documents "
+"expirés."
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
 msgid ""
 "Easily request identity document from the gear icon (⚙️) near the bread crumb."
 msgstr ""
+"Demandez facilement un document d’identité depuis l’icône d’engrenage (⚙️) "
+"située près du fil d’Ariane."
 
 #. module: accounting_firm
 #: model:hr.department,name:accounting_firm.hr_department_2
@@ -566,7 +570,7 @@ msgstr "Exonéré"
 #: model:ir.model.fields,field_description:accounting_firm.x_id_expiration_date_field_document_document
 #: model_terms:ir.ui.view,arch_db:accounting_firm.documents_view_list_main
 msgid "Expiration Date"
-msgstr ""
+msgstr "Date d’expiration"
 
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_explanation_field_x_aml_risk
@@ -665,17 +669,17 @@ msgstr ""
 #. module: accounting_firm
 #: model:documents.tag,name:accounting_firm.documents_tag_1
 msgid "Identity Document"
-msgstr ""
+msgstr "Document d’identité"
 
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_identity_document_expiration_field_res_partner
 msgid "Identity Document Expiration"
-msgstr ""
+msgstr "Expiration du document d’identité"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.accounting_firm_view_res_partner_search
 msgid "Identity Document Expiration Date"
-msgstr ""
+msgstr "Date d’expiration du document d’identité"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -806,6 +810,8 @@ msgid ""
 "Leverage the contact filters to follow up on expiring documents and renew "
 "request easily."
 msgstr ""
+"Utilisez les filtres des contacts pour suivre les documents arrivant à "
+"expiration et renouveler facilement les demandes."
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.res_partner_form_customization_view
@@ -1379,7 +1385,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:accounting_firm.hr_timesheet_line_form_inherit_accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.hr_timesheet_line_tree_inherit_accounting_firm
 msgid "Stage"
-msgstr ""
+msgstr "Étape"
 
 #. module: accounting_firm
 #: model:ir.model.fields.selection,name:accounting_firm.x_level_risk_field_selection_standard
@@ -1389,7 +1395,7 @@ msgstr "Standard"
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_task_state_field_project_task
 msgid "State"
-msgstr ""
+msgstr "État"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -1627,6 +1633,10 @@ msgid ""
 "                Capture the document expiration if willing to follow up from "
 "the list view."
 msgstr ""
+"Lorsque le document est disponible, il est accessible dans la boîte de "
+"réception de l’<strong>application Documents</strong>.<br/>\n"
+"                Renseignez la date d’expiration du document si vous "
+"souhaitez en assurer le suivi depuis la vue liste."
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body

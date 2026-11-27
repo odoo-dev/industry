@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-13 18:55+0000\n"
-"PO-Revision-Date: 2026-10-28 12:34+0000\n"
+"PO-Revision-Date: 2026-11-26 09:33+0000\n"
 "Last-Translator: \"Larissa Manderfeld (lman)\" <lman@odoo.com>\n"
 "Language-Team: German <https://translate.odoo.com/projects/odoo-20/"
 "textile_manufacturing/de/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_home
@@ -31,23 +31,26 @@ msgid ""
 "&amp;nbsp;<a class=\"mb-2 o_translate_inline btn btn-lg btn-primary\" "
 "href=\"/contactus\">Contact Us</a>"
 msgstr ""
+"&amp;nbsp;<a class=\"mb-2 o_translate_inline btn btn-lg btn-primary\" "
+"href=\"/contactus\">Kontakt aufnehmen</a>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.footer_custom
 msgid ""
 "+1 650-555-0104<span class=\"o_force_ltr\" data-oe-zws-empty-inline=\"\"/>"
 msgstr ""
+"+1 650-555-0104<span class=\"o_force_ltr\" data-oe-zws-empty-inline=\"\"/>"
 
 #. module: textile_manufacturing
 #: model:website.page,url:textile_manufacturing.page_about_us
 msgid "/about-us"
-msgstr ""
+msgstr "/about-us"
 
 #. module: textile_manufacturing
 #: model:website,contact_us_link_url:textile_manufacturing.website_industry
 #: model:website.page,url:textile_manufacturing.page_contactus
 msgid "/contactus"
-msgstr ""
+msgstr "/contactus"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_home
@@ -55,6 +58,8 @@ msgid ""
 "<a class=\"o_translate_inline btn btn-lg btn-outline-primary\" href=\"/#Feel-"
 "the-Fabric-Before-You-Commit\">Browse the Collection</a>"
 msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-outline-primary\" href=\"/#Feel-"
+"the-Fabric-Before-You-Commit\">Kollektion durchstöbern</a>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_home
@@ -62,16 +67,18 @@ msgid ""
 "<a class=\"o_translate_inline btn btn-lg btn-outline-primary\" href=\"/about-"
 "us\">Read our Story</a>"
 msgstr ""
+"<a class=\"o_translate_inline btn btn-lg btn-outline-primary\" href=\"/about-"
+"us\">Unsere Geschichte lesen</a>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.footer_custom
 msgid "<a href=\"/\" class=\"o_translate_inline\">Home</a>"
-msgstr ""
+msgstr "<a href=\"/\" class=\"o_translate_inline\">Startseite</a>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.footer_custom
 msgid "<a href=\"/about-us\" class=\"o_translate_inline\">About Us</a>"
-msgstr ""
+msgstr "<a href=\"/about-us\" class=\"o_translate_inline\">Über uns</a>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_home
@@ -79,6 +86,8 @@ msgid ""
 "<a href=\"/shop\" class=\"o_translate_inline btn btn-lg btn-outline-"
 "primary\">All our Samples</a>"
 msgstr ""
+"<a href=\"/shop\" class=\"o_translate_inline btn btn-lg btn-outline-"
+"primary\">Alle unsere Muster</a>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.welcome_article_body
@@ -88,6 +97,11 @@ msgid ""
 "b>. Please note that this activates extra code and may impact your "
 "subscription."
 msgstr ""
+"<b><u>ACHTUNG:</u></b> Diese Funktion muss manuell aktiviert werden. "
+"Navigieren Sie zu Ihren Einstellungen und aktivieren Sie <b>Lager / "
+"Vorgänge / Produktumwandlung</b>. Bitte beachten Sie, dass dadurch "
+"zusätzlicher Code aktiviert wird und sich dies auf Ihr Abonnement auswirken "
+"kann."
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.welcome_article_body
@@ -771,6 +785,10 @@ msgid ""
 "chapter.</em>\n"
 "                                    <br/>"
 msgstr ""
+"<em>Wenn Sie bei uns einkaufen, kaufen Sie nicht einfach nur Meterware. Sie "
+"tragen dazu bei, ein kleines, wunderschönes Stück schottischer "
+"Textilgeschichte für sein nächstes Kapitel zu bewahren.</em>\n"
+"                                    <br/>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.welcome_article_body
@@ -903,6 +921,11 @@ msgid ""
 "                                info@armadale.com\n"
 "                            </small>"
 msgstr ""
+"<small>\n"
+"                                <i class=\"oi oi-filled oi-1x oi-fw me-1\" "
+"data-icon=\"mail\"/>\n"
+"                                info@armadale.com\n"
+"                            </small>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.header_text_element
@@ -914,6 +937,12 @@ msgid ""
 "data-oe-zws-empty-inline=\"\"/>\n"
 "                            </small>"
 msgstr ""
+"<small>\n"
+"                                <i class=\"oi oi-filled oi-1x oi-fw me-1\" "
+"data-icon=\"phone\"/>\n"
+"                                +1 650-555-0104<span class=\"o_force_ltr\" "
+"data-oe-zws-empty-inline=\"\"/>\n"
+"                            </small>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.welcome_article_body
@@ -1002,6 +1031,9 @@ msgid ""
 "span>\n"
 "                                            <br/>"
 msgstr ""
+"<span class=\"h2-fs\">Bewahrung der Muster<br/><em>der Vergangenheit</em></"
+"span>\n"
+"                                            <br/>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.welcome_article_body
@@ -1037,7 +1069,7 @@ msgstr "<span class=\"h4-fs\"><strong>Produktionsauftrag</strong></span>"
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_about_us
 msgid "<span class=\"h4-fs\">Authenticity</span>"
-msgstr ""
+msgstr "<span class=\"h4-fs\">Authentizität</span>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_about_us
@@ -1045,6 +1077,8 @@ msgid ""
 "<span class=\"h4-fs\">Authenticity</span>\n"
 "                                                        <br/>"
 msgstr ""
+"<span class=\"h4-fs\">Authentizität</span>\n"
+"                                                        <br/>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_about_us
@@ -1052,6 +1086,8 @@ msgid ""
 "<span class=\"h4-fs\">Craftsmanship</span>\n"
 "                                                        <br/>"
 msgstr ""
+"<span class=\"h4-fs\">Handwerkskunst</span>\n"
+"                                                        <br/>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_about_us
@@ -1059,6 +1095,8 @@ msgid ""
 "<span class=\"h4-fs\">Sustainability</span>\n"
 "                                                        <br/>"
 msgstr ""
+"<span class=\"h4-fs\">Nachhaltigkeit</span>\n"
+"                                                        <br/>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.footer_custom
@@ -1067,6 +1105,9 @@ msgid ""
 "                                            <b>About Us</b>\n"
 "                                        </span>"
 msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                            <b>Über uns</b>\n"
+"                                        </span>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.footer_custom
@@ -1075,6 +1116,9 @@ msgid ""
 "                                            <b>Join Us</b>\n"
 "                                        </span>"
 msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                            <b>Teil von uns werden</b>\n"
+"                                        </span>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.footer_custom
@@ -1083,6 +1127,9 @@ msgid ""
 "                                            <b>Useful Links</b>\n"
 "                                        </span>"
 msgstr ""
+"<span class=\"h5-fs text-o-color-1\">\n"
+"                                            <b>Nützliche Links</b>\n"
+"                                        </span>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.welcome_article_body
@@ -1374,7 +1421,7 @@ msgstr "<span class=\"s_website_form_label_content\">Unternehmen</span>"
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">E-mail to</span>"
-msgstr ""
+msgstr "<span class=\"s_website_form_label_content\">E-Mail an</span>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_contactus
@@ -1383,6 +1430,9 @@ msgid ""
 "                                                                <span "
 "class=\"s_website_form_mark\"> *</span>"
 msgstr ""
+"<span class=\"s_website_form_label_content\">E-Mail</span>\n"
+"                                                                <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_contactus
@@ -1977,7 +2027,7 @@ msgstr ""
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.footer_custom
 msgid "Facebook"
-msgstr ""
+msgstr "Facebook"
 
 #. module: textile_manufacturing
 #: model_terms:ir.ui.view,arch_db:textile_manufacturing.view_page_home

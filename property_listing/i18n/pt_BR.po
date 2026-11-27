@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: Odoo Server 20.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 18:32+0000\n"
-"PO-Revision-Date: 2026-11-09 18:33+0000\n"
+"PO-Revision-Date: 2026-11-23 17:52+0000\n"
 "Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
-"Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/"
-"odoo-20/property_listing/pt_BR/>\n"
+"Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
+"20/property_listing/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: property_listing
 #: model:website,contact_us_link_url:property_listing.default_website
@@ -2664,7 +2664,7 @@ msgstr "Endereço"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_54
 msgid "After signing the deed"
-msgstr ""
+msgstr "Após a assinatura da escritura"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_agent_id
@@ -2674,7 +2674,7 @@ msgstr "Agente"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_68
 msgid "Agricultural"
-msgstr ""
+msgstr "Agrícola"
 
 #. module: property_listing
 #: model_terms:ir.ui.view,arch_db:property_listing.view_page_matchmaking
@@ -2715,12 +2715,12 @@ msgstr "Arizona"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_53
 msgid "At delivery"
-msgstr ""
+msgstr "Na entrega"
 
 #. module: property_listing
 #: model_terms:ir.ui.view,arch_db:property_listing.product_attribute_value_list_view
 msgid "Attribute"
-msgstr ""
+msgstr "Atributo"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_attribute_value_ids
@@ -2731,7 +2731,7 @@ msgstr "Valores de atributo"
 #. module: property_listing
 #: model:product.attribute,name:property_listing.product_attribute_13
 msgid "Availability"
-msgstr ""
+msgstr "Disponibilidade"
 
 #. module: property_listing
 #: model:product.attribute,name:property_listing.product_attribute_17
@@ -2876,7 +2876,7 @@ msgstr "Visualização de mapa padrão de product.template"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_52
 msgid "Depending on tenant"
-msgstr ""
+msgstr "Dependendo do inquilino"
 
 #. module: property_listing
 #: model_terms:ir.ui.view,arch_db:property_listing.product_template_only_form_view
@@ -2919,7 +2919,7 @@ msgstr "Bens excepcionais"
 #. module: property_listing
 #: model:product.attribute.category,name:property_listing.product_attribute_category_3
 msgid "Exterior"
-msgstr ""
+msgstr "Exterior"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_reference_ids
@@ -2944,12 +2944,12 @@ msgstr "Flórida"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_66
 msgid "Garage"
-msgstr ""
+msgstr "Garagem"
 
 #. module: property_listing
 #: model:product.attribute.category,name:property_listing.product_attribute_category_1
 msgid "General"
-msgstr ""
+msgstr "Geral"
 
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_2
@@ -3034,7 +3034,7 @@ msgstr ""
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_65
 msgid "Indoor"
-msgstr ""
+msgstr "Interno"
 
 #. module: property_listing
 #: model:website.page,name:property_listing.website_page_8
@@ -3069,7 +3069,7 @@ msgstr "Interessado nessa propriedade?"
 #. module: property_listing
 #: model:product.attribute.category,name:property_listing.product_attribute_category_2
 msgid "Interior"
-msgstr ""
+msgstr "Interior"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_is_closed_ribbon
@@ -3121,12 +3121,12 @@ msgstr "Última atualização da notificação"
 #. module: property_listing
 #: model:product.attribute.category,name:property_listing.product_attribute_category_4
 msgid "Legal & Finance"
-msgstr ""
+msgstr "Jurídico e financeiro"
 
 #. module: property_listing
 #: model:product.public.category,name:property_listing.product_public_category_3
 msgid "Life Annuity"
-msgstr ""
+msgstr "Renda vitalícia"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_living_surface
@@ -3192,7 +3192,7 @@ msgstr "Preço mín."
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_69
 msgid "Mixed-use"
-msgstr ""
+msgstr "Uso misto"
 
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_28
@@ -3225,12 +3225,12 @@ msgstr "Norte"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_57
 msgid "North East"
-msgstr ""
+msgstr "Nordeste"
 
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_63
 msgid "North West"
-msgstr ""
+msgstr "Noroeste"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_notary_id
@@ -3264,7 +3264,7 @@ msgstr "Notificar sobre a atualização da faixa"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_55
 msgid "Office"
-msgstr ""
+msgstr "Escritório"
 
 #. module: property_listing
 #: model:base.automation,name:property_listing.on_new_lead
@@ -3297,7 +3297,7 @@ msgstr "Orientação"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_64
 msgid "Outside"
-msgstr ""
+msgstr "Externo"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_owner_id
@@ -3323,7 +3323,7 @@ msgstr "Proprietários"
 #. module: property_listing
 #: model:product.attribute,name:property_listing.product_attribute_19
 msgid "Parking"
-msgstr ""
+msgstr "Estacionamento"
 
 #. module: property_listing
 #: model_terms:ir.ui.view,arch_db:property_listing.view_partner_form
@@ -3428,7 +3428,7 @@ msgstr "Aluguel"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_67
 msgid "Residential"
-msgstr ""
+msgstr "Residencial"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_product_template_ribbon_stage_accounted
@@ -3498,12 +3498,12 @@ msgstr "Sul"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_59
 msgid "South East"
-msgstr ""
+msgstr "Sudeste"
 
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_61
 msgid "South West"
-msgstr ""
+msgstr "Sudoeste"
 
 #. module: property_listing
 #: model:product.attribute,name:property_listing.product_attribute_10
@@ -3553,7 +3553,7 @@ msgstr "Terceiros"
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_51
 msgid "To be defined"
-msgstr ""
+msgstr "A definir"
 
 #. module: property_listing
 #: model:ir.model.fields,field_description:property_listing.field_res_partner_to_notify_property_ids
@@ -3593,7 +3593,7 @@ msgstr "Atualização publicada"
 #. module: property_listing
 #: model:product.attribute,name:property_listing.product_attribute_21
 msgid "VAT Regime"
-msgstr ""
+msgstr "Regime de IVA"
 
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_9
@@ -3646,7 +3646,7 @@ msgstr "Com piscina"
 #. module: property_listing
 #: model:product.attribute,name:property_listing.product_attribute_22
 msgid "Year of Construction"
-msgstr ""
+msgstr "Ano de construção"
 
 #. module: property_listing
 #: model:product.attribute.value,name:property_listing.product_attribute_value_14
@@ -3667,12 +3667,12 @@ msgstr "Código postal"
 #. module: property_listing
 #: model:product.attribute,name:property_listing.product_attribute_20
 msgid "Zoning"
-msgstr ""
+msgstr "Zoneamento"
 
 #. module: property_listing
 #: model:product.base.unit,name:property_listing.base_unit_2
 msgid "m²"
-msgstr ""
+msgstr "m²"
 
 #. module: property_listing
 #: model:ir.model,name:property_listing.product_template_line_model
@@ -3684,12 +3684,12 @@ msgstr "product_template_line"
 #. module: property_listing
 #: model:product.base.unit,name:property_listing.base_unit_1
 msgid "sqft"
-msgstr ""
+msgstr "pés²"
 
 #. module: property_listing
 #: model:product.base.unit,name:property_listing.base_unit_3
 msgid "sqm"
-msgstr ""
+msgstr "m²"
 
 #~ msgid "Available"
 #~ msgstr "Disponível"

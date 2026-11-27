@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server saas~17.4+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-13 17:52+0000\n"
-"PO-Revision-Date: 2026-11-16 18:33+0000\n"
+"PO-Revision-Date: 2026-11-23 19:33+0000\n"
 "Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
 "20/clothing_boutique/pt_BR/>\n"
@@ -104,6 +104,10 @@ msgid ""
 "api=1&amp;query=107%2F109%20Boulevard%20Vivier%20Merle%2C%2069003%20Lyon%2C%20France\" "
 "target=\"_blank\">Get directions</a>"
 msgstr ""
+"<a class=\"o_translate_inline btn btn-secondary\" href=\"https://"
+"www.google.com/maps/search/"
+"?api=1&amp;query=107%2F109%20Boulevard%20Vivier%20Merle%2C%2069003%20Lyon%2C%20France\" "
+"target=\"_blank\">Como chegar</a>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -143,6 +147,8 @@ msgid ""
 "<a href=\"/shop/category/knits-109\" class=\"o_translate_inline text-o-"
 "color-3\">Knits</a>"
 msgstr ""
+"<a href=\"/shop/category/knits-109\" class=\"o_translate_inline text-o-color-"
+"3\">Malhas</a>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
@@ -172,6 +178,12 @@ msgid ""
 "fs\">Discover</span>\n"
 "                                                    </a>"
 msgstr ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/knits-109\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Descubra</span>\n"
+"                                                    </a>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -183,6 +195,12 @@ msgid ""
 "fs\">Discover</span>\n"
 "                                                    </a>"
 msgstr ""
+"<a role=\"button\" class=\"o_translate_inline btn flat btn-custom text-o-"
+"color-3\" href=\"/shop/category/shoes-111\" style=\"border-style: solid; "
+"border-image: none; border-width: 3px !important;\">\n"
+"                                                        <span class=\"h4-"
+"fs\">Descubra</span>\n"
+"                                                    </a>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -332,6 +350,8 @@ msgid ""
 "<br/>\n"
 "                                            Shipping Worldwide"
 msgstr ""
+"<br/>\n"
+"                                            Envio para o mundo todo"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
@@ -344,6 +364,8 @@ msgid ""
 "<em>Subscribe</em> to our newsletter<br/>\n"
 "                                            and stay <em>updated</em>."
 msgstr ""
+"<em>Assine</em> nossa newsletter<br/>\n"
+"                                            e fique <em>atualizado</em>."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -396,6 +418,10 @@ msgid ""
 "modernity\n"
 "                                            </span>"
 msgstr ""
+"<span class=\"display-1-fs\" style=\"font-weight: normal;\">\n"
+"                                                A <em>tradição</em> encontra "
+"a modernidade\n"
+"                                            </span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -418,6 +444,10 @@ msgid ""
 "Elegance\n"
 "                                            </span>"
 msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                                <em>Refinada</em> elegância "
+"francesa\n"
+"                                            </span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -442,6 +472,8 @@ msgid ""
 "<span class=\"display-1-fs\">\n"
 "                        <em>My</em> Wishlist</span>"
 msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                        <em>Minha</em> lista de desejos</span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.products_title
@@ -449,6 +481,8 @@ msgid ""
 "<span class=\"display-2-fs\">\n"
 "                        <em>All</em> products</span>"
 msgstr ""
+"<span class=\"display-2-fs\">\n"
+"                        <em>Todos</em> os produtos</span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
@@ -458,6 +492,11 @@ msgid ""
 "company its <em>voice</em>, and our customers their <em>trust</em>.\n"
 "                                            </span>"
 msgstr ""
+"<span class=\"display-3-fs text-800\">\n"
+"                                                A <em>tradição</em> dá à "
+"nossa empresa sua <em>voz</em>, e aos nossos clientes sua <em>confiança</em>"
+".\n"
+"                                            </span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
@@ -466,6 +505,9 @@ msgid ""
 "                                                <em>Visit</em> Us\n"
 "                                            </span>"
 msgstr ""
+"<span class=\"display-3-fs\">\n"
+"                                                <em>Visite</em>-nos\n"
+"                                            </span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.option_header_brand_name
@@ -483,6 +525,13 @@ msgid ""
 "                                                        <span class=\"h6-"
 "fs\">8.00am-6.00pm</span>"
 msgstr ""
+"<span class=\"h6-fs\">\n"
+"                                                            <u>Segunda a "
+"sexta</u>\n"
+"                                                        </span>\n"
+"                                                        <br/>\n"
+"                                                        <span class=\"h6-"
+"fs\">8h00-18h00</span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -524,6 +573,46 @@ msgid ""
 "                                                        </span>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_rfs\" style=\"font-"
+"size: clamp(8px, 1em + 2.2887vw, 400px);\">\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:["
+"{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, 0.5)"
+"&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}"
+"],&quot;presetHash&quot;:&quot;d4a38689&quot;}\" style=\"text-shadow: rgba"
+"(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <em>PEÇAS</em>\n"
+"                                                        </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:["
+"{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, 0.5)"
+"&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}"
+"],&quot;presetHash&quot;:&quot;d4a38689&quot;}\" style=\"text-shadow: rgba"
+"(0, 0, 0, 0.5) 2px 2px 30px;\"> ATEMPORAIS</span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:["
+"{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, 0.5)"
+"&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}"
+"],&quot;presetHash&quot;:&quot;d4a38689&quot;}\" style=\"text-shadow: rgba"
+"(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <br/>\n"
+"                                                        </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:["
+"{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, 0.5)"
+"&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}"
+"],&quot;presetHash&quot;:&quot;d4a38689&quot;}\" style=\"text-shadow: rgba"
+"(0, 0, 0, 0.5) 2px 2px 30px;\">HISTÓRIAS </span>\n"
+"                                                        <span data-text-"
+"effect=\"{&quot;preset&quot;:&quot;custom&quot;,&quot;shadows&quot;:["
+"{&quot;shadowColor&quot;:&quot;rgba(0, 0, 0, 0.5)"
+"&quot;,&quot;shadowOffsetX&quot;:&quot;2px&quot;,&quot;shadowOffsetY&quot;:&quot;2px&quot;,&quot;shadowBlur&quot;:&quot;30px&quot;}"
+"],&quot;presetHash&quot;:&quot;d4a38689&quot;}\" style=\"text-shadow: rgba"
+"(0, 0, 0, 0.5) 2px 2px 30px;\">\n"
+"                                                            <em>MODERNAS</em>"
+"\n"
+"                                                        </span>\n"
+"                                                    </span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
@@ -533,6 +622,10 @@ msgid ""
 "business meaningful: quality, consistency, respect for know-how, and the "
 "confidence that comes from doing things well, season after season.</span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\">Tradição não é "
+"ficar parado. É preservar os valores que dão sentido ao nosso negócio: "
+"qualidade, consistência, respeito pelo saber fazer e a confiança que vem de "
+"fazer as coisas bem, estação após estação.</span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
@@ -540,6 +633,8 @@ msgid ""
 "<span class=\"o_animated_text o_animate o_anim_fade_in\">What tradition "
 "means here</span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in\">O que tradição "
+"significa aqui</span>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -788,12 +883,12 @@ msgstr "ACME Corp"
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
 msgid "Adèle"
-msgstr ""
+msgstr "Adèle"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
 msgid "All products"
-msgstr ""
+msgstr "Todos os produtos"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus
@@ -856,7 +951,7 @@ msgstr "Coleção"
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
 msgid "Contact"
-msgstr ""
+msgstr "Contato"
 
 #. module: clothing_boutique
 #: model:website.page,name:clothing_boutique.page_contactus
@@ -882,7 +977,7 @@ msgstr "Camiseta de Algodão"
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
 msgid "Crafted with care"
-msgstr ""
+msgstr "Feito com cuidado"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -914,7 +1009,7 @@ msgstr "Crédito(s)"
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.footer_custom
 msgid "Customer care: info@adele.example.com"
-msgstr ""
+msgstr "Atendimento ao cliente: info@adele.example.com"
 
 #. module: clothing_boutique
 #: model:product.template,name:clothing_boutique.product_template_45
@@ -984,6 +1079,11 @@ msgid ""
 "quality, 100% organic cotton, this blouse offers a soft, breathable feel "
 "that’s gentle on your skin and the environment."
 msgstr ""
+"Valorize seu guarda-roupa com a nossa <strong>Blusa de algodão orgânico</"
+"strong>, uma peça clássica e atemporal criada para oferecer conforto e "
+"elegância. Confeccionada em algodão 100% orgânico de alta qualidade, esta "
+"blusa tem um toque macio e respirável, suave para a pele e para o meio "
+"ambiente."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_home
@@ -1100,6 +1200,10 @@ msgid ""
 "                                            <br/>\n"
 "                                            <br/>"
 msgstr ""
+"Tem alguma dúvida sobre nossas coleções ou um pedido? Estamos aqui para "
+"ajudar.\n"
+"                                            <br/>\n"
+"                                            <br/>"
 
 #. module: clothing_boutique
 #: model:product.template,name:clothing_boutique.product_template_26
@@ -1200,7 +1304,7 @@ msgstr "Longo"
 #. module: clothing_boutique
 #: model:product.template,name:clothing_boutique.product_template_60
 msgid "Long Belted Coat"
-msgstr ""
+msgstr "Casaco longo com cinto"
 
 #. module: clothing_boutique
 #: model:loyalty.program,name:clothing_boutique.loyalty_program_3
@@ -1220,7 +1324,7 @@ msgstr "M"
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
 msgid "Made to endure"
-msgstr ""
+msgstr "Feito para durar"
 
 #. module: clothing_boutique
 #: model:product.template,name:clothing_boutique.product_template_61
@@ -1361,7 +1465,7 @@ msgstr "Laranjado"
 #. module: clothing_boutique
 #: model:product.template,name:clothing_boutique.product_template_54
 msgid "Organic Cotton Blouse"
-msgstr ""
+msgstr "Blusa de algodão orgânico"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -1380,6 +1484,8 @@ msgid ""
 "Our work reflects a clear style language that stays true to who we are, "
 "while still feeling relevant and fresh today."
 msgstr ""
+"Nosso trabalho reflete uma linguagem de estilo clara que se mantém fiel a "
+"quem somos, sem deixar de ser relevante e atual hoje."
 
 #. module: clothing_boutique
 #: model:product.public.category,name:clothing_boutique.product_public_category_4
@@ -1398,6 +1504,10 @@ msgid ""
 "single button closure, two front flap pockets, and a chest welt pocket. Made "
 "from high-quality wool for a comfortable and stylish fit."
 msgstr ""
+"Blazer de lã oversized, disponível em bege e cinza. Possui lapelas "
+"clássicas, fechamento por botão único, dois bolsos frontais com aba e um "
+"bolso embutido no peito. Confeccionado em lã de alta qualidade para um "
+"caimento confortável e elegante."
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -1483,7 +1593,7 @@ msgstr ""
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
 msgid "Rooted in French identity"
-msgstr ""
+msgstr "Com raízes na identidade francesa"
 
 #. module: clothing_boutique
 #: model:product.attribute.value,name:clothing_boutique.product_attribute_value_28
@@ -1550,6 +1660,10 @@ msgid ""
 "classic notch lapels, and practical flap pockets. Perfect for layering over "
 "any outfit for a polished, contemporary look."
 msgstr ""
+"Adote um estilo descomplicado com o nosso blazer de lã oversized. Disponível "
+"em bege e cinza, esta peça essencial apresenta uma silhueta oversized "
+"moderna, lapelas clássicas e bolsos práticos com aba. Perfeito para sobrepor "
+"a qualquer look, garantindo um visual elegante e contemporâneo."
 
 #. module: clothing_boutique
 #: model:product.public.category,name:clothing_boutique.product_public_category_9
@@ -1580,7 +1694,7 @@ msgstr "Agradecemos! (Entre em contato conosco)"
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_tradition
 msgid "The <em>heritage</em> behind our collections"
-msgstr ""
+msgstr "A <em>herança</em> por trás de nossas coleções"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -1660,6 +1774,14 @@ msgid ""
 "that pairs easily with any top. Available in multiple sizes, they are the "
 "perfect choice for effortless everyday style."
 msgstr ""
+"Esta calça jeans azul clássica é uma peça versátil e indispensável para "
+"qualquer guarda-roupa moderno. Com cintura alta e corte reto, oferece "
+"conforto e uma silhueta atemporal. O modelo tradicional com cinco bolsos e o "
+"fechamento com botão metálico resistente garantem praticidade e longa "
+"durabilidade. Com pespontos sutis em contraste, este jeans proporciona um "
+"visual elegante que combina facilmente com qualquer blusa. Disponível em "
+"vários tamanhos, é a escolha perfeita para um estilo descomplicado no dia a "
+"dia."
 
 #. module: clothing_boutique
 #: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_55
@@ -1698,6 +1820,16 @@ msgid ""
 "attire or paired with casual weekend wear, this versatile coat ensures a "
 "polished appearance for any occasion."
 msgstr ""
+"Este elegante casaco longo com cinto é uma peça atemporal para qualquer "
+"guarda-roupa, oferecendo uma silhueta sofisticada em um tom bege clássico. "
+"Com um corte limpo e de alfaiataria, proporciona aquecimento e estrutura, "
+"sendo ideal para os meses mais frios. O cinto ajustável na cintura permite "
+"marcar a silhueta para um caimento impecável ou usá-lo aberto para um visual "
+"mais descontraído. Com lapelas chanfradas e bolsos laterais discretos, esta "
+"peça combina perfeitamente detalhes funcionais com um estilo refinado. Seja "
+"sobreposto a trajes de trabalho ou combinado com looks casuais de fim de "
+"semana, este casaco versátil garante uma aparência elegante para qualquer "
+"ocasião."
 
 #. module: clothing_boutique
 #: model_terms:product.template,description_ecommerce:clothing_boutique.product_template_56
@@ -1774,6 +1906,8 @@ msgid ""
 "Timeless clothing, curated with care for modern wardrobes. Discover pieces "
 "designed to last beyond the season."
 msgstr ""
+"Roupas atemporais, selecionadas com cuidado para guarda-roupas modernos. "
+"Descubra peças pensadas para durar além da estação."
 
 #. module: clothing_boutique
 #: model:product.public.category,name:clothing_boutique.product_public_category_15
@@ -1851,6 +1985,9 @@ msgid ""
 "and a sense of continuity across every piece we create.<br/>\n"
 "                                        <br/>"
 msgstr ""
+"Honramos a tradição ao unir trabalho artesanal atemporal, detalhes "
+"cuidadosos e um senso de continuidade em cada peça que criamos.<br/>\n"
+"                                        <br/>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.welcome_article_body
@@ -1954,6 +2091,10 @@ msgid ""
 "<br/>\n"
 "                                            <br/>"
 msgstr ""
+"Sua mensagem foi enviada.<br/>\n"
+"                                            Entraremos em contato em "
+"breve.<br/>\n"
+"                                            <br/>"
 
 #. module: clothing_boutique
 #: model_terms:ir.ui.view,arch_db:clothing_boutique.view_page_contactus

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-23 18:32+0000\n"
-"PO-Revision-Date: 2026-11-05 11:40+0000\n"
+"PO-Revision-Date: 2026-11-27 19:11+0000\n"
 "Last-Translator: \"Noemi Pla Garcia (nopl)\" <nopl@odoo.com>\n"
 "Language-Team: Spanish <https://translate.odoo.com/projects/odoo-20/"
 "night_clubs/es/>\n"
@@ -18,27 +18,27 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_14
 msgid "14-18 Summer Nights"
-msgstr ""
+msgstr "14-18 Noches de verano"
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_50_product_template
 msgid "3cl blanco shot."
-msgstr ""
+msgstr "Chupito de 3 cl de tequila blanco."
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_52_product_template
 msgid "4cl pour of blended whisky. Ice on request."
-msgstr ""
+msgstr "Copa de 4 cl de whisky blended. Hielo a petición."
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_5
 msgid "90-2000s"
-msgstr ""
+msgstr "Años 90-2000"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -48,6 +48,10 @@ msgid ""
 "                💡\n"
 "            </i>"
 msgstr ""
+"<i class=\"o_editor_banner_icon mb-3 fst-normal\" data-oe-aria-label=\"Banner"
+"                 Info\">\n"
+"                💡\n"
+"            </i>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -83,6 +87,9 @@ msgid ""
 "                                    <span class=\"visually-hidden\">Next</"
 "span>"
 msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">"
+"Siguiente</span>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -91,6 +98,9 @@ msgid ""
 "                                    <span class=\"visually-"
 "hidden\">Previous</span>"
 msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">"
+"Anterior</span>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -103,7 +113,7 @@ msgstr ""
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "<span class=\"h1-fs\">Basics</span>"
-msgstr "<span class=\"h1-fs\">Básicos</span>"
+msgstr "<span class=\"h1-fs\">Conceptos básicos</span>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -170,8 +180,7 @@ msgstr "<span class=\"s_website_form_label_content\">Empresa</span>"
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.contactus
 msgid "<span class=\"s_website_form_label_content\">Email To</span>"
-msgstr ""
-"<span class=\"s_website_form_label_content\">Correo electrónico a</span>"
+msgstr "<span class=\"s_website_form_label_content\">Enviar a</span>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.contactus
@@ -233,12 +242,16 @@ msgid ""
 "<strong>Accounting</strong>: Keep finances under control with automated "
 "invoicing, reconciliations, and reporting."
 msgstr ""
+"<strong>Contabilidad</strong>: mantén las finanzas bajo control con "
+"facturación automatizada, conciliaciones e informes."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "<strong>Analytics</strong>: Measure engagement, clicks, and follower growth."
 msgstr ""
+"<strong>Analítica</strong>: mide la interacción, los clics y el crecimiento "
+"de seguidores."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -251,6 +264,9 @@ msgid ""
 "<strong>Automate confirmations</strong>: Set up email templates for tickets "
 "to save staff time and improve customer experience."
 msgstr ""
+"<strong>Automatiza las confirmaciones</strong>: configura plantillas de "
+"correo electrónico para las entradas para ahorrar tiempo al personal y "
+"mejorar la experiencia del cliente."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -258,6 +274,8 @@ msgid ""
 "<strong>Email Marketing</strong>: Send newsletters to announce new events or "
 "loyalty discounts."
 msgstr ""
+"<strong>Marketing por correo electrónico</strong>: envía boletines para "
+"anunciar nuevos eventos o descuentos de fidelización."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -265,17 +283,23 @@ msgid ""
 "<strong>Emails</strong>: Configure automatic confirmation emails with event "
 "details."
 msgstr ""
+"<strong>Correos electrónicos</strong>: configura correos automáticos de "
+"confirmación con los detalles del evento."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "<strong>Engagement features to use:</strong>"
 msgstr ""
+"<strong>Funciones de fidelización e interacción que puedes aprovechar:</"
+"strong>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "<strong>Events</strong>: Manage schedules, bookings, and attendee check-ins."
 msgstr ""
+"<strong>Eventos</strong>: gestiona horarios, reservas y el control de acceso "
+"de los asistentes."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -283,17 +307,21 @@ msgid ""
 "<strong>Events</strong>: Set up event categories (VIP vs. General "
 "Admission), manage capacities, and track attendees."
 msgstr ""
+"<strong>Eventos</strong>: crea categorías de entradas (VIP frente a entrada "
+"general), gestiona aforos y controla la asistencia."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "<strong>How to optimize bar operations:</strong>"
-msgstr ""
+msgstr "<strong>Cómo optimizar la operativa de barra:</strong>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "<strong>Integration</strong>: Link with Inventory for accurate stock levels."
 msgstr ""
+"<strong>Integración</strong>: vincula con Inventario para mantener niveles "
+"de stock precisos."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -301,12 +329,16 @@ msgid ""
 "<strong>Integration</strong>: Publish simultaneously across multiple "
 "platforms."
 msgstr ""
+"<strong>Integración</strong>: publica de forma simultánea en varias "
+"plataformas."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "<strong>Inventory sync</strong>: Automatic stock updates when items are sold."
 msgstr ""
+"<strong>Sincronización de inventario</strong>: actualización automática del "
+"stock al vender cada artículo."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -314,17 +346,21 @@ msgid ""
 "<strong>Inventory</strong>: Track every bottle, mixer, and accessory in real "
 "time."
 msgstr ""
+"<strong>Inventario</strong>: controla cada botella, refresco y accesorio en "
+"tiempo real."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "<strong>Key features to use:</strong>"
-msgstr ""
+msgstr "<strong>Funciones clave que puedes utilizar:</strong>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "<strong>Multiple bars</strong>: Configure separate PoS for each bar station."
 msgstr ""
+"<strong>Varias barras</strong>: configura un TPV independiente para cada "
+"barra del local."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -332,6 +368,8 @@ msgid ""
 "<strong>Payments</strong>: Accept multiple methods (cash, card, mobile "
 "payments)."
 msgstr ""
+"<strong>Pagos</strong>: acepta múltiples métodos de pago (efectivo, tarjeta "
+"y pago móvil)."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -339,6 +377,8 @@ msgid ""
 "<strong>Payroll</strong>: Manage staff salaries, bonuses, and contracts "
 "seamlessly."
 msgstr ""
+"<strong>Nóminas</strong>: gestiona salarios, incentivos y contratos del "
+"personal sin complicaciones."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -346,6 +386,8 @@ msgid ""
 "<strong>Plan shifts with Planning</strong>: Organize staff schedules and "
 "ensure enough people at the bar, entrance, and security."
 msgstr ""
+"<strong>Planifica turnos con Planificación</strong>: organiza los cuadrantes "
+"del personal y garantiza cobertura suficiente en barra, puerta y seguridad."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -353,6 +395,8 @@ msgid ""
 "<strong>Point of Sale</strong>: Add drinks as products with categories "
 "(cocktails, beers, shots)."
 msgstr ""
+"<strong>Punto de venta</strong>: añade las bebidas como productos "
+"organizados por categorías (cócteles, cervezas, chupitos)."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -360,6 +404,8 @@ msgid ""
 "<strong>Point of Sale</strong>: Configure products as ticket types for on-"
 "the-spot sales."
 msgstr ""
+"<strong>Punto de venta</strong>: configura productos como tipos de entrada "
+"para la venta directa en taquilla."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -367,6 +413,8 @@ msgid ""
 "<strong>Point of Sale</strong>: Sell tickets or drinks at the entrance and "
 "bar with seamless payments."
 msgstr ""
+"<strong>Punto de venta</strong>: vende entradas o consumiciones en la puerta "
+"y en la barra con cobros sencillos."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -374,28 +422,38 @@ msgid ""
 "<strong>Purchase</strong>: Automate supplier management and resupply of "
 "drinks and consumables."
 msgstr ""
+"<strong>Compras</strong>: automatiza la gestión de proveedores y la "
+"reposición de bebidas y consumibles."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "<strong>QR Codes</strong>: Scan at the entrance for seamless check-ins."
 msgstr ""
+"<strong>Códigos QR</strong>: escanéalos en la entrada para un control de "
+"acceso rápido y fluido."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "<strong>Reports</strong>: Track how many people bought tickets at the door."
 msgstr ""
+"<strong>Informes</strong>: consulta cuántas personas compraron su entrada en "
+"puerta."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "<strong>Scheduling</strong>: Plan posts around key events."
 msgstr ""
+"<strong>Programación</strong>: planifica publicaciones en torno a tus "
+"eventos principales."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "<strong>Screens</strong>: Use touchscreens or tablets for fast order-taking."
 msgstr ""
+"<strong>Pantallas</strong>: utiliza pantallas táctiles o tabletas para tomar "
+"comandas a toda velocidad."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -403,6 +461,9 @@ msgid ""
 "<strong>Segment fans</strong>: Use Social Marketing and Email Marketing to "
 "target VIPs differently from casual visitors."
 msgstr ""
+"<strong>Segmenta a tu público</strong>: utiliza Marketing social y Marketing "
+"por correo electrónico para dirigirte de forma diferenciada a clientes VIP y "
+"asistentes ocasionales."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -410,6 +471,8 @@ msgid ""
 "<strong>Social Marketing</strong>: Boost visibility with integrated "
 "campaigns on Instagram, Facebook, YouTube, and X."
 msgstr ""
+"<strong>Marketing social</strong>: impulsa tu visibilidad con campañas "
+"integradas en Instagram, Facebook, YouTube y X."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -424,6 +487,8 @@ msgid ""
 "<strong>Targeting</strong>: Tailor campaigns for VIP guests vs. general "
 "audience."
 msgstr ""
+"<strong>Segmentación</strong>: adapta tus campañas para clientes VIP frente "
+"al público general."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -431,6 +496,8 @@ msgid ""
 "<strong>Tracking</strong>: Monitor costs per supplier and optimize "
 "negotiations."
 msgstr ""
+"<strong>Seguimiento</strong>: supervisa los costes por proveedor y optimiza "
+"las negociaciones."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -438,11 +505,13 @@ msgid ""
 "<strong>Use Dashboards</strong>: Create tailored dashboards to track "
 "revenue, ticket sales, bar performance, and costs at a glance."
 msgstr ""
+"<strong>Usa tableros</strong>: crea tableros personalizados para controlar "
+"de un vistazo ingresos, venta de entradas, rendimiento de barra y costes."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "<strong>Ways to leverage Odoo Purchase:</strong>"
-msgstr ""
+msgstr "<strong>Cómo sacar partido a Compras de Odoo:</strong>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -450,6 +519,8 @@ msgid ""
 "<strong>Website</strong>: Design a branded landing page for upcoming events "
 "with integrated e-commerce checkout."
 msgstr ""
+"<strong>Sitio web</strong>: diseña una página de aterrizaje con tu imagen de "
+"marca para próximos eventos con proceso de compra integrado."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -457,6 +528,8 @@ msgid ""
 "<strong>Website</strong>: Sell event tickets online and deliver "
 "confirmations with QR codes."
 msgstr ""
+"<strong>Sitio web</strong>: vende entradas en línea y envía confirmaciones "
+"con códigos QR."
 
 #. module: night_clubs
 #: model:product.public.category,name:night_clubs.product_public_category_2
@@ -471,33 +544,37 @@ msgstr "Edad"
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_62_product_template
 msgid "Alcholic Drink 1"
-msgstr ""
+msgstr "Bebida alcohólica 1"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_61_product_template
 msgid "Alcoholic Drink 2"
-msgstr ""
+msgstr "Bebida alcohólica 2"
 
 #. module: night_clubs
 #: model:pos.category,name:night_clubs.pos_category_cocktails
 msgid "Alcoholic Drinks"
-msgstr ""
+msgstr "Bebidas alcohólicas"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.ir_ui_view_3858
 msgid "All Parties"
-msgstr ""
+msgstr "Todas las fiestas"
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_45_product_template
 msgid "All the zest without the alcohol: lime, mint, sugar, and soda over ice."
 msgstr ""
+"Todo el frescor cítrico sin alcohol: lima, hierbabuena, azúcar y soda con "
+"hielo."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid ""
 "Also check out Email Marketing for Email Newsletter management &amp; sending."
 msgstr ""
+"Consulta también Marketing por correo electrónico para la gestión y el envío "
+"de boletines."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -505,6 +582,9 @@ msgid ""
 "Also use a barcode scanner to check in registered guests at the entrance "
 "using the <strong>Barcode app</strong>."
 msgstr ""
+"Utiliza también un lector de códigos de barras para registrar la entrada de "
+"los asistentes con reserva mediante la aplicación <strong>Código de barras</"
+"strong>."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -512,6 +592,8 @@ msgid ""
 "An unforgettable nightlife experience. I highly recommend the signature "
 "cocktails, simply amazing."
 msgstr ""
+"Una experiencia nocturna inolvidable. Recomiendo totalmente los cócteles de "
+"autor, sencillamente espectaculares."
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_44_product_template
@@ -521,7 +603,7 @@ msgstr "Aperol Spritz"
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_44_product_template
 msgid "Aperol, prosecco and soda on ice with orange slice."
-msgstr ""
+msgstr "Aperol, prosecco y soda con hielo y una rodaja de naranja."
 
 #. module: night_clubs
 #: model:product.public.category,name:night_clubs.product_public_category_1
@@ -531,17 +613,17 @@ msgstr "Ropa"
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.ir_ui_view_3858
 msgid "Back to Parties"
-msgstr ""
+msgstr "Volver a fiestas"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "Bar Sales 🍸"
-msgstr ""
+msgstr "Ventas en barra 🍸"
 
 #. module: night_clubs
 #: model:product.category,name:night_clubs.product_category_19
 msgid "Bar Service"
-msgstr ""
+msgstr "Servicio de barra"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -550,16 +632,19 @@ msgid ""
 "makes it easy to handle fast-paced drink sales, manage tabs, and process "
 "payments quickly—all while updating your inventory."
 msgstr ""
+"Las barras son el motor de ingresos de tu discoteca. El <strong>TPV</strong> "
+"de Odoo facilita una venta rápida de consumiciones, la gestión de cuentas "
+"abiertas y el cobro ágil, actualizando tu inventario al instante."
 
 #. module: night_clubs
 #: model:event.event,subtitle:night_clubs.event_event_2
 msgid "Bass, bars, and beats — hip-hop all night long"
-msgstr ""
+msgstr "Graves, rimas y ritmo: hip-hop durante toda la noche"
 
 #. module: night_clubs
 #: model:product.category,name:night_clubs.product_category_15
 msgid "Beers"
-msgstr ""
+msgstr "Cervezas"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -568,6 +653,9 @@ msgid ""
 "<strong>Purchase</strong> app, you can manage suppliers, automate "
 "replenishment orders, and track costs."
 msgstr ""
+"Detrás de la fiesta, una reposición eficiente mantiene todo en marcha. Con "
+"la aplicación <strong>Compras</strong> de Odoo puedes gestionar proveedores, "
+"automatizar pedidos de reabastecimiento y controlar costes."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_3
@@ -576,11 +664,14 @@ msgid ""
 "the night that sets the club on fire with the best of salsa, bachata, "
 "reggaeton, and cumbia."
 msgstr ""
+"Sube la temperatura de la pista con <strong>Viernes de Fiebre Latina</strong>"
+": la noche que enciende la sala con lo mejor de salsa, bachata, reguetón y "
+"cumbia."
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_44_product_template
 msgid "Bubbly bittersweet classic."
-msgstr ""
+msgstr "Clásico burbujeante y ligeramente amargo."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -590,47 +681,47 @@ msgstr "Indicador de carrusel"
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_48_product_template
 msgid "Chilled Italian prosecco by the glass."
-msgstr ""
+msgstr "Copa de prosecco italiano bien frío."
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_53_product_template
 msgid "Chilled cola 25cl bottle."
-msgstr ""
+msgstr "Botellín de refresco de cola frío de 25 cl."
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_51_product_template
 msgid "Classic G&T."
-msgstr ""
+msgstr "Gin-tonic clásico."
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_47_product_template
 msgid "Classic bottled lager."
-msgstr ""
+msgstr "Cerveza rubia clásica en botellín."
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_51_product_template
 msgid "Classic gin and tonic with citrus garnish."
-msgstr ""
+msgstr "Gin-tonic clásico con toque cítrico."
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_57_product_template
 msgid "Cloakroom Token"
-msgstr ""
+msgstr "Ficha de guardarropa"
 
 #. module: night_clubs
 #: model:product.category,name:night_clubs.product_category_14
 msgid "Cocktails"
-msgstr ""
+msgstr "Cócteles"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_53_product_template
 msgid "Cola 25cl"
-msgstr ""
+msgstr "Refresco de cola 25 cl"
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_47_product_template
 msgid "Cold, crisp European lager in 33cl bottle."
-msgstr ""
+msgstr "Cerveza rubia europea fría y refrescante en botellín de 33 cl."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_3
@@ -638,16 +729,18 @@ msgid ""
 "Come with a partner or find one on the dance floor — everyone dances at "
 "Latin Fever."
 msgstr ""
+"Ven en pareja o encuéntrala en la pista: en Fiebre Latina baila todo el "
+"mundo."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "Consumables Resupply 📦"
-msgstr ""
+msgstr "Reposición de consumibles 📦"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.contactus
 msgid "Contact us"
-msgstr "Contáctenos"
+msgstr "Contacta con nosotros"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.contactus
@@ -666,21 +759,23 @@ msgid ""
 "Create floorplans, manage product categories, discounts, and customer "
 "accounts straight from the Point of Sale app."
 msgstr ""
+"Crea planos de sala y gestiona categorías de productos, descuentos y cuentas "
+"de clientes directamente desde la aplicación Punto de venta."
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_48_product_template
 msgid "Crisp and bubbly."
-msgstr ""
+msgstr "Fresco y burbujeante."
 
 #. module: night_clubs
 #: model:product.public.category,name:night_clubs.product_public_category_7
 msgid "Decor"
-msgstr ""
+msgstr "Decoración"
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_6
 msgid "Disco"
-msgstr ""
+msgstr "Disco"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -690,12 +785,13 @@ msgstr "¿Quieres saber más?"
 #. module: night_clubs
 #: model:event.tag.category,name:night_clubs.event_tag_category_3
 msgid "Dress Code"
-msgstr ""
+msgstr "Código de vestimenta"
 
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_1
 msgid "Dress to impress with our exclusive clubwear collection."
 msgstr ""
+"Viste para impresionar con nuestra exclusiva colección de ropa de fiesta."
 
 #. module: night_clubs
 #: model:product.public.category,name:night_clubs.product_public_category_3
@@ -705,22 +801,22 @@ msgstr "Bebidas"
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_10
 msgid "Drum & Bass"
-msgstr ""
+msgstr "Drum & Bass"
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_11
 msgid "EDM"
-msgstr ""
+msgstr "EDM"
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_49_product_template
 msgid "Easy-drinking red wine served by the glass."
-msgstr ""
+msgstr "Vino tinto suave y fácil de beber servido por copa."
 
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_2
 msgid "Elevate your look with must-have accessories for a night out."
-msgstr ""
+msgstr "Completa tu look con accesorios imprescindibles para salir de fiesta."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
@@ -729,31 +825,35 @@ msgid ""
 "a night of raw beats, hypnotic rhythms, and immersive visuals. Lose yourself "
 "to the pulse of Berlin-inspired underground techno, right here in your city."
 msgstr ""
+"Adéntrate en lo más profundo del sonido con <strong>Sesión Techno "
+"Underground</strong>: una noche de ritmos contundentes, bases hipnóticas y "
+"visuales envolventes. Déjate llevar por el pulso del techno underground "
+"inspirado en Berlín sin salir de tu ciudad."
 
 #. module: night_clubs
 #: model:event.event.ticket,description:night_clubs.event_event_ticket_7
 msgid "Entrance"
-msgstr ""
+msgstr "Entrada"
 
 #. module: night_clubs
 #: model:event.type.ticket,name:night_clubs.event_type_ticket_1
 msgid "Entrance Ticket"
-msgstr ""
+msgstr "Entrada general"
 
 #. module: night_clubs
 #: model:event.type.ticket,name:night_clubs.event_type_ticket_2
 msgid "Entrance Ticket + VIP Table"
-msgstr ""
+msgstr "Entrada + mesa VIP"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_43_product_template
 msgid "Espresso Martini"
-msgstr ""
+msgstr "Espresso Martini"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "Fan Engagement 📣"
-msgstr ""
+msgstr "Fidelización del público 📣"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
@@ -761,6 +861,8 @@ msgid ""
 "For those who live for the rhythm, this is more than a party — it’s a "
 "movement."
 msgstr ""
+"Para quienes viven por el ritmo, esto es mucho más que una fiesta: es un "
+"movimiento."
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_42_product_template
@@ -768,11 +870,13 @@ msgid ""
 "Fresh lime, mint, white rum, sugar and soda over crushed ice. House-favorite "
 "crowd pleaser."
 msgstr ""
+"Lima fresca, hierbabuena, ron blanco, azúcar y soda sobre hielo picado. El "
+"favorito indiscutible de la casa."
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_46_product_template
 msgid "Fruity, hoppy IPA served fresh on draft."
-msgstr ""
+msgstr "Cerveza IPA afrutada y lupulada recién tirada de barril."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
@@ -781,31 +885,35 @@ msgid ""
 "ultimate glow-in-the-dark experience, where black lights, neon body paint, "
 "and electrifying beats come together for one unforgettable party."
 msgstr ""
+"¡Prepárate para iluminar la pista de baile! <strong>Noches de Neón</strong> "
+"es la experiencia definitiva que brilla en la oscuridad, donde la luz negra, "
+"la pintura corporal fluorescente y los ritmos electrizantes se unen en una "
+"fiesta inolvidable."
 
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_8
 msgid "Get the beats that keep the party alive."
-msgstr ""
+msgstr "Consigue los temas que mantienen viva la fiesta."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
 msgid "Get your entrace tickets now!&amp;nbsp;"
-msgstr ""
+msgstr "¡Consigue ya tus entradas!&amp;nbsp;"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_51_product_template
 msgid "Gin & Tonic"
-msgstr ""
+msgstr "Gin-tonic"
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_7
 msgid "Hip Hop"
-msgstr ""
+msgstr "Hip-hop"
 
 #. module: night_clubs
 #: model:event.event,name:night_clubs.event_event_2
 msgid "Hip-Hop Takeover"
-msgstr ""
+msgstr "Noche Hip-Hop"
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_8
@@ -815,17 +923,17 @@ msgstr "Casa"
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_46_product_template
 msgid "House IPA on tap."
-msgstr ""
+msgstr "IPA de la casa de barril."
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_49_product_template
 msgid "House Red Wine Glass"
-msgstr ""
+msgstr "Copa de vino tinto de la casa"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_46_product_template
 msgid "IPA Draft Pint"
-msgstr ""
+msgstr "Pinta de IPA de barril"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -839,7 +947,7 @@ msgstr ""
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_6
 msgid "Indulge in luxury with our exclusive VIP experiences."
-msgstr ""
+msgstr "Date un capricho de lujo con nuestras exclusivas experiencias VIP."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
@@ -848,6 +956,9 @@ msgid ""
 "Whether you’re here to dance till sunrise or just vibe in the glow, this is "
 "the event you don’t want to miss."
 msgstr ""
+"Únete a cientos de asistentes en una noche que brilla más que ninguna otra. "
+"Tanto si vienes a bailar hasta el amanecer como a disfrutar del ambiente "
+"fluorescente, este es el evento que no te puedes perder."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -861,22 +972,22 @@ msgstr ""
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_47_product_template
 msgid "Lager Bottle 33cl"
-msgstr ""
+msgstr "Botellín de cerveza rubia 33 cl"
 
 #. module: night_clubs
 #: model:event.event,name:night_clubs.event_event_3
 msgid "Latin Fever Friday"
-msgstr ""
+msgstr "Viernes de Fiebre Latina"
 
 #. module: night_clubs
 #: model:event.event,subtitle:night_clubs.event_event_1
 msgid "Light up the dance floor — the night shines neon bright"
-msgstr ""
+msgstr "Ilumina la pista de baile: la noche brilla con luz de neón"
 
 #. module: night_clubs
 #: model:event.event,subtitle:night_clubs.event_event_4
 msgid "Lose yourself in deep beats and Berlin-style techno"
-msgstr ""
+msgstr "Déjate llevar por bajos profundos y techno al estilo berlinés"
 
 #. module: night_clubs
 #: model:product.public.category,name:night_clubs.product_public_category_5
@@ -886,12 +997,12 @@ msgstr "Mercancía"
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_58_product_template
 msgid "Mojito Bottles"
-msgstr ""
+msgstr "Botellas para mojito"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_42_product_template
 msgid "Mojito Signature"
-msgstr ""
+msgstr "Mojito de la casa"
 
 #. module: night_clubs
 #: model:product.public.category,name:night_clubs.product_public_category_8
@@ -901,12 +1012,12 @@ msgstr "Música"
 #. module: night_clubs
 #: model:event.tag.category,name:night_clubs.event_tag_category_2
 msgid "Music Genre"
-msgstr ""
+msgstr "Estilo musical"
 
 #. module: night_clubs
 #: model:event.event,name:night_clubs.event_event_1
 msgid "Neon Nights: Glow Party"
-msgstr ""
+msgstr "Noches de Neón: Fiesta Flúor"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -916,7 +1027,7 @@ msgstr "Siguiente"
 #. module: night_clubs
 #: model:event.type,name:night_clubs.event_type_1
 msgid "Night Club Event"
-msgstr ""
+msgstr "Evento de discoteca"
 
 #. module: night_clubs
 #: model:ir.module.module,shortdesc:base.module_night_clubs
@@ -930,11 +1041,15 @@ msgid ""
 "strong> app lets you post content, run campaigns, and connect with fans "
 "across Instagram, Facebook, X, and YouTube—all from one dashboard."
 msgstr ""
+"El ocio nocturno vive de la comunidad y la expectación. La aplicación "
+"<strong>Marketing social</strong> de Odoo te permite publicar contenido, "
+"lanzar campañas y conectar con tus seguidores en Instagram, Facebook, X y "
+"YouTube desde un único panel."
 
 #. module: night_clubs
 #: model:pos.category,name:night_clubs.pos_category_soft_drinks
 msgid "Non-Alcoholic Drinks"
-msgstr ""
+msgstr "Bebidas sin alcohol"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -943,6 +1058,10 @@ msgid ""
 "<strong>Point of Sale (PoS)</strong>, you can sell tickets at the entrance "
 "quickly, accept cash or card, and issue receipts instantly."
 msgstr ""
+"No todo el mundo compra por adelantado: muchos clientes prefieren improvisar "
+"su salida nocturna. Con <strong>Punto de venta (TPV)</strong> de Odoo puedes "
+"vender entradas en puerta rápidamente, aceptar efectivo o tarjeta y emitir "
+"tickets al instante."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -961,37 +1080,37 @@ msgstr ""
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_57_product_template
 msgid "One item storage."
-msgstr ""
+msgstr "Consigna para una prenda o bolso."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.ir_ui_view_3822
 msgid "Parties"
-msgstr ""
+msgstr "Fiestas"
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_54_product_template
 msgid "Perfect for G&Ts."
-msgstr ""
+msgstr "Perfecta para combinados y gin-tonics."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "Point of Sale App Documentation"
-msgstr ""
+msgstr "Documentación de la aplicación Punto de venta"
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_4
 msgid "Pop"
-msgstr ""
+msgstr "Pop"
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_50_product_template
 msgid "Premium blanco tequila 3cl. Salt and lime on request."
-msgstr ""
+msgstr "Tequila blanco premium de 3 cl. Sal y lima a petición."
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_54_product_template
 msgid "Premium tonic water 20cl, ideal for mixers."
-msgstr ""
+msgstr "Agua tónica premium de 20 cl, ideal para combinados."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -1001,12 +1120,12 @@ msgstr "Anterior"
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_48_product_template
 msgid "Prosecco Glass"
-msgstr ""
+msgstr "Copa de prosecco"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "Purchase Documentation"
-msgstr ""
+msgstr "Documentación de Compras"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -1016,33 +1135,33 @@ msgstr "Contacto"
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_42_product_template
 msgid "Refreshing mint-lime mojito, made to order."
-msgstr ""
+msgstr "Refrescante mojito de lima y hierbabuena preparado al momento."
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_12
 msgid "Reggaeton"
-msgstr ""
+msgstr "Reguetón"
 
 #. module: night_clubs
 #: model:event.event.ticket,name:night_clubs.event_event_ticket_1
 msgid "Registration for Hip-Hop Takeover"
-msgstr ""
+msgstr "Inscripción para Noche Hip-Hop"
 
 #. module: night_clubs
 #: model:event.event.ticket,name:night_clubs.event_event_ticket_3
 msgid "Registration for Latin Fever Friday"
-msgstr ""
+msgstr "Inscripción para Viernes de Fiebre Latina"
 
 #. module: night_clubs
 #: model:event.event.ticket,name:night_clubs.event_event_ticket_5
 msgid "Registration for Neon Nights : Glow Party"
-msgstr ""
+msgstr "Inscripción para Noches de Neón: Fiesta Flúor"
 
 #. module: night_clubs
 #: model:event.event.ticket,name:night_clubs.event_event_ticket_7
 #: model:event.event.ticket,name:night_clubs.event_event_ticket_8
 msgid "Registration for Techno Undergound"
-msgstr ""
+msgstr "Inscripción para Techno Underground"
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_56_product_template
@@ -1050,6 +1169,8 @@ msgid ""
 "Reserved table and 70cl premium vodka with mixers and garnish. Priority "
 "entry included."
 msgstr ""
+"Mesa reservada y botella de 70 cl de vodka premium con refrescos y "
+"guarnición. Incluye acceso prioritario."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -1073,7 +1194,7 @@ msgstr ""
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_4
 msgid "Secure your spot for unforgettable nights and events."
-msgstr ""
+msgstr "Asegura tu sitio para noches y eventos inolvidables."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -1083,7 +1204,7 @@ msgstr "Ver todo"
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
 msgid "See all<span class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
-msgstr ""
+msgstr "Ver todo<span class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -1095,36 +1216,44 @@ msgid ""
 "            experiences and digital QR codes that guests present at the door."
 "<strong>How to maximize this flow:</strong>"
 msgstr ""
+"Vender entradas en línea permite a tus clientes planificar con antelación, "
+"elegir entre entrada VIP o general y recibir confirmación inmediata. Las "
+"aplicaciones <strong>Sitio web</strong> y <strong>Eventos</strong> de Odoo "
+"simplifican todo el proceso, ofreciendo una compra fluida\n"
+"            y códigos QR digitales que los asistentes presentan en la "
+"entrada.<strong>Cómo sacar el máximo partido a este flujo:</strong>"
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_53_product_template
 msgid "Serve cold."
-msgstr ""
+msgstr "Servir bien frío."
 
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_3
 msgid "Shop our signature cocktails and party essentials."
-msgstr ""
+msgstr "Descubre nuestros cócteles de autor y esenciales de fiesta."
 
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_5
 msgid "Show your love for the club with branded gear."
-msgstr ""
+msgstr "Presume de sala con nuestra ropa y artículos oficiales."
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_57_product_template
 msgid "Single coat or bag storage for the night. Non-transferable."
 msgstr ""
+"Depósito individual de una prenda o bolso durante toda la noche. "
+"Intransferible."
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_52_product_template
 msgid "Single pour, 4cl."
-msgstr ""
+msgstr "Servicio individual de 4 cl."
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_49_product_template
 msgid "Smooth house red."
-msgstr ""
+msgstr "Tinto suave de la casa."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -1135,22 +1264,22 @@ msgstr "Documentación sobre Marketing social"
 #: model:product.category,name:night_clubs.product_category_18
 #: model:product.template,name:night_clubs.product_product_59_product_template
 msgid "Soft Drinks"
-msgstr ""
+msgstr "Refrescos"
 
 #. module: night_clubs
 #: model:ir.actions.server,name:night_clubs.soft_dependency_server_action
 msgid "Soft dependency"
-msgstr ""
+msgstr "Dependencia flexible"
 
 #. module: night_clubs
 #: model:product.category,name:night_clubs.product_category_17
 msgid "Spirits & Shots"
-msgstr ""
+msgstr "Destilados y chupitos"
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_55_product_template
 msgid "Stay hydrated."
-msgstr ""
+msgstr "Mantente hidratado."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
@@ -1159,16 +1288,20 @@ msgid ""
 "<strong>Hip-Hop Takeover</strong> brings you the best in old-school classics "
 "and today’s hottest tracks, blended seamlessly by our live DJs."
 msgstr ""
+"Adéntrate en una noche donde los graves golpean con más fuerza y el ritmo no "
+"se detiene. <strong>Noche Hip-Hop</strong> te trae lo mejor de los clásicos "
+"de la vieja escuela y los éxitos más actuales, mezclados en directo por "
+"nuestros DJ residentes."
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_55_product_template
 msgid "Still Water 50cl"
-msgstr ""
+msgstr "Agua sin gas 50 cl"
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_55_product_template
 msgid "Still mineral water 50cl bottle."
-msgstr ""
+msgstr "Botella de agua mineral sin gas de 50 cl."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.contactus
@@ -1178,17 +1311,17 @@ msgstr "Enviar"
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_3
 msgid "Techno"
-msgstr ""
+msgstr "Techno"
 
 #. module: night_clubs
 #: model:event.event,name:night_clubs.event_event_4
 msgid "Techno Underground"
-msgstr ""
+msgstr "Techno Underground"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_50_product_template
 msgid "Tequila Shot"
-msgstr ""
+msgstr "Chupito de tequila"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -1197,6 +1330,9 @@ msgid ""
 "hip-hop anthems. Step into the lights and lose yourself in the energy of the "
 "crowd."
 msgstr ""
+"Los mejores DJ de la ciudad mantienen la pista encendida toda la noche, "
+"desde house hasta himnos de hip-hop. Entra bajo los focos y déjate llevar "
+"por la energía del público."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
@@ -1204,16 +1340,20 @@ msgid ""
 "The mic is hot, the floor is packed, and the party doesn’t slow down until "
 "sunrise."
 msgstr ""
+"El micro echa humo, la pista está a rebosar y la fiesta no baja el ritmo "
+"hasta el amanecer."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
 msgid "This place is perfect for parties or a fun night out with friends."
 msgstr ""
+"Este local es perfecto para celebrar fiestas o salir a divertirse una noche "
+"con amigos."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "Ticket Sales at the Entrance 🚪"
-msgstr ""
+msgstr "Venta de entradas en taquilla 🚪"
 
 #. module: night_clubs
 #: model:pos.category,name:night_clubs.pos_category_4
@@ -1224,38 +1364,38 @@ msgstr "Tickets"
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_54_product_template
 msgid "Tonic Water 20cl"
-msgstr ""
+msgstr "Tónica 20 cl"
 
 #. module: night_clubs
 #: model:event.tag,name:night_clubs.event_tag_9
 msgid "Trance"
-msgstr ""
+msgstr "Trance"
 
 #. module: night_clubs
 #: model_terms:product.public.category,website_description:night_clubs.product_public_category_7
 msgid "Transform your space with our stylish party decor."
-msgstr ""
+msgstr "Transforma tu espacio con nuestra decoración de fiesta con estilo."
 
 #. module: night_clubs
 #: model:event.event,subtitle:night_clubs.event_event_3
 msgid "Turn up the heat with salsa, bachata & reggaeton vibes"
-msgstr ""
+msgstr "Sube la temperatura a ritmo de salsa, bachata y reguetón"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
 #: model_terms:ir.ui.view,arch_db:night_clubs.ir_ui_view_3315
 msgid "Upcoming Parties"
-msgstr ""
+msgstr "Próximas fiestas"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_56_product_template
 msgid "VIP Bottle Service Vodka"
-msgstr ""
+msgstr "Reservado VIP con botella de vodka"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_9_product_template
 msgid "VIP Entrance"
-msgstr ""
+msgstr "Entrada VIP"
 
 #. module: night_clubs
 #: model:event.event.ticket,description:night_clubs.event_event_ticket_8
@@ -1263,22 +1403,22 @@ msgstr ""
 #: model:event.event.ticket,name:night_clubs.event_event_ticket_4
 #: model:event.event.ticket,name:night_clubs.event_event_ticket_6
 msgid "VIP Entrance & Table"
-msgstr ""
+msgstr "Entrada VIP y mesa reservada"
 
 #. module: night_clubs
 #: model:product.public.category,name:night_clubs.product_public_category_6
 msgid "VIP Packages"
-msgstr ""
+msgstr "Paquetes VIP"
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_56_product_template
 msgid "VIP table + 70cl vodka, mixers included."
-msgstr ""
+msgstr "Mesa VIP + 70 cl de vodka, refrescos incluidos."
 
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_43_product_template
 msgid "Velvety pick‑me‑up with real espresso."
-msgstr ""
+msgstr "Combinado aterciopelado con auténtico café expreso."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.homepage
@@ -1286,16 +1426,19 @@ msgid ""
 "Vibrant and energetic, great atmosphere and fantastic music. Especially the "
 "late-night dance parties."
 msgstr ""
+"Vibrante y lleno de energía, con un ambiente genial y música fantástica, "
+"especialmente en las sesiones de baile de madrugada."
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_45_product_template
 msgid "Virgin Mojito"
-msgstr ""
+msgstr "Mojito sin alcohol"
 
 #. module: night_clubs
 #: model_terms:product.template,description:night_clubs.product_product_43_product_template
 msgid "Vodka, espresso, coffee liqueur, and vanilla syrup with a silky crema."
 msgstr ""
+"Vodka, café expreso, licor de café y sirope de vainilla con una crema sedosa."
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -1305,22 +1448,22 @@ msgstr "Documentación sobre Sitio web"
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
 msgid "Website for Online Ticket Sales 🌐"
-msgstr ""
+msgstr "Sitio web para venta de entradas en línea 🌐"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_52_product_template
 msgid "Whisky Single 4cl"
-msgstr ""
+msgstr "Whisky 4 cl"
 
 #. module: night_clubs
 #: model:product.template,name:night_clubs.product_product_60_product_template
 msgid "Wine Bottles"
-msgstr ""
+msgstr "Botellas de vino"
 
 #. module: night_clubs
 #: model:product.category,name:night_clubs.product_category_16
 msgid "Wines & Bubbles"
-msgstr ""
+msgstr "Vinos y espumosos"
 
 #. module: night_clubs
 #: model_terms:ir.ui.view,arch_db:night_clubs.welcome_article_body
@@ -1385,12 +1528,12 @@ msgstr ""
 #. module: night_clubs
 #: model:product.template,description_sale:night_clubs.product_product_45_product_template
 msgid "Zero‑alcohol mojito."
-msgstr ""
+msgstr "Mojito sin alcohol."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
 msgid "✨ Neon Nights: Glow Party"
-msgstr ""
+msgstr "✨ Noches de Neón: Fiesta Flúor"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
@@ -1398,6 +1541,8 @@ msgid ""
 "🌌 <strong>Atmosphere</strong>: Dark room, heavy bass, smoke &amp; strobes, "
 "underground vibe"
 msgstr ""
+"🌌 <strong>Ambiente</strong>: sala oscura, graves potentes, humo y luces "
+"estroboscópicas, esencia underground"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_3
@@ -1405,6 +1550,8 @@ msgid ""
 "🍹 <strong>Extras</strong>: Special mojitos &amp; tequila shots all night "
 "long"
 msgstr ""
+"🍹 <strong>Extras</strong>: mojitos especiales y chupitos de tequila durante "
+"toda la noche"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
@@ -1412,39 +1559,45 @@ msgid ""
 "🎛 <strong>Experience</strong>: Extended DJ sets &amp; immersive visuals for "
 "full immersion"
 msgstr ""
+"🎛 <strong>Experiencia</strong>: sesiones extendidas de DJ y visuales "
+"inmersivos para una experiencia total"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
 msgid ""
 "🎟 Strictly limited tickets — secure yours and descend into the underground."
 msgstr ""
+"🎟 Entradas estrictamente limitadas: asegura la tuya y sumérgete en el "
+"underground."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
 msgid "🎟 Tickets move fast — grab yours and take over the night!"
-msgstr ""
+msgstr "🎟 Las entradas vuelan: ¡consigue la tuya y hazte dueño de la noche!"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
 msgid "🎤 Hip-Hop Takeover"
-msgstr ""
+msgstr "🎤 Noche Hip-Hop"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
 msgid "🎧 Techno Underground Session"
-msgstr ""
+msgstr "🎧 Sesión Techno Underground"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
 msgid ""
 "🎨 <strong>Extras</strong>: Free glow paint &amp; bracelets at the entrance"
 msgstr ""
+"🎨 <strong>Extras</strong>: pintura fluorescente y pulseras luminosas "
+"gratuitas en la entrada"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
 msgid ""
 "🎶 <strong>Music</strong>: From Biggie &amp; Tupac to Drake &amp; Kendrick"
-msgstr ""
+msgstr "🎶 <strong>Música</strong>: desde Biggie y Tupac hasta Drake y Kendrick"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
@@ -1460,6 +1613,8 @@ msgid ""
 "🎶 <strong>Music</strong>: Latin beats from guest DJs straight out of Madrid "
 "&amp; beyond"
 msgstr ""
+"🎶 <strong>Música</strong>: ritmos latinos de la mano de DJ invitados "
+"llegados directamente desde Madrid y otros rincones"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
@@ -1467,17 +1622,23 @@ msgid ""
 "🎶 <strong>Music</strong>: Minimal, industrial, and deep techno from "
 "international guest DJs"
 msgstr ""
+"🎶 <strong>Música</strong>: techno minimal, industrial y profundo con DJ "
+"internacionales invitados"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_4
 msgid ""
 "👕 <strong>Dress code</strong>: Black, edgy, minimal — keep it underground"
 msgstr ""
+"👕 <strong>Código de vestimenta</strong>: negro, rompedor y minimalista; "
+"mantén el estilo underground"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_3
 msgid "👗 <strong>Dress code</strong>: Casual chic with a splash of color"
 msgstr ""
+"👗 <strong>Código de vestimenta</strong>: arreglado informal con un toque de "
+"color"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
@@ -1485,11 +1646,15 @@ msgid ""
 "👗 <strong>Dress code</strong>: Wear white or neon — the lights will do the "
 "rest"
 msgstr ""
+"👗 <strong>Código de vestimenta</strong>: viste de blanco o neón; las luces "
+"harán el resto"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
 msgid "👟 <strong>Dress code</strong>: Streetwear, sneakers, keep it fresh"
 msgstr ""
+"👟 <strong>Código de vestimenta</strong>: estilo urbano y zapatillas; ven "
+"con tu mejor look"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_3
@@ -1497,17 +1662,21 @@ msgid ""
 "💃 <strong>Atmosphere</strong>: Couples spinning, hips shaking, tropical "
 "rhythms"
 msgstr ""
+"💃 <strong>Ambiente</strong>: parejas girando, caderas en movimiento y "
+"ritmos tropicales"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_3
 msgid "💃 Latin Fever Friday"
-msgstr ""
+msgstr "💃 Viernes de Fiebre Latina"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
 msgid ""
 "💡 <strong>Atmosphere</strong>: UV lights, neon décor, glowing accessories"
 msgstr ""
+"💡 <strong>Ambiente</strong>: luces ultravioleta, decoración de neón y "
+"accesorios luminosos"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
@@ -1515,11 +1684,13 @@ msgid ""
 "💡 <strong>Atmosphere</strong>: Urban beats, flashing lights, pure energy on "
 "the dance floor"
 msgstr ""
+"💡 <strong>Ambiente</strong>: ritmos urbanos, destellos de luz y pura "
+"energía en la pista de baile"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_1
 msgid "💫 Tickets are limited — secure yours now and let’s glow!"
-msgstr ""
+msgstr "💫 ¡Entradas limitadas! Asegura la tuya ahora y brilla con nosotros."
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_2
@@ -1527,11 +1698,13 @@ msgid ""
 "🔥 <strong>Vibes</strong>: Booming bass, freestyle drops, and MCs hyping the "
 "crowd"
 msgstr ""
+"🔥 <strong>Ambiente</strong>: graves atronadores, improvisaciones y MC "
+"animando al público"
 
 #. module: night_clubs
 #: model_terms:event.event,description:night_clubs.event_event_3
 msgid "🔥 Secure your ticket now and join the fiesta!"
-msgstr ""
+msgstr "🔥 ¡Asegura tu entrada ahora y únete a la fiesta!"
 
 #~ msgid "See all<span class=\"fa fa-long-arrow-right ms-2\"/>"
 #~ msgstr "Ver todos<span class=\"fa fa-long-arrow-right ms-2\"/>"

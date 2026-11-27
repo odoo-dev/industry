@@ -16,17 +16,17 @@ msgstr ""
 "Project-Id-Version: Odoo Server saas~17.4+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 18:20+0000\n"
-"PO-Revision-Date: 2026-10-30 15:59+0000\n"
-"Last-Translator: \"Maitê Dietze (madi)\" <madi@odoo.com>\n"
-"Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/"
-"odoo-20/industry_real_estate/pt_BR/>\n"
+"PO-Revision-Date: 2026-11-23 19:33+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
+"Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
+"20/industry_real_estate/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
 "1000000 == 0) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: industry_real_estate
 #: model_terms:ir.ui.view,arch_db:industry_real_estate.contactus
@@ -66,6 +66,8 @@ msgid ""
 "<b>Breathtaking Views:</b> Wide-angle vistas of the Burlington skyline from "
 "your private balcony."
 msgstr ""
+"<b>Vistas de tirar o fôlego:</b> Vistas panorâmicas do horizonte de "
+"Burlington a partir da sua varanda privativa."
 
 #. module: industry_real_estate
 #: model_terms:ir.ui.view,arch_db:industry_real_estate.welcome_article_body
@@ -164,6 +166,9 @@ msgid ""
 "b>, providing immediate access to world-class dining, high-end retail, and "
 "excellent transport links."
 msgstr ""
+"<b>Localização exclusiva:</b> Situado na prestigiada <b>região de South "
+"Burlington</b>, oferecendo acesso imediato a restaurantes de classe mundial, "
+"lojas de alto padrão e excelentes opções de transporte."
 
 #. module: industry_real_estate
 #: model_terms:product.template,description_ecommerce:industry_real_estate.product_template_prop_23
@@ -264,6 +269,8 @@ msgid ""
 "<b>Prime Location:</b> Situated in one of South Burlington' most sought-"
 "after residential districts."
 msgstr ""
+"<b>Localização privilegiada:</b> Situado em um dos bairros residenciais mais "
+"cobiçados de South Burlington."
 
 #. module: industry_real_estate
 #: model_terms:ir.ui.view,arch_db:industry_real_estate.welcome_article_body
@@ -315,7 +322,7 @@ msgstr ""
 #. module: industry_real_estate
 #: model_terms:product.template,description_ecommerce:industry_real_estate.product_template_prop_27
 msgid "<b>Sky-High Sophistication in Burlington</b>"
-msgstr ""
+msgstr "<b>Sofisticação nas alturas em Burlington</b>"
 
 #. module: industry_real_estate
 #: model_terms:ir.ui.view,arch_db:industry_real_estate.welcome_article_body
@@ -334,7 +341,7 @@ msgstr ""
 #: model_terms:product.template,description_ecommerce:industry_real_estate.product_template_prop_24
 #: model_terms:product.template,description_ecommerce:industry_real_estate.product_template_prop_25
 msgid "<b>The Future of Work in the Heart of South Burlington</b>"
-msgstr ""
+msgstr "<b>O futuro do trabalho no coração de South Burlington</b>"
 
 #. module: industry_real_estate
 #: model_terms:ir.ui.view,arch_db:industry_real_estate.welcome_article_body
@@ -813,6 +820,11 @@ msgid ""
 "demand both style and functionality in the capital's most vibrant business "
 "district."
 msgstr ""
+"Eleve a presença da sua empresa no <b>Park Station</b>, localizado "
+"estrategicamente na 310 Garden St, 05403 South Burlington. Este conjunto de "
+"<b>salas comerciais contemporâneas</b> (Salas M, S e T) oferece um ambiente "
+"sofisticado e flexível, projetado para profissionais modernos que exigem "
+"estilo e funcionalidade no distrito comercial mais vibrante da capital."
 
 #. module: industry_real_estate
 #: model_terms:product.template,description_ecommerce:industry_real_estate.product_template_prop_27
@@ -823,6 +835,11 @@ msgid ""
 "residence is designed for those who appreciate architectural elegance and a "
 "vibrant neighborhood atmosphere."
 msgstr ""
+"Viva uma experiência urbana incomparável no coração de Burlington. Este <b>"
+"loft com vista</b> no exclusivo edifício Bellevue oferece vistas "
+"deslumbrantes da cidade e acabamentos de alto padrão. Localizada no cobiçado "
+"endereço 36 Main St, esta residência foi projetada para quem aprecia "
+"elegância arquitetônica e um ambiente de bairro vibrante."
 
 #. module: industry_real_estate
 #: model:x_buildings,x_name:industry_real_estate.x_buildings_3
@@ -904,7 +921,7 @@ msgstr "Ajude-nos a proteger e presevar o mundo para gerações futuras"
 #. module: industry_real_estate
 #: model:x_product_template_line,x_name:industry_real_estate.x_product_template_line_1
 msgid "IMMO4567EFGH"
-msgstr ""
+msgstr "IMMO4567EFGH"
 
 #. module: industry_real_estate
 #: model:x_buildings,x_name:industry_real_estate.x_buildings_2
@@ -986,6 +1003,12 @@ msgid ""
 "These units are ideal for professionals or small families seeking a quiet, "
 "stylish retreat without sacrificing accessibility."
 msgstr ""
+"Localizada na 194 Hunnicutt St NW, na pitoresca região de Atlanta, a coleção "
+"<b>Ferme Saint-Jean</b> oferece quatro opções exclusivas de apartamentos "
+"(Unidades 26–29) que combinam design de interiores moderno com o charme de "
+"uma propriedade histórica. Essas unidades são ideais para profissionais ou "
+"famílias pequenas que buscam um refúgio tranquilo e elegante sem abrir mão "
+"da acessibilidade."
 
 #. module: industry_real_estate
 #: model:ir.ui.menu,name:industry_real_estate.menu_properties_map
@@ -1104,7 +1127,7 @@ msgstr "Nossa missão é oferecer a você as propriedades mais modernas."
 #: model:product.template,name:industry_real_estate.product_template_prop_27
 #: model:x_property,x_name:industry_real_estate.x_property_27
 msgid "Panoramic View Loft"
-msgstr ""
+msgstr "Loft com vista panorâmica"
 
 #. module: industry_real_estate
 #: model:x_buildings,x_name:industry_real_estate.x_buildings_1

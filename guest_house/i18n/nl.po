@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 18.5a1+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-23 18:13+0000\n"
-"PO-Revision-Date: 2026-11-19 19:36+0000\n"
+"PO-Revision-Date: 2026-11-23 13:34+0000\n"
 "Last-Translator: Bren Driesen <brdri@odoo.com>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-20/"
 "guest_house/nl/>\n"
@@ -2146,7 +2146,7 @@ msgstr "Sla de order op met die extra diensten"
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.option_footer_scrolltop
 msgid "Scroll To Top"
-msgstr ""
+msgstr "Naar boven scrollen"
 
 #. module: guest_house
 #: model_terms:ir.ui.view,arch_db:guest_house.view_page_home

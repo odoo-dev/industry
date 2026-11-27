@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server saas~17.4+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 17:47+0000\n"
-"PO-Revision-Date: 2026-11-20 23:10+0000\n"
+"PO-Revision-Date: 2026-11-24 21:33+0000\n"
 "Last-Translator: \"Fernanda Alvarez (mfar)\" <mfar@odoo.com>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
 "odoo-20/certification_organism/es_419/>\n"
@@ -1490,7 +1490,7 @@ msgstr "Auditoría y certificación"
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.template_footer_minimalist
 msgid "Averis Certification"
-msgstr ""
+msgstr "Certificación de Averis"
 
 #. module: certification_organism
 #: model:crm.tag,name:certification_organism.crm_tag_6
@@ -1571,7 +1571,7 @@ msgstr ""
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.footer_copyright_company_name
 msgid "Copyright ©"
-msgstr ""
+msgstr "Derechos de autor ©"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -1608,7 +1608,7 @@ msgstr "Hecho"
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "Electrical Installations"
-msgstr ""
+msgstr "Instalaciones eléctricas"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_home
@@ -1616,21 +1616,24 @@ msgid ""
 "Ensure the safety of your teams and the compliance of your installations. "
 "Contact our experts to book an intervention on your worksite."
 msgstr ""
+"Garantiza la seguridad de tus equipos y el cumplimiento de las normas en tus "
+"instalaciones. Contacta a nuestros expertos para programar una intervención "
+"en tu lugar de trabajo."
 
 #. module: certification_organism
 #: model:crm.tag,name:certification_organism.crm_tag_9
 msgid "Fire Safety"
-msgstr ""
+msgstr "Seguridad contra incendios"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "Fire Safety Systems"
-msgstr ""
+msgstr "Sistemas de seguridad contra incendios"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.template_footer_minimalist
 msgid "Follow us"
-msgstr ""
+msgstr "Síguenos"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -1758,7 +1761,7 @@ msgstr ""
 #. module: certification_organism
 #: model:website.page,name:certification_organism.page_home
 msgid "Home"
-msgstr ""
+msgstr "Inicio"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -1816,12 +1819,12 @@ msgstr ""
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "Lifting &amp;amp; Hoisting Equipment"
-msgstr ""
+msgstr "Equipos de elevación e izado"
 
 #. module: certification_organism
 #: model:crm.tag,name:certification_organism.crm_tag_7
 msgid "Lifting Equipment"
-msgstr ""
+msgstr "Equipos de elevación"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -1835,12 +1838,12 @@ msgstr ""
 #. module: certification_organism
 #: model:crm.tag,name:certification_organism.crm_tag_11
 msgid "Machinery Compliance"
-msgstr ""
+msgstr "Cumplimiento de las normas para maquinaria"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "Machinery Directive Compliance"
-msgstr ""
+msgstr "Cumplimiento de la directiva sobre maquinaria"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -1896,6 +1899,8 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "One of our experts will get back to you within 24 business hours."
 msgstr ""
+"Uno de nuestros expertos se pondrá en contacto contigo en un plazo de 24 "
+"horas hábiles."
 
 #. module: certification_organism
 #: model:project.task.type,name:certification_organism.planning_project_stage_1
@@ -1905,17 +1910,17 @@ msgstr "Planeado"
 #. module: certification_organism
 #: model:crm.tag,name:certification_organism.crm_tag_10
 msgid "Pressure Equipment"
-msgstr ""
+msgstr "Equipos a presión"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "Pressure Equipment &amp;amp; Gas"
-msgstr ""
+msgstr "Equipos a presión y gas"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "Scaffolding &amp;amp; Work at Height"
-msgstr ""
+msgstr "Andamios y trabajos en altura"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -1939,7 +1944,7 @@ msgstr "Enviar"
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.view_page_contactus
 msgid "Thank you for your request"
-msgstr ""
+msgstr "Gracias por tu solicitud"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -2021,7 +2026,7 @@ msgstr ""
 #. module: certification_organism
 #: model:crm.team,name:certification_organism.crm_team_1
 msgid "Website Inquiries"
-msgstr ""
+msgstr "Consultas del sitio web"
 
 #. module: certification_organism
 #: model_terms:ir.ui.view,arch_db:certification_organism.welcome_article_body
@@ -2044,7 +2049,7 @@ msgstr ""
 #. module: certification_organism
 #: model:crm.tag,name:certification_organism.crm_tag_8
 msgid "Work at Height"
-msgstr ""
+msgstr "Trabajos en altura"
 
 #. module: certification_organism
 #: model:crm.tag,name:certification_organism.crm_tag_2

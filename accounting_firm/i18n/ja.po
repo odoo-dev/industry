@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 17:35+0000\n"
-"PO-Revision-Date: 2026-10-20 04:33+0000\n"
+"PO-Revision-Date: 2026-11-26 00:33+0000\n"
 "Last-Translator: \"Junko Augias (juau)\" <juau@odoo.com>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-20/"
 "accounting_firm/ja/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -526,6 +526,8 @@ msgstr "完了"
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
 msgid "Easily request identity document and follow up on expired ones."
 msgstr ""
+"本人確認ドキュメントを簡単にリクエストし、期限切れのものをフォローアップでき"
+"ます。"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -658,12 +660,12 @@ msgstr ""
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_identity_document_expiration_field_res_partner
 msgid "Identity Document Expiration"
-msgstr ""
+msgstr "本人確認ドキュメントの有効期限"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.accounting_firm_view_res_partner_search
 msgid "Identity Document Expiration Date"
-msgstr ""
+msgstr "本人確認ドキュメントの有効期限"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -789,6 +791,8 @@ msgid ""
 "Leverage the contact filters to follow up on expiring documents and renew "
 "request easily."
 msgstr ""
+"連絡先フィルタを活用して、有効期限が近づいているドキュメントのフォローアップ"
+"やリクエストの更新を簡単に行えます。"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.res_partner_form_customization_view
@@ -1352,7 +1356,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:accounting_firm.hr_timesheet_line_form_inherit_accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.hr_timesheet_line_tree_inherit_accounting_firm
 msgid "Stage"
-msgstr ""
+msgstr "ステージ"
 
 #. module: accounting_firm
 #: model:ir.model.fields.selection,name:accounting_firm.x_level_risk_field_selection_standard
@@ -1362,7 +1366,7 @@ msgstr "スタンダード"
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_task_state_field_project_task
 msgid "State"
-msgstr ""
+msgstr "ステータス"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -1592,6 +1596,10 @@ msgid ""
 "                Capture the document expiration if willing to follow up from "
 "the list view."
 msgstr ""
+"ドキュメントが利用可能になると、<strong>ドキュメントアプリ</strong>の受信"
+"トレイに表示されます。<br/>\n"
+"                リストビューからフォローアップしたい場合は、ドキュメントの有"
+"効期限を入力してください。"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 17:35+0000\n"
-"PO-Revision-Date: 2026-10-23 12:33+0000\n"
+"PO-Revision-Date: 2026-11-24 12:17+0000\n"
 "Last-Translator: \"Marta (wacm)\" <wacm@odoo.com>\n"
 "Language-Team: Polish <https://translate.odoo.com/projects/odoo-20/"
 "accounting_firm/pl/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body
@@ -556,7 +556,7 @@ msgstr "Zwolniony"
 #: model:ir.model.fields,field_description:accounting_firm.x_id_expiration_date_field_document_document
 #: model_terms:ir.ui.view,arch_db:accounting_firm.documents_view_list_main
 msgid "Expiration Date"
-msgstr ""
+msgstr "Data ważności"
 
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_explanation_field_x_aml_risk
@@ -1357,7 +1357,7 @@ msgstr "Standard"
 #. module: accounting_firm
 #: model:ir.model.fields,field_description:accounting_firm.x_task_state_field_project_task
 msgid "State"
-msgstr ""
+msgstr "Stan"
 
 #. module: accounting_firm
 #: model_terms:ir.ui.view,arch_db:accounting_firm.welcome_article_body

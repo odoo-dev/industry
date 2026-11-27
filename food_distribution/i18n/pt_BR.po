@@ -12,16 +12,16 @@ msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 18:07+0000\n"
-"PO-Revision-Date: 2026-10-30 15:59+0000\n"
-"Last-Translator: \"Maitê Dietze (madi)\" <madi@odoo.com>\n"
-"Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/"
-"odoo-20/food_distribution/pt_BR/>\n"
+"PO-Revision-Date: 2026-11-23 19:33+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
+"Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
+"20/food_distribution/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: food_distribution
 #: model:ir.actions.report,print_report_name:food_distribution.action_print_lot_label_pdf
@@ -580,7 +580,7 @@ msgstr "Distribuição de alimentos"
 #: model:base.automation,name:food_distribution.automation_sales_order_set_mto_without_date
 #: model:ir.actions.server,name:food_distribution.action_sales_order_set_mto_without_date
 msgid "Food Distribution: Set MTO without Date"
-msgstr ""
+msgstr "Distribuição de alimentos: definir MTO sem data"
 
 #. module: food_distribution
 #: model:base.automation,name:food_distribution.automation_shop_floor_food_label
@@ -1351,6 +1351,10 @@ msgid ""
 "          You can remove this behavior to come back to standard label "
 "printing by deactivating it."
 msgstr ""
+"A configuração Etiquetas de alimentos &amp; bebidas está definida por padrão "
+"na seção Distribuição de alimentos.<br/>\n"
+"          Você pode remover esse comportamento para voltar à impressão "
+"padrão de etiquetas desativando-a."
 
 #. module: food_distribution
 #: model_terms:ir.ui.view,arch_db:food_distribution.welcome_article_body

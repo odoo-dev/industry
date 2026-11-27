@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Odoo Server 18.5a1+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 17:43+0000\n"
-"PO-Revision-Date: 2026-04-30 07:13+0000\n"
+"PO-Revision-Date: 2026-11-26 11:33+0000\n"
 "Last-Translator: \"Marta (wacm)\" <wacm@odoo.com>\n"
-"Language-Team: Polish <https://translate.odoo.com/projects/odoo-s19-3/"
+"Language-Team: Polish <https://translate.odoo.com/projects/odoo-20/"
 "booking_engine/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: booking_engine
 #: model:product.attribute.value,name:booking_engine.product_attribute_guest1
@@ -111,7 +111,7 @@ msgstr "Aktywuj usługi sprzątania"
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_active_field_x_availability
 msgid "Active"
-msgstr ""
+msgstr "Aktywne"
 
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.booking_engine_offers_form
@@ -437,7 +437,7 @@ msgstr "Przechwytuje gości"
 #: model:ir.model.fields,field_description:booking_engine.resource_model_resource_resource_category_field
 #: model_terms:ir.ui.view,arch_db:booking_engine.booking_engine_offers_form
 msgid "Category"
-msgstr ""
+msgstr "Kategoria"
 
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.booking_engine_offers_form
@@ -539,12 +539,12 @@ msgstr "Ekspres do kawy"
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_color_field_project_task_type
 msgid "Color"
-msgstr ""
+msgstr "Kolor"
 
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.planning_search_view
 msgid "Company"
-msgstr ""
+msgstr "Firma"
 
 #. module: booking_engine
 #: model:ir.ui.menu,name:booking_engine.booking_engine_rooms_menu
@@ -564,7 +564,7 @@ msgstr "Utwórz rolę podczas tworzenia oferty pobytu"
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_currency_id_field_daily_line
 msgid "Currency"
-msgstr ""
+msgstr "Waluta"
 
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.res_partner_x_ongoing_bookings
@@ -660,7 +660,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:booking_engine.x_date_field_daily_line
 #: model:ir.model.fields,field_description:booking_engine.x_date_field_x_availability
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: booking_engine
 #: model:base.automation,name:booking_engine.base_automation_on_house_keeping_setting_unset
@@ -722,7 +722,7 @@ msgstr "Typ dokumentu"
 #. module: booking_engine
 #: model:ir.model.fields.selection,name:booking_engine.x_state_field_daily_line_selection_done
 msgid "Done"
-msgstr ""
+msgstr "Gotowe"
 
 #. module: booking_engine
 #: model:ir.model.fields.selection,name:booking_engine.base_model_res_partner_x_document_type_field_selection_driving_license
@@ -796,7 +796,7 @@ msgstr "Bezpłatne Wifi"
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.booking_engine_offers_form
 msgid "General"
-msgstr ""
+msgstr "Ogólne"
 
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_model_guests_line_x_guest_partner_id
@@ -1186,7 +1186,7 @@ msgstr "Zadanie bieżące"
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.res_config_settings_form_view_inherited
 msgid "Operations"
-msgstr ""
+msgstr "Operacje"
 
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.sale_order_x_order_involves_room
@@ -1223,7 +1223,7 @@ msgstr ""
 #: model:ir.actions.act_window,name:booking_engine.act_window_house_keeping_planning
 #: model:ir.ui.menu,name:booking_engine.menu_planning_house_keeping
 msgid "Planning"
-msgstr ""
+msgstr "Planowanie"
 
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.booking_engine_offers_search
@@ -1288,7 +1288,7 @@ msgstr "Kategoria produktu"
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.planning_search_view
 msgid "Properties"
-msgstr ""
+msgstr "Właściwości"
 
 #. module: booking_engine
 #: model:ir.model.fields,help:booking_engine.product_model_product_template_x_accommodation_product_field
@@ -1367,7 +1367,7 @@ msgstr "Rola"
 #: model:ir.actions.act_window,name:booking_engine.act_window_house_keeping_roles
 #: model:ir.ui.menu,name:booking_engine.booking_engine_house_keeping_roles_menu
 msgid "Roles"
-msgstr ""
+msgstr "Role"
 
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_model_guests_line_x_room_resource_id
@@ -1497,7 +1497,7 @@ msgstr ""
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_state_field_daily_line
 msgid "State"
-msgstr ""
+msgstr "Stan"
 
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_stay_offer_field_x_availability
@@ -1558,7 +1558,7 @@ msgstr "Najwyższej jakości"
 #. module: booking_engine
 #: model:ir.model.fields,field_description:booking_engine.x_setting_field_survey_id
 msgid "Survey"
-msgstr ""
+msgstr "Ankieta"
 
 #. module: booking_engine
 #: model_terms:ir.ui.view,arch_db:booking_engine.booking_engine_offers_search

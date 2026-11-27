@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 17:47+0000\n"
-"PO-Revision-Date: 2026-11-09 06:49+0000\n"
+"PO-Revision-Date: 2026-11-23 09:33+0000\n"
 "Last-Translator: \"Junko Augias (juau)\" <juau@odoo.com>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-20/"
 "catering/ja/>\n"
@@ -17,23 +17,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
 msgid "&amp;amp; OUR MENU"
-msgstr ""
+msgstr "&amp;amp;メニュー"
 
 #. module: catering
 #: model:website.page,url:catering.page_our_catering
 msgid "/catering"
-msgstr ""
+msgstr "/catering"
 
 #. module: catering
 #: model:website,contact_us_link_url:catering.website_industry
 #: model:website.page,url:catering.page_contactus
 msgid "/contactus"
-msgstr ""
+msgstr "/contactus"
 
 #. module: catering
 #: model:project.project,name:catering.project_project_2
@@ -72,6 +72,9 @@ msgid ""
 "o_anim_from_bottom btn btn-primary\" href=\"/catering\" data-scroll-zone-"
 "start=\"0\" data-scroll-zone-end=\"100\">DISCOVER OUR CATERING</a>"
 msgstr ""
+"<a class=\"o_translate_inline o_animate o_animate_on_scroll o_anim_fade_in "
+"o_anim_from_bottom btn btn-primary\" href=\"/catering\" data-scroll-zone-"
+"start=\"0\" data-scroll-zone-end=\"100\">ケータリングのご紹介</a>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -81,6 +84,10 @@ msgid ""
 "style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">DISCOVER OUR "
 "EXPERIENCES</a>"
 msgstr ""
+"<a href=\"/appointment\" class=\"o_translate_inline o_animate o_anim_fade_in "
+"o_animate_both_scroll o_anim_from_bottom btn btn-secondary\" "
+"style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">当社のケータリング事"
+"例</a>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -90,6 +97,10 @@ msgid ""
 "o_anim_from_bottom btn btn-secondary\" style=\"animation-delay: 0.5s; --"
 "wanim-intensity: 10;\">BOOK AN EXPERIENCE</a>"
 msgstr ""
+"<a href=\"/appointment/breathtaking-cocktails-200\" "
+"class=\"o_translate_inline o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom btn btn-secondary\" style=\"animation-delay: 0.5s; --"
+"wanim-intensity: 10;\">ご予約はこちら</a>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -99,6 +110,10 @@ msgid ""
 "secondary\" style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">BOOK AN "
 "EXPERIENCE</a>"
 msgstr ""
+"<a href=\"/appointment/culinary-experience-199\" class=\"o_translate_inline "
+"o_animate o_anim_fade_in o_animate_both_scroll o_anim_from_bottom btn btn-"
+"secondary\" style=\"animation-delay: 0.5s; --wanim-intensity: 10;\">ご予約は"
+"こちら</a>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -108,6 +123,10 @@ msgid ""
 "o_animate_both_scroll btn btn-secondary\" style=\"animation-delay: 0.5s; --"
 "wanim-intensity: 10;\">BOOK AN EXPERIENCE</a>"
 msgstr ""
+"<a href=\"/appointment/local-products-discovery-201\" "
+"class=\"o_translate_inline o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll btn btn-secondary\" style=\"animation-delay: 0.5s; --"
+"wanim-intensity: 10;\">ご予約はこちら</a>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -247,6 +266,31 @@ msgid ""
 "end=\"100\">Table</span>\n"
 "                                            </span>"
 msgstr ""
+"<br/><br/><br/>\n"
+"                                            <span class=\"display-1-fs text-"
+"o-color-5\">\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">当社の</span>\n"
+"                                                <br/>\n"
+"                                                <em>\n"
+"                                                    <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">キッチン</span>\n"
+"                                                </em>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_animate_on_scroll o_anim_fade_in "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">からお客様の</span>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">テーブル</span>へ\n"
+"                                            </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -445,6 +489,9 @@ msgid ""
 "                                            <span class=\"visually-"
 "hidden\">Next slide</span>"
 msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-hidden\">"
+"次のスライド</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -453,6 +500,9 @@ msgid ""
 "                                    <span class=\"visually-hidden\">Next "
 "slide</span>"
 msgstr ""
+"<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">次の"
+"スライド</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -461,6 +511,9 @@ msgid ""
 "                                            <span class=\"visually-"
 "hidden\">Previous slide</span>"
 msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                            <span class=\"visually-hidden\">"
+"前のスライド</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -469,6 +522,9 @@ msgid ""
 "                                    <span class=\"visually-hidden\">Previous "
 "slide</span>"
 msgstr ""
+"<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
+"                                    <span class=\"visually-hidden\">前の"
+"スライド</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -478,21 +534,25 @@ msgid ""
 "                                                        COURSES\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"display-1-fs\">\n"
+"                                                        メイン<br/>\n"
+"                                                        コース\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid "<span class=\"display-1-fs\">CANAPÉS</span>"
-msgstr ""
+msgstr "<span class=\"display-1-fs\">カナッペ</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid "<span class=\"display-1-fs\">DESSERTS</span>"
-msgstr ""
+msgstr "<span class=\"display-1-fs\">デザート</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid "<span class=\"display-1-fs\">STARTERS</span>"
-msgstr ""
+msgstr "<span class=\"display-1-fs\">前菜</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -506,6 +566,14 @@ msgid ""
 "                                                </span>\n"
 "                                            </span>"
 msgstr ""
+"<span class=\"display-3-fs\">\n"
+"                                                <span "
+"class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">\n"
+"                                                    <em>お問い合わせ</em>\n"
+"                                                </span>\n"
+"                                            </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -518,6 +586,13 @@ msgid ""
 "                                        </span>\n"
 "                                    </span>"
 msgstr ""
+"<span class=\"display-3-fs\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">これまでの<em>実績</em>"
+"\n"
+"                                        </span>\n"
+"                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -602,6 +677,10 @@ msgid ""
 "Bone Marrow Jus, Potato Mille-Feuille</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>牛ヒレ肉の"
+"ロースト、ボーンマロウのジュ、ポテトのミルフィーユ添え</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -611,6 +690,10 @@ msgid ""
 "Crudo, Citrus, Fennel</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>本マグロの"
+"クルード、柑橘、フェンネル</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -620,6 +703,10 @@ msgid ""
 "Turbot, Champagne Butter, Leeks</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>ヒラメの"
+"キャラメリゼ、シャンパンバター、リーキ</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -629,6 +716,10 @@ msgid ""
 "em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>コンテの"
+"グジェール</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -638,6 +729,10 @@ msgid ""
 "Rib, Red Wine Jus, Celeriac</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>ショートリブの"
+"グラッセ、赤ワインのジュ、根セロリ</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -647,6 +742,10 @@ msgid ""
 "Croquette, Saffron Aioli</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>ロブスターの"
+"クロケット、サフランアイオリ</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -656,6 +755,10 @@ msgid ""
 "Crème Fraîche, Blini</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>"
+"オシェトラキャビア、クレームフレーシュ、ブリニ</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -665,6 +768,10 @@ msgid ""
 "Chocolate, Tonka, Salted Caramel</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>"
+"ヴァローナチョコレート、トンカ、塩キャラメル</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -674,6 +781,10 @@ msgid ""
 "Raspberry, Almond Tuile</em>\n"
 "                                                    </span>"
 msgstr ""
+"<span class=\"h5-fs\">\n"
+"                                                        <em>バニラパルフェ、"
+"ラズベリー、アーモンドチュイル</em>\n"
+"                                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.welcome_article_body
@@ -739,6 +850,11 @@ msgid ""
 "end=\"100\">Planning a wedding, a corporate dinner or a private celebration? "
 "Tell us about your event and we will craft a bespoke menu around it.</span>"
 msgstr ""
+"<span class=\"o_animated_text o_anim_fade_in o_anim_from_bottom o_animate "
+"o_animate_on_scroll\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">結婚式、会社のディナー、プライベートなお祝いなど、イベントの内容"
+"をお聞かせいただければ、それに合わせた特別メニューをご提案します。\n"
+"</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -750,6 +866,12 @@ msgid ""
 "challenge the status quo to deliver an exceptional culinary journey that "
 "transforms your event into an unforgettable memory.</span>"
 msgstr ""
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">私たちにとって、一皿一皿が芸術作品であり、品質への妥協なきこだわ"
+"りこそが揺るぎない信念です。独創的な前菜から洗練されたメインディッシュまで、"
+"既存の枠にとらわれない極上の美食体験をお届けし、お客様の大切なイベントを忘れ"
+"られない思い出にするお手伝いをいたします。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -762,6 +884,13 @@ msgid ""
 "products and seasonal ingredients, whether you are hosting in Brussels, "
 "across Belgium, or abroad.</span>"
 msgstr ""
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll "
+"o_anim_from_bottom\" data-scroll-zone-start=\"0\" data-scroll-zone-"
+"end=\"100\">私たちのメニューは、大胆な味わいと卓越した料理の技が織りなす一皿"
+"一皿であり、お客様の大切なひとときをいっそう特別なものにするため、細部まで丁"
+"寧に仕立てられています。ブリュッセルやベルギー国内はもちろん、海外での開催で"
+"あっても、厳選された地元の特産品と旬の食材の魅力を存分に引き出した、"
+"オーダーメイドのダイニング体験をお届けいたします。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -771,6 +900,10 @@ msgid ""
 "span>\n"
 "                                                    <br/>"
 msgstr ""
+"<span class=\"o_animated_text o_anim_fade_in o_animate o_animate_on_scroll\" "
+"data-scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">さらに詳しくはこち"
+"ら</span>\n"
+"                                                    <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -782,6 +915,12 @@ msgid ""
 "span>\n"
 "                                                        <br/>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">最初のカナッペから最後のデザートまで、創造性豊かな料理と完璧な"
+"サービスを組み合わせ、お客様の大切な会をいつまでも心に残る思い出にいたします"
+"。</span>\n"
+"                                                        <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -792,6 +931,11 @@ msgid ""
 "into signature cocktails that match your menu.</span>\n"
 "                                                        <br/>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">バーテンダーが、旬のフルーツ、フレッシュハーブ、クラフトスピリッツを"
+"使い、お客様のメニューに合わせた特製カクテルへと仕上げます。</span>\n"
+"                                                        <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -802,6 +946,11 @@ msgid ""
 "around what the season has to offer.</span>\n"
 "                                                        <br/>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">近隣の農家や生産者と提携し、旬の恵みを中心にすべてのメニューを構成し"
+"ています。</span>\n"
+"                                                        <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -813,6 +962,11 @@ msgid ""
 "Discovery\n"
 "                                                        </span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_animate_both_scroll\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            地元<br/>の\n"
+"                                                            味を愉しむ\n"
+"                                                        </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.appointments_card_top
@@ -821,6 +975,9 @@ msgid ""
 "o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 2.2113vw, "
 "400px);\">BOOK AN EXPERIENCE</span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 2.2113vw, "
+"400px);\">ご予約はこちら</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -844,6 +1001,24 @@ msgid ""
 "style=\"animation-delay: 0.75s; --wanim-intensity: 10; font-size: clamp(8px, "
 "1em + 3.2529vw, 400px);\">Menus</span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">極上</span>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.25s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">&amp;amp;</span>\n"
+"                                                <br/>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.5s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">\n"
+"                                                    <em>オーダーメイド</em>"
+"&amp;nbsp;</span>\n"
+"                                                <span "
+"class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom o_rfs\" "
+"style=\"animation-delay: 0.75s; --wanim-intensity: 10; font-size: clamp(8px, "
+"1em + 3.2529vw, 400px);\">メニュー</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -852,6 +1027,9 @@ msgid ""
 "o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
 "400px);\">GET IN TOUCH</span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">お問い合わせ</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -860,6 +1038,9 @@ msgid ""
 "o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
 "400px);\">OUR CATERING</span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom "
+"o_rfs\" style=\"--wanim-intensity: 10; font-size: clamp(8px, 1em + 3.2529vw, "
+"400px);\">当社のケータリング</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.website_calendar_index_topbar
@@ -877,6 +1058,18 @@ msgid ""
 "delay: 0.5s;\">Experience</span>\n"
 "                    </em>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_anim_from_bottom\" "
+"style=\"--wanim-intensity: 10;\">あなただけの</span>\n"
+"                    <br/>\n"
+"                    <span class=\"o_animated_text o_animate o_anim_fade_in "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-delay: "
+"0.25s;\">ケータリングサービス</span>\n"
+"                    <br/>\n"
+"                    <em>\n"
+"                        <span class=\"o_animated_text o_animate "
+"o_anim_fade_in o_anim_from_bottom\" style=\"--wanim-intensity: 10; animation-"
+"delay: 0.5s;\">を選ぶ</span>\n"
+"                    </em>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -888,6 +1081,11 @@ msgid ""
 "                                                            Cocktails\n"
 "                                                        </span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            極上の<br/>\n"
+"                                                            カクテル\n"
+"                                                        </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -898,6 +1096,11 @@ msgid ""
 "                                                            Experience\n"
 "                                                        </span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            美食<br/>\n"
+"                                                            体験\n"
+"                                                        </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -908,6 +1111,12 @@ msgid ""
 "                                                            Celebrations\n"
 "                                                        </span>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"--wanim-intensity: 10;\">\n"
+"                                                            心に残る<br/>\n"
+"                                                            "
+"セレブレーション\n"
+"                                                        </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -919,6 +1128,11 @@ msgid ""
 "story.</span>\n"
 "                                                        <br/>"
 msgstr ""
+"<span class=\"o_animated_text o_animate o_anim_fade_in o_animate_both_scroll "
+"o_anim_from_bottom\" style=\"animation-delay: 0.25s; --wanim-intensity: "
+"10;\">大切な日の記憶を、格別なひとときへと彩ります。お一人おひとりの物語に合"
+"わせて仕立てた、洗練された祝福の時間をお約束します。</span>\n"
+"                                                        <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
@@ -933,6 +1147,15 @@ msgid ""
 "                                                </a>\n"
 "                                            </span>"
 msgstr ""
+"<span class=\"o_small-fs text-o-color-1\">\n"
+"                                                <a href=\"/catering#menu\" "
+"class=\"o_translate_inline\">\n"
+"                                                    さらに詳しく<br/>\n"
+"                                                    <img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/>\n"
+"                                                </a>\n"
+"                                            </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.appointments_card_top
@@ -947,6 +1170,15 @@ msgid ""
 "                                            </a>\n"
 "                                        </span>"
 msgstr ""
+"<span class=\"o_small-fs text-o-color-1\">\n"
+"                                            <a href=\"/"
+"appointment#experience\" class=\"o_translate_inline\">\n"
+"                                                さらに詳しく<br/>\n"
+"                                                <img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/>\n"
+"                                            </a>\n"
+"                                        </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -956,6 +1188,10 @@ msgid ""
 "catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
 "o_we_custom_image\" loading=\"lazy\"/></a></span>"
 msgstr ""
+"<span class=\"o_small-fs text-o-color-1\"><a href=\"/contactus#contact\" "
+"class=\"o_translate_inline\">さらに詳しく<br/><img src=\"/web/image/"
+"catering.img_catering_image_01\" alt=\"\" class=\"img img-fluid "
+"o_we_custom_image\" loading=\"lazy\"/></a></span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.template_footer_descriptive
@@ -966,6 +1202,11 @@ msgid ""
 "EVERY DETAIL</span>\n"
 "                                        </span>"
 msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                            <span class=\"o_animated_text "
+"o_animate o_anim_fade_in\" style=\"animation-delay: 0.75s;\">細部へのこだわ"
+"り</span>\n"
+"                                        </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_home
@@ -977,56 +1218,72 @@ msgid ""
 "scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">OUR VENUES</span>\n"
 "                                    </span>"
 msgstr ""
+"<span class=\"o_small-fs\">\n"
+"                                        <br/>\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">会場のご案内</span>\n"
+"                                    </span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid ""
 "<span class=\"o_small-fs\">A refined classic with a silky finish.</span>"
 msgstr ""
+"<span class=\"o_small-fs\">シルクのようになめらかな仕上がりの、洗練された"
+"クラシック。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid ""
 "<span class=\"o_small-fs\">Clean, bright, and beautifully balanced.</span>"
 msgstr ""
+"<span class=\"o_small-fs\">洗練された軽やかさと、彩り豊かな美しい調和。</"
+"span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid "<span class=\"o_small-fs\">Creamy, fruity, and delicately crisp.</span>"
 msgstr ""
+"<span class=\"o_small-fs\">クリーミーでフルーティー、そして繊細でキレのある味"
+"わい。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid "<span class=\"o_small-fs\">Crisp, delicate, and elegant.</span>"
-msgstr ""
+msgstr "<span class=\"o_small-fs\">キレがあり、繊細でエレガント。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid "<span class=\"o_small-fs\">Dark, smooth, and elegantly balanced.</span>"
-msgstr ""
+msgstr "<span class=\"o_small-fs\">深みがあり、なめらかで、上品なバランス。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid ""
 "<span class=\"o_small-fs\">Deeply flavorful, tender, and indulgent.</span>"
-msgstr ""
+msgstr "<span class=\"o_small-fs\">風味豊かでやわらかく、贅沢な味わい。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid "<span class=\"o_small-fs\">Light, warm, and deeply savory.</span>"
-msgstr ""
+msgstr "<span class=\"o_small-fs\">軽やかで温かみがあり、奥深い旨味。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid ""
 "<span class=\"o_small-fs\">Silky fish with a rich, refined sauce.</span>"
 msgstr ""
+"<span class=\"o_small-fs\">なめらかな舌触りの魚と、濃厚で上品なソース。</"
+"span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_our_catering
 msgid ""
 "<span class=\"o_small-fs\">Slow-cooked, glossy, and deeply comforting.</span>"
 msgstr ""
+"<span class=\"o_small-fs\">じっくり煮込んだ、艶やかで心温まる深い味わい。</"
+"span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -1034,11 +1291,13 @@ msgid ""
 "<span class=\"s_website_form_field_description small form-text text-"
 "muted\">We typically respond within 1-2 business days.</span>"
 msgstr ""
+"<span class=\"s_website_form_field_description small form-text text-muted\">"
+"通常、1〜2営業日以内にご返信いたします。</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Company</span>"
-msgstr ""
+msgstr "<span class=\"s_website_form_label_content\">会社名</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -1047,6 +1306,9 @@ msgid ""
 "                                                        <span "
 "class=\"s_website_form_mark\"> *</span>"
 msgstr ""
+"<span class=\"s_website_form_label_content\">メール</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -1055,6 +1317,9 @@ msgid ""
 "                                                        <span "
 "class=\"s_website_form_mark\"> *</span>"
 msgstr ""
+"<span class=\"s_website_form_label_content\">メッセージ</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -1063,11 +1328,14 @@ msgid ""
 "                                                        <span "
 "class=\"s_website_form_mark\"> *</span>"
 msgstr ""
+"<span class=\"s_website_form_label_content\">名前</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
 msgid "<span class=\"s_website_form_label_content\">Phone Number</span>"
-msgstr ""
+msgstr "<span class=\"s_website_form_label_content\">電話番号</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.view_page_contactus
@@ -1076,6 +1344,9 @@ msgid ""
 "                                                        <span "
 "class=\"s_website_form_mark\"> *</span>"
 msgstr ""
+"<span class=\"s_website_form_label_content\">件名</span>\n"
+"                                                        <span "
+"class=\"s_website_form_mark\"> *</span>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
@@ -1089,6 +1360,14 @@ msgid ""
 "                                    </span>\n"
 "                                    <br/>"
 msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_anim_from_bottom o_animate o_animate_on_scroll\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">地域のこだわりのある職人"
+"や農家と直接提携し、旬の食材や手作りの商品を最高の状態で仕入れています。</"
+"span>\n"
+"                                    </span>\n"
+"                                    <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.appointment_info_2
@@ -1102,6 +1381,14 @@ msgid ""
 "                                    </span>\n"
 "                                    <br/>"
 msgstr ""
+"<span class=\"text-o-color-5\">\n"
+"                                        <span class=\"o_animated_text "
+"o_anim_fade_in o_animate o_animate_on_scroll o_anim_from_bottom\" data-"
+"scroll-zone-start=\"0\" data-scroll-zone-end=\"100\">すべてのサービスは、現地"
+"との特別なパートナーシップから生まれます。地域に根付く本物の伝統と、細部にま"
+"でこだわった精緻なクオリティをひとつに融合させています。</span>\n"
+"                                    </span>\n"
+"                                    <br/>"
 
 #. module: catering
 #: model_terms:ir.ui.view,arch_db:catering.appointment_info_2

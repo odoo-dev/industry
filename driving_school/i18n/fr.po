@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-06 18:01+0000\n"
-"PO-Revision-Date: 2026-11-19 19:35+0000\n"
+"PO-Revision-Date: 2026-11-23 09:33+0000\n"
 "Last-Translator: \"Cécile Collart (cco)\" <cco@odoo.com>\n"
 "Language-Team: French <https://translate.odoo.com/projects/odoo-20/"
 "driving_school/fr/>\n"
@@ -1687,7 +1687,7 @@ msgid ""
 msgstr ""
 "Pour réserver une leçon, l’apprenant devra d’abord acheter des leçons "
 "prépayées sur sa carte de fidélité. Ensuite, il peut aller sur le site web "
-"et cliquer sur le bouton Planifier un rendez-vous."
+"et cliquer sur le bouton Prendre rendez-vous."
 
 #. module: driving_school
 #: model_terms:ir.ui.view,arch_db:driving_school.welcome_article_body

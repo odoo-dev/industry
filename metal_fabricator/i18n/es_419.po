@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 18:25+0000\n"
-"PO-Revision-Date: 2026-10-23 00:33+0000\n"
+"PO-Revision-Date: 2026-11-27 17:47+0000\n"
 "Last-Translator: \"Fernanda Alvarez (mfar)\" <mfar@odoo.com>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
 "odoo-20/metal_fabricator/es_419/>\n"
@@ -18,22 +18,22 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
 msgid "&amp;nbsp; Architectural &amp;amp; Interior"
-msgstr ""
+msgstr "&amp;nbsp; Arquitectura e interiores"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
 msgid "&amp;nbsp; Engineering &amp;amp; Finishes"
-msgstr ""
+msgstr "&amp;nbsp; Ingeniería y acabados"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
 msgid "&amp;nbsp; Exterior &amp;amp; Structural"
-msgstr ""
+msgstr "&amp;nbsp; Exteriores y estructuras"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
@@ -43,23 +43,23 @@ msgstr "&amp;nbsp;<br/>"
 #. module: metal_fabricator
 #: model:website.page,url:metal_fabricator.page_about_us
 msgid "/about-us"
-msgstr ""
+msgstr "/about-us"
 
 #. module: metal_fabricator
 #: model:website,contact_us_link_url:metal_fabricator.website_industry
 #: model:website.page,url:metal_fabricator.page_contactus
 msgid "/contactus"
-msgstr ""
+msgstr "/contactus"
 
 #. module: metal_fabricator
 #: model:website.page,url:metal_fabricator.page_contactus_thanks
 msgid "/contactus-thank-you"
-msgstr ""
+msgstr "/contactus-thank-you"
 
 #. module: metal_fabricator
 #: model:website.page,url:metal_fabricator.page_services
 msgid "/services"
-msgstr ""
+msgstr "/services"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
@@ -946,6 +946,8 @@ msgid ""
 "A design engineer working on 3D CAD software and technical drawings at a "
 "computer desk inside a fabrication shop"
 msgstr ""
+"Un ingeniero de diseño que trabaja con software CAD 3D y planos técnicos "
+"frente a una computadora en un taller de fabricación"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
@@ -962,6 +964,8 @@ msgid ""
 "A smiling secretary from the Fabriq company wearing a headset, ready to "
 "answer questions, with arms crossed"
 msgstr ""
+"Una secretaria sonriente de Fabriq con auriculares, lista para responder "
+"preguntas y con los brazos cruzados"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
@@ -969,16 +973,18 @@ msgid ""
 "A technician inspecting a finished large metal gate structure near the "
 "loading dock of a warehouse before delivery"
 msgstr ""
+"Un técnico que inspecciona una gran estructura metálica de portón terminada "
+"cerca del muelle de carga de un almacén antes de su entrega"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
 msgid "About"
-msgstr ""
+msgstr "Acerca de"
 
 #. module: metal_fabricator
 #: model:website.page,name:metal_fabricator.page_about_us
 msgid "About Us"
-msgstr ""
+msgstr "Sobre nosotros"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1005,18 +1011,20 @@ msgstr "Placa de aluminio 2 mm"
 #: model:crm.tag,name:metal_fabricator.crm_tag_3
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Aluminum"
-msgstr ""
+msgstr "Aluminio"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "An address must be specified for a map to be embedded"
-msgstr ""
+msgstr "Es necesario especificar una dirección para poder insertar un mapa"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid ""
 "An employee working on a software program at their desk in an office setting."
 msgstr ""
+"Un empleado que trabaja con un programa de software en su escritorio dentro "
+"de una oficina."
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1031,12 +1039,12 @@ msgstr "Creación automática:"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Bespoke industrial metal staircase fabrication"
-msgstr ""
+msgstr "Fabricación de escaleras industriales de metal a medida"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Bespoke welded steel construction assembly"
-msgstr ""
+msgstr "Ensamblaje de estructuras de acero soldado a medida"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1050,7 +1058,7 @@ msgstr ""
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "CEO"
-msgstr ""
+msgstr "Director general"
 
 #. module: metal_fabricator
 #: model:sale.order.template.line,name:metal_fabricator.sale_order_template_line_10
@@ -1095,12 +1103,14 @@ msgid ""
 "Close-up of two hands shaking, with a blurred 'Fabriq' company van in the "
 "background"
 msgstr ""
+"Primer plano de dos manos que se estrechan, con una camioneta de la empresa "
+"Fabriq desenfocada al fondo"
 
 #. module: metal_fabricator
 #: model:website.page,name:metal_fabricator.page_contactus
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Contact Us"
-msgstr ""
+msgstr "Contáctanos"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1126,7 +1136,7 @@ msgstr "Producto personalizado"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Custom architectural metalwork structure"
-msgstr ""
+msgstr "Estructura arquitectónica de metal a medida"
 
 #. module: metal_fabricator
 #: model:product.category,name:metal_fabricator.product_category_5
@@ -1136,7 +1146,7 @@ msgstr "Corte personalizado"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Custom steel public furniture by Fabriq"
-msgstr ""
+msgstr "Mobiliario urbano de acero a medida de Fabriq"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1166,16 +1176,18 @@ msgid ""
 "Fabricators welding, cutting, and assembling custom metal frames on "
 "workbenches in a metalworking workshop"
 msgstr ""
+"Fabricantes que sueldan, cortan y ensamblan estructuras metálicas a medida "
+"en mesas de trabajo dentro de un taller metalúrgico"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
 msgid "Fabriq"
-msgstr ""
+msgstr "Fabriq"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid "Fabriq: Metalwork, Made to Measure"
-msgstr ""
+msgstr "Fabriq: Trabajos en metal a medida"
 
 #. module: metal_fabricator
 #: model:product.category,name:metal_fabricator.product_category_6
@@ -1185,7 +1197,7 @@ msgstr "Productos terminados"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
 msgid "Follow Us"
-msgstr ""
+msgstr "Síguenos"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1266,7 +1278,7 @@ msgstr ""
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid "From Design to Installation"
-msgstr ""
+msgstr "Del diseño a la instalación"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
@@ -1304,28 +1316,28 @@ msgstr ""
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "General Inquiry"
-msgstr ""
+msgstr "Consulta general"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.header_call_to_action
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.template_footer_minimalist
 msgid "Get in Touch"
-msgstr ""
+msgstr "Contáctanos"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Head of Design &amp;amp; CAD Engineering"
-msgstr ""
+msgstr "Director de diseño e ingeniería CAD"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Head of On-Site Commissioning"
-msgstr ""
+msgstr "Responsable de puesta en marcha en obra"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Head of Production &amp;amp; Fabrication"
-msgstr ""
+msgstr "Responsable de producción y fabricación"
 
 #. module: metal_fabricator
 #: model:website.page,name:metal_fabricator.page_home
@@ -1337,7 +1349,7 @@ msgstr "Inicio"
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
 msgid "ISO 9001:2015 badge"
-msgstr ""
+msgstr "Insignia ISO 9001:2015"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1419,17 +1431,17 @@ msgstr "Facturación"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Jean Marchand, Head of Production & Fabrication"
-msgstr ""
+msgstr "Jean Marchand, responsable de producción y fabricación"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Job Application"
-msgstr ""
+msgstr "Solicitud de empleo"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Large machined metal flanges and components"
-msgstr ""
+msgstr "Bridas y componentes metálicos de gran tamaño mecanizados"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1454,7 +1466,7 @@ msgstr "Manufactura"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Map"
-msgstr ""
+msgstr "Mapa"
 
 #. module: metal_fabricator
 #: model:ir.module.module,shortdesc:base.module_metal_fabricator
@@ -1491,7 +1503,7 @@ msgstr ""
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Office Hours"
-msgstr ""
+msgstr "Horario de oficina"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1541,7 +1553,7 @@ msgstr "Abre el documento de recepción o de entrega específico."
 #: model:crm.tag,name:metal_fabricator.crm_tag_4
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Other / Not Sure Yet"
-msgstr ""
+msgstr "Otro / Aún no lo sé"
 
 #. module: metal_fabricator
 #: model:product.template,name:metal_fabricator.product_product_9_product_template
@@ -1554,16 +1566,19 @@ msgid ""
 "Planning a custom metalwork project or need a quote? Tell us about your "
 "needs and our team will get back to you as soon as possible."
 msgstr ""
+"¿Planeas un proyecto de trabajos en metal a medida o necesitas una "
+"cotización? Cuéntanos qué necesitas y nuestro equipo se pondrá en contacto "
+"contigo lo antes posible."
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Precision metal fabrication project detail"
-msgstr ""
+msgstr "Detalle de un proyecto de fabricación de metal de precisión"
 
 #. module: metal_fabricator
 #: model:sale.order.template,name:metal_fabricator.sale_order_template_2
 msgid "Product Template"
-msgstr ""
+msgstr "Plantilla del producto"
 
 #. module: metal_fabricator
 #: model:sale.order.template.line,name:metal_fabricator.sale_order_template_line_2
@@ -1583,7 +1598,7 @@ msgstr "Plantilla del proyecto"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid "Quality &amp;amp; Precision"
-msgstr ""
+msgstr "Calidad y precisión"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1597,7 +1612,7 @@ msgstr ""
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Request a Quote"
-msgstr ""
+msgstr "Solicita una cotización"
 
 #. module: metal_fabricator
 #: model:product.template,name:metal_fabricator.product_product_8_product_template
@@ -1622,7 +1637,7 @@ msgstr "Caja de tornillos 50 4*5"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.option_footer_scrolltop
 msgid "Scroll To Top"
-msgstr ""
+msgstr "Volver arriba"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1636,7 +1651,7 @@ msgstr ""
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Serena Henin, Head of Design & CAD Engineering"
-msgstr ""
+msgstr "Serena Henin, directora de diseño e ingeniería CAD"
 
 #. module: metal_fabricator
 #: model:website.page,name:metal_fabricator.page_services
@@ -1662,7 +1677,7 @@ msgstr "Dependencia indirecta"
 #: model:crm.tag,name:metal_fabricator.crm_tag_2
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Stainless Steel"
-msgstr ""
+msgstr "Acero inoxidable"
 
 #. module: metal_fabricator
 #: model:product.category,name:metal_fabricator.product_category_4
@@ -1678,12 +1693,12 @@ msgstr "Primero crea todos tus <strong>proveedores</strong>"
 #: model:crm.tag,name:metal_fabricator.crm_tag_1
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Steel"
-msgstr ""
+msgstr "Acero"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid "Tailor-Made Solutions"
-msgstr ""
+msgstr "Soluciones a la medida"
 
 #. module: metal_fabricator
 #: model:project.project,label_tasks:metal_fabricator.project_project_1
@@ -1693,7 +1708,7 @@ msgstr "Tareas"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
 msgid "Technical Expertise"
-msgstr ""
+msgstr "Experiencia técnica"
 
 #. module: metal_fabricator
 #: model:project.project,name:metal_fabricator.project_project_1
@@ -1703,12 +1718,12 @@ msgstr "Gestión de plantillas de proyecto"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus_thanks
 msgid "Thank You"
-msgstr ""
+msgstr "Gracias"
 
 #. module: metal_fabricator
 #: model:website.page,name:metal_fabricator.page_contactus_thanks
 msgid "Thanks (Contact us)"
-msgstr ""
+msgstr "Gracias (contáctanos)"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1854,7 +1869,7 @@ msgstr "Para gestionar una transferencia:"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Tony Dupont, CEO of Fabriq"
-msgstr ""
+msgstr "Tony Dupont, director general de Fabriq"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_services
@@ -1862,6 +1877,8 @@ msgid ""
 "Two engineers in an industrial workshop reviewing blueprints and discussing "
 "project plans over a wooden table"
 msgstr ""
+"Dos ingenieros en un taller industrial que revisan planos y hablan sobre los "
+"planes del proyecto alrededor de una mesa de madera"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1938,7 +1955,7 @@ msgstr "Sitio web"
 #. module: metal_fabricator
 #: model:crm.team,name:metal_fabricator.crm_team_1
 msgid "Website Inquiries"
-msgstr ""
+msgstr "Consultas del sitio web"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
@@ -1952,6 +1969,8 @@ msgid ""
 "Welder busy welding, equipped with protective gear and a welding helmet "
 "displaying the 'Fabriq' company logo."
 msgstr ""
+"Soldador que trabaja con equipo de protección y un casco de soldadura con el "
+"logotipo de la empresa Fabriq."
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
@@ -1959,6 +1978,8 @@ msgid ""
 "Welder in action, busy welding large metal components in a workshop with a "
 "shower of sparks."
 msgstr ""
+"Soldador en plena actividad, que trabaja con grandes componentes metálicos "
+"en un taller y produce una lluvia de chispas."
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_home
@@ -1966,6 +1987,8 @@ msgid ""
 "Welder lifting the visor of their helmet and smiling at us, equipped with "
 "gloves and wearing an apron featuring the 'Fabriq' logo"
 msgstr ""
+"Soldador que levanta la visera de su casco y nos sonríe, con guantes y un "
+"delantal con el logotipo de Fabriq"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -1995,7 +2018,7 @@ msgstr "Órdenes de trabajo"
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus
 msgid "Workshop Visits"
-msgstr ""
+msgstr "Visitas al taller"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.welcome_article_body
@@ -2076,7 +2099,7 @@ msgstr ""
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_about_us
 msgid "Younes Hakimi, Head of On-Site Commissioning"
-msgstr ""
+msgstr "Younes Hakimi, responsable de puesta en marcha en obra"
 
 #. module: metal_fabricator
 #: model_terms:ir.ui.view,arch_db:metal_fabricator.view_page_contactus_thanks

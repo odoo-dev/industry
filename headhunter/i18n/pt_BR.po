@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server saas~17.4+e\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-13 18:21+0000\n"
-"PO-Revision-Date: 2026-11-16 18:33+0000\n"
+"PO-Revision-Date: 2026-11-23 19:33+0000\n"
 "Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
 "20/headhunter/pt_BR/>\n"
@@ -2163,17 +2163,17 @@ msgstr "<strong class=\"s_rating_title\">Avaliação</strong>"
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
 msgid "<strong>5. Contract Management</strong>"
-msgstr ""
+msgstr "<strong>5. Gestão de contratos</strong>"
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
 msgid "<strong>6. Client Submission &amp; Portal Reporting</strong>"
-msgstr ""
+msgstr "<strong>6. Envio ao cliente &amp; relatórios no portal</strong>"
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
 msgid "<strong>7. Managing Visibility</strong>"
-msgstr ""
+msgstr "<strong>7. Gestão de visibilidade</strong>"
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
@@ -2603,6 +2603,161 @@ msgid ""
 "            \n"
 "        "
 msgstr ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" "
+"style=\"box-sizing:border-box;caption-side:bottom;background-color: white; "
+"border-collapse: collapse; margin-left: 20px;\">\n"
+"                <tbody style=\"border-style:solid;box-sizing:border-"
+"box;border-left-width:0px;border-bottom-width:0px;border-right-"
+"width:0px;border-top-width:0px;border-left-color:inherit;border-bottom-"
+"color:inherit;border-right-color:inherit;border-top-color:inherit;\">\n"
+"                    <tr style=\"border-style:solid;box-sizing:border-"
+"box;border-left-width:0px;border-bottom-width:0px;border-right-"
+"width:0px;border-top-width:0px;border-left-color:inherit;border-bottom-"
+"color:inherit;border-right-color:inherit;border-top-color:inherit;\">\n"
+"                        <td valign=\"top\" style=\"border-style:solid;box-"
+"sizing:border-box;border-left-width:0px;border-bottom-width:0px;border-right-"
+"width:0px;border-top-width:0px;border-left-color:inherit;border-bottom-"
+"color:inherit;border-right-color:inherit;border-top-color:inherit;padding: "
+"0px 10px;\">\n"
+"                            <div style=\"text-align: center\">\n"
+"                                <h2 style=\"margin:0px 0 8px 0;box-"
+"sizing:border-box;font-size:21px;color:#111827;line-height:1.2;font-"
+"weight:500;font-family:'SF Pro Display', -apple-system, BlinkMacSystemFont, "
+"'Segoe UI', Roboto, 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-"
+"serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color "
+"Emoji';\">\n"
+"                                    Parabéns!</h2>\n"
+"                                <div style=\"color:grey;\">Seu currículo foi "
+"avaliado positivamente.</div>\n"
+"                            </div>\n"
+"                            <div style=\"font-size: 13px; margin: 0px; "
+"padding: 0px;\"> Acabamos de\n"
+"                                analisar seu currículo e ele chamou nossa "
+"atenção. Como achamos que você\n"
+"                                seria excelente para a vaga, sua candidatura "
+"foi\n"
+"                                pré-selecionada para uma ligação ou "
+"entrevista. <br><br>\n"
+"                                <div style=\"padding: 16px 8px 16px 8px;\">\n"
+"                                    <a style=\"border-style:solid;box-"
+"sizing:border-box;transition-property:none;transition-delay:0s;transition-"
+"timing-function:ease;transition-duration:0s;transition-behavior:normal;font-"
+"size:13px;border-left-color:#714b67;border-bottom-color:#714b67;border-right-"
+"color:#714b67;border-top-color:#714b67;border-left-width:1px;border-bottom-"
+"width:1px;border-right-width:1px;border-top-width:1px;background-"
+"color:#714b67;user-select:none;cursor:pointer;vertical-align:middle;text-"
+"align:center;line-height:1.5;font-weight:500;display:inline-"
+"block;color:#ffffff;text-decoration: none; padding: 8px 16px; border-radius: "
+"5px;\" href=\"/book/First_interview\" yclass=\"btn btn-primary btn-sm\">\n"
+"                                        Agendar minha entrevista </a>\n"
+"                                </div>\n"
+"                                <t t-if=\"object.recruiter_id.user_id\"> Em "
+"breve você receberá o contato de:<br>\n"
+"                                    <strong t-out=\"object.recruiter_id.name "
+"or ''\" style=\"box-sizing:border-box;font-weight:bolder;\">Mitchell\n"
+"                                    Admin</strong><br>\n"
+"                                        <span>E-mail: <t t-"
+"out=\"object.recruiter_id.work_email or ''\">\n"
+"                                    admin@yourcompany.example.com</t></span>"
+"<br>\n"
+"                                        <span>Telefone: <t t-"
+"out=\"object.recruiter_id.work_phone or ''\">+1\n"
+"                                    650-123-4567</t></span> <br><br>\n"
+"                                </t>\n"
+"                                Até breve, <div style=\"font-size: 11px; "
+"color: grey;\"> -- <br>\n"
+"                                Equipe de RH <t t-if=\"'website_url' in "
+"object.job_id and hasattr(object.job_id, 'website_url') and "
+"object.job_id.website_url\">\n"
+"                                Conheça <a href=\"/jobs\" style=\"box-"
+"sizing:border-box;text-decoration:none;color:#717188;\">todas as\n"
+"                                nossas vagas</a>.<br>\n"
+"                                    </t>\n"
+"                                </div> <hr width=\"97%\" style=\"box-sizing: "
+"border-box; height: 1px; opacity: 0.25; color: #374151; background-color: "
+"#cccccc; border: medium none; clear: both; display: block; font-size: 0px; "
+"min-height: 1px; line-height: 0; margin: 16px 0px;\">\n"
+"                                <h3 style=\"margin:0px 0 8px 0;box-"
+"sizing:border-box;font-size:18.2px;line-height:1.2;font-weight:500;font-"
+"family:'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', "
+"Roboto, 'Helvetica Neue', Ubuntu, 'Noto Sans', Arial, sans-serif, 'Apple "
+"Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color "
+"Emoji';color:#9A6C8E;\">\n"
+"                                    <strong style=\"box-sizing:border-"
+"box;font-weight:bolder;\">Qual\n"
+"                                é a próxima etapa?</strong>\n"
+"                                </h3> A\n"
+"                                próxima etapa é uma ligação ou uma reunião "
+"em nossos escritórios.&nbsp;<br>\n"
+"                                Sinta-se à vontade para <strong style=\"box-"
+"sizing:border-box;font-weight:bolder;\">entrar em contato se\n"
+"                                quiser um retorno mais rápido</strong> ou se "
+"demorarmos para dar\n"
+"                                notícias (basta responder a este e-mail). "
+"<br>\n"
+"                                <hr width=\"97%\" style=\"box-sizing: border-"
+"box; height: 1px; opacity: 0.25; color: #374151; background-color: #cccccc; "
+"border: medium none; clear: both; display: block; font-size: 0px; min-"
+"height: 1px; line-height: 0; margin: 17px 0px 16px;\">\n"
+"                                <t t-set=\"location\" t-value=\"''\"></t> <t "
+"t-if=\"object.job_id.address_id.name\">\n"
+"                                    <strong t-"
+"out=\"object.job_id.address_id.name or ''\" style=\"box-sizing:border-"
+"box;font-weight:bolder;\">Teksa SpA</strong>\n"
+"                                    <br>\n"
+"                                </t> <t t-"
+"if=\"object.job_id.address_id.street\">\n"
+"                                    <t t-"
+"out=\"object.job_id.address_id.street or ''\">Puerto Madero\n"
+"                                9710</t>\n"
+"                                    <br>\n"
+"                                    <t t-set=\"location\" t-"
+"value=\"object.job_id.address_id.street\"></t>\n"
+"                                </t> <t t-"
+"if=\"object.job_id.address_id.street2\">\n"
+"                                    <t t-"
+"out=\"object.job_id.address_id.street2 or ''\">Of A15,\n"
+"                                Santiago (RM)</t>\n"
+"                                    <br>\n"
+"                                    <t t-set=\"location\" t-value=\"'%s, %s' "
+"% (location, object.job_id.address_id.street2)\"></t>\n"
+"                                </t> <t t-"
+"if=\"object.job_id.address_id.city\">\n"
+"                                    <t t-out=\"object.job_id.address_id.city "
+"or ''\">Pudahuel</t>, <t t-set=\"location\" t-value=\"'%s, %s' % (location, "
+"object.job_id.address_id.city)\"></t>\n"
+"                                </t> <t t-"
+"if=\"object.job_id.address_id.state_id.name\">\n"
+"                                    <t t-"
+"out=\"object.job_id.address_id.state_id.name or ''\">C1</t>, <t t-"
+"set=\"location\" t-value=\"'%s, %s' % (location, "
+"object.job_id.address_id.state_id.name)\"></t>\n"
+"                                </t> <t t-"
+"if=\"object.job_id.address_id.zip\">\n"
+"                                    <t t-out=\"object.job_id.address_id.zip "
+"or ''\">98450</t>\n"
+"                                    <t t-set=\"location\" t-value=\"'%s, %s' "
+"% (location, object.job_id.address_id.zip)\"></t>\n"
+"                                </t> <br>\n"
+"                                <t t-"
+"if=\"object.job_id.address_id.country_id.name\">\n"
+"                                    <t t-"
+"out=\"object.job_id.address_id.country_id.name or ''\">\n"
+"                                Argentina</t>\n"
+"                                    <br>\n"
+"                                    <t t-set=\"location\" t-value=\"'%s, %s' "
+"% (location, object.job_id.address_id.country_id.name)\"></t>\n"
+"                                </t> <br>\n"
+"                            </div>\n"
+"                        </td>\n"
+"                    </tr>\n"
+"                </tbody>\n"
+"            </table>\n"
+"            <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+"                <br>\n"
+"            </p>\n"
+"            \n"
+"        "
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
@@ -2756,7 +2911,7 @@ msgstr ""
 #. module: headhunter
 #: model_terms:product.template,description:headhunter.product_product_11_product_template
 msgid "Assessment &amp; Psychometric Testing"
-msgstr ""
+msgstr "Avaliação &amp; testes psicométricos"
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
@@ -3114,7 +3269,7 @@ msgstr "Decisões"
 #. module: headhunter
 #: model:product.template,name:headhunter.product_product_10_product_template
 msgid "Deep Reference & Background Check"
-msgstr ""
+msgstr "Verificação aprofundada de referências e antecedentes"
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.view_page_home
@@ -3177,6 +3332,8 @@ msgstr "Concluído"
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
 msgid "Down payments based on percentage or amount take seconds to send."
 msgstr ""
+"Pagamentos antecipados baseados em porcentagem ou valor levam segundos para "
+"serem enviados."
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.view_page_home
@@ -3256,7 +3413,7 @@ msgstr "Energia &amp; Utilidades"
 #: model:sale.order.template.line,name:headhunter.sale_order_template_line_1
 #: model:sale.order.template.line,name:headhunter.sale_order_template_line_17
 msgid "Engagement & Market Intelligence"
-msgstr ""
+msgstr "Engajamento e inteligência de mercado"
 
 #. module: headhunter
 #: model:crm.tag,name:headhunter.crm_tag_9
@@ -3340,12 +3497,12 @@ msgstr "Executivo"
 #. module: headhunter
 #: model:product.template,name:headhunter.product_product_11_product_template
 msgid "Executive Leadership Assessment"
-msgstr ""
+msgstr "Avaliação de liderança executiva"
 
 #. module: headhunter
 #: model:product.template,name:headhunter.product_product_12_product_template
 msgid "Executive Search Placement Fee"
-msgstr ""
+msgstr "Taxa de alocação de recrutamento executivo"
 
 #. module: headhunter
 #: model:ir.model.fields.selection,name:headhunter.x_recruitment_type_external_value
@@ -3399,6 +3556,9 @@ msgid ""
 "For products requiring manual delivery update like hiring candidate plan, "
 "adjust the sale order line delivered quantity and create a regular invoice."
 msgstr ""
+"Para produtos que exigem atualização manual de entrega, como o plano de "
+"contratação de candidatos, ajuste a quantidade entregue da linha do pedido "
+"de venda e crie uma fatura normal."
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.view_page_services
@@ -3586,6 +3746,11 @@ msgid ""
 "recruited, adjust the sale order line quantity and price with hiring package "
 "and generate your final invoice."
 msgstr ""
+"No caso de preço de produto indexado ao pacote do primeiro ano, por exemplo, "
+"prossiga com os pagamentos antecipados conforme os termos acordados e, assim "
+"que o candidato for recrutado, ajuste a quantidade e o preço da linha do "
+"pedido de venda de acordo com o pacote de contratação e gere sua fatura "
+"final."
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.view_page_about_us
@@ -3723,7 +3888,7 @@ msgstr "Maioria das contratações sênior"
 #. module: headhunter
 #: model:sale.order.template.line,name:headhunter.sale_order_template_line_11
 msgid "Market Intelligence & Mapping"
-msgstr ""
+msgstr "Inteligência e mapeamento de mercado"
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.view_page_home
@@ -3976,6 +4141,8 @@ msgid ""
 "Placement fee calculated as X% of the candidate's first-year guaranteed "
 "gross compensation."
 msgstr ""
+"Taxa de alocação calculada como X% o da remuneração bruta garantida do "
+"primeiro ano do candidato."
 
 #. module: headhunter
 #: model:sale.order.template,name:headhunter.sale_order_template_5
@@ -4043,7 +4210,7 @@ msgstr "Barra de progresso"
 #. module: headhunter
 #: model:product.pricelist,name:headhunter.product_pricelist_2
 msgid "Public Sector"
-msgstr ""
+msgstr "Setor público"
 
 #. module: headhunter
 #: model:ir.model.fields,field_description:headhunter.x_published_field
@@ -4153,7 +4320,7 @@ msgstr "Reservar"
 #. module: headhunter
 #: model:sale.order.template,name:headhunter.sale_order_template_1
 msgid "Retained Executive Search"
-msgstr ""
+msgstr "Recrutamento executivo por retenção"
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.view_page_home
@@ -4343,7 +4510,7 @@ msgstr "Dependência suave"
 #: model:sale.order.template.line,name:headhunter.sale_order_template_line_20
 #: model:sale.order.template.line,name:headhunter.sale_order_template_line_4
 msgid "Sourcing & Candidate Shortlisting"
-msgstr ""
+msgstr "Prospecção e pré-seleção de candidatos"
 
 #. module: headhunter
 #: model_terms:hr.job,website_description:headhunter.hr_job_4
@@ -4402,7 +4569,7 @@ msgstr "Aquisição de talentos: Desinstalar o Hook"
 #. module: headhunter
 #: model:sale.order.template,name:headhunter.sale_order_template_2
 msgid "Talent Advisory & Market Mapping"
-msgstr ""
+msgstr "Consultoria de talentos e mapeamento de mercado"
 
 #. module: headhunter
 #: model:sale.order.template.line,name:headhunter.sale_order_template_line_14
@@ -4822,6 +4989,9 @@ msgid ""
 "recruitment process activating the dedicated setting, creating the different "
 "interview surveys and pointing the one applicable from the job position form."
 msgstr ""
+"Você também pode incluir uma etapa de entrevista escrita durante o processo "
+"de recrutamento ativando a configuração dedicada, criando as diferentes "
+"pesquisas de entrevista e indicando a aplicável no formulário do cargo."
 
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.welcome_article_body
@@ -4933,7 +5103,7 @@ msgstr ""
 #. module: headhunter
 #: model_terms:ir.ui.view,arch_db:headhunter.view_page_contactus
 msgid "eg. john.doe@example.com"
-msgstr ""
+msgstr "ex.: john.doe@example.com"
 
 #. module: headhunter
 #: model:base.automation,name:headhunter.status_update_base_automation

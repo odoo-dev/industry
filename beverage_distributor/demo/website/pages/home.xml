@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_page_home" model="ir.ui.view">
+        <field name="name">Home</field>
+        <field name="key">beverage_distributor.page_home</field>
+        <field name="type">qweb</field>
+        <field name="website_id" ref="website_industry"/>
+        <field name="arch" type="xml">
+            <t name="Homepage" t-name="beverage_distributor.page_home">
+                <t t-call="website.layout" pageName.f="homepage">
+                    <div id="wrap" class="oe_structure">
+                        <section class="s_banner_glow o_cc o_cc5 o_colored_level pt48 pb40 oe_img_bg o_bg_img_center o_bg_img_origin_border_box" data-snippet="s_banner_glow" data-name="Banner Glow" style="background-position: 50% 22.5664%; position: relative; background-image: url(&quot;/web/image/beverage_distributor.img_beverage_distributor_image_01&quot;); background-size: cover;" data-oe-shape-data="{&quot;shape&quot;:&quot;html_builder/Connections/14&quot;,&quot;colors&quot;:{&quot;c5&quot;:&quot;#fff8ee&quot;},&quot;flip&quot;:[],&quot;showOnMobile&quot;:false,&quot;shapeAnimationSpeed&quot;:&quot;0&quot;,&quot;selectedColor&quot;:false}" data-scroll-background-ratio="0">
+                            <div class="o_we_shape o_html_builder_Connections_14" style="background-image: url(&quot;/html_editor/shape/html_builder%2FConnections%2F14.svg?c5=%23fff8ee&quot;);"/>
+                            <div class="container">
+                                <div class="row">
+                                    <div class="o_colored_level col-lg-6">
+                                        <p>
+                                            <br/>
+                                        </p>
+                                        <p>
+                                            <span class="text-o-color-3">
+                                                </span>
+                                            <span class="text-o-color-3 o_small-fs">
+                                                <strong>BEVERAGE DISTRIBUTOR IN BELGIUM</strong>
+                                            </span>
+                                            <span class="text-o-color-3">
+                                            </span>
+                                        </p>
+                                        <h1>
+                                            <strong>All <span class="text-o-color-1">your drinks</span>,</strong>
+                                        </h1>
+                                        <h1>
+                                            <strong>served with </strong>
+                                            <span class="text-o-color-3">
+                                                </span>
+                                            <span class="text-o-color-2">
+                                                <strong>a little fizz</strong>
+                                            </span>
+                                            <span class="text-o-color-3">
+                                                <strong>.</strong>
+                                            </span>
+                                        </h1>
+                                        <p><br/>Beer, soft drinks, water, wine and spirits: order in a few clicks and get everything ready to serve, at home or at your venue.</p>
+                                        <div class="o_text_columns o-contenteditable-false">
+                                            <div class="row">
+                                                <div class="o-contenteditable-true o_colored_level col-12 d-lg-block d-none o_snippet_mobile_invisible pt16" data-invisible="1">
+                                                    <p><a href="/shop" class="o_translate_inline btn rounded-pill btn-custom text-o-color-5" style="background-color: rgb(255, 138, 0); border: 1px solid rgb(255, 138, 0); font-weight: bolder;">Browse the shop</a>&amp;nbsp; <a href="/web/login" class="o_translate_inline btn rounded-pill btn-fill-custom text-o-color-4" style="border: 3px solid rgb(253, 238, 216); font-weight: bolder;">Become a customer</a></p>
+                                                </div>
+                                                <div class="o-contenteditable-true col-12 d-lg-none o_snippet_desktop_invisible o_colored_level" data-invisible="1">
+                                                    <p>
+                                                        <a href="/shop" class="o_translate_inline btn rounded-pill btn-custom text-o-color-5" style="background-color: rgb(255, 138, 0); border: 1px solid rgb(255, 138, 0); font-weight: bolder;">Browse the shop</a>
+                                                    </p>
+                                                </div>
+                                                <div class="o-contenteditable-true o_colored_level col-12 col-lg-12 d-lg-none o_snippet_desktop_invisible" data-invisible="1">
+                                                    <p>
+                                                        <a href="/web/login" class="o_translate_inline btn rounded-pill btn-fill-custom text-o-color-4" style="border: 3px solid rgb(253, 238, 216); font-weight: bolder;">Become a customer</a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <p>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_colored_level o-float-end-parent d-lg-block d-none o_snippet_mobile_invisible col-lg-5 offset-lg-1" data-invisible="1">
+                                        <img src="/web/image/beverage_distributor.img_beverage_distributor_image_05" alt="" class="img img-fluid o_we_custom_image o_editable_media o_animate o_anim_pulse ms-auto float-end" data-format-mimetype="image/webp" data-resize-width="690" data-mimetype="image/webp" loading="eager" style="width: 66% !important;"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="s_three_columns o_cc o_colored_level pt56 pb32 o_cc4" data-vxml="001" data-vcss="001" data-snippet="s_three_columns" data-name="Columns" style="background-color: rgb(255, 248, 238);">
+                            <div class="container">
+                                <div class="row d-flex o_grid_mode" data-row-count="11">
+                                    <div class="o_grid_item g-height-2 g-col-lg-6 col-lg-6 order-lg-0" style="z-index: 4; grid-area: 1 / 1 / 3 / 7; order: 0;">
+                                        <p class="small">
+                                            <span class="text-o-color-2">
+                                                <strong>OUR CATEGORIES</strong>
+                                            </span>
+                                        </p>
+                                        <h2>
+                                            <strong>A drink for every mood</strong>
+                                        </h2>
+                                    </div>
+                                    <div class="o_grid_item g-col-lg-2 g-height-1 col-lg-2 d-lg-block d-none o_snippet_mobile_invisible order-lg-0" style="z-index: 5; grid-area: 2 / 11 / 3 / 13; order: 1;" data-invisible="1">
+                                        <p style="text-align: end;">
+                                            <span class="text-o-color-5">
+                                                <a href="/shop" class="o_translate_inline btn btn-primary">See all products</a>
+                                                <u>
+                                                </u>
+                                            </span>
+                                        </p>
+                                    </div>
+                                    <div class="o_grid_item g-col-lg-2 g-height-1 col-lg-2 order-lg-0 d-lg-none o_snippet_desktop_invisible" style="z-index: 14; grid-area: 3 / 1 / 4 / 3; order: 6;" data-invisible="1">
+                                        <p style="text-align: center;">
+                                            <span class="text-o-color-5">
+                                                <a href="/shop" class="o_translate_inline btn btn-primary">See all products</a>
+                                                <u>
+                                                </u>
+                                            </span>
+                                        </p>
+                                    </div>
+                                    <div data-name="Card" class="o_grid_item g-col-lg-3 g-height-6 col-lg-3 order-lg-0" style="z-index: 11; grid-area: 4 / 4 / 10 / 7; order: 2;">
+                                        <div class="s_card card h-100 o_cc my-0 o_cc2 flex-column-reverse o_card_img_bottom o_colored_level parallax border rounded" data-vxml="001" data-snippet="s_card" data-name="Card" style="--card-img-aspect-ratio: 72%; background-position: 100% 50%; --box-border-left-width: 0px; --box-border-bottom-width: 0px; --box-border-right-width: 0px; --box-border-top-width: 0px; --box-border-bottom-left-radius: 16px; --box-border-bottom-right-radius: 16px; --box-border-top-right-radius: 16px; --box-border-top-left-radius: 16px;" data-format-mimetype="image/webp" data-scroll-background-ratio="0.3" data-parallax-type="zoomIn">
+                                            <a class="stretched-link" href="*product_public_category_5_url*"/>
+                                            <span class="s_parallax_bg_wrap">
+                                                <span class="s_parallax_bg oe_img_bg o_bg_img_center o_bg_img_origin_border_box" style="background-image: url(&quot;/web/image/beverage_distributor.img_beverage_distributor_image_06&quot;); background-position: 100% 50%;" data-resize-width="690" data-mimetype="image/webp"/>
+                                            </span>
+                                            <div class="card-body">
+                                                <h4 class="card-title">
+                                                    <span style="color: rgb(255, 248, 238);">
+                                                        <strong>Water</strong>
+                                                    </span>
+                                                </h4>
+                                                <p class="card-text">
+                                                    <span style="color: rgb(255, 248, 238);">Still and sparkling</span>
+                                                </p>
+                                                <p class="card-text">
+                                                    <br/>
+                                                </p>
+                                                <p class="card-text">
+                                                    <span style="color: rgb(255, 248, 238);">
+                                                        <br/>
+                                                    </span>
+                                                </p>
+                                                <p>
+                                                    <a class="o_translate_inline btn rounded-pill btn-secondary" href="*product_public_category_5_url*">Let's see</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Card" class="o_grid_item g-col-lg-3 g-height-6 col-lg-3 order-lg-0" style="z-index: 10; grid-area: 4 / 1 / 10 / 4; order: 3;">
+                                        <div class="s_card card h-100 o_cc my-0 o_cc2 flex-column-reverse o_card_img_bottom o_colored_level parallax border rounded" data-vxml="001" data-snippet="s_card" data-name="Card" style="--card-img-aspect-ratio: 72%; background-position: 100% 50%; --box-border-left-width: 0px; --box-border-bottom-width: 0px; --box-border-right-width: 0px; --box-border-top-width: 0px; --box-border-bottom-left-radius: 16px; --box-border-bottom-right-radius: 16px; --box-border-top-right-radius: 16px; --box-border-top-left-radius: 16px;" data-format-mimetype="image/webp" data-scroll-background-ratio="0.3" data-parallax-type="zoomIn">
+                                            <a class="stretched-link" href="*product_public_category_4_url*"/>
+                                            <span class="s_parallax_bg_wrap">
+                                                <span class="s_parallax_bg oe_img_bg o_bg_img_center o_bg_img_origin_border_box" style="background-image: url(&quot;/web/image/beverage_distributor.img_beverage_distributor_image_07&quot;); background-size: cover; background-position: 100% 50%;" data-resize-width="690" data-mimetype="image/webp"/>
+                                            </span>
+                                            <div class="card-body">
+                                                <h4 class="card-title">
+                                                    <strong>Beers</strong>
+                                                </h4>
+                                                <p class="card-text">Pils, specials, trappists</p>
+                                                <p class="card-text">
+                                                    <br/>
+                                                </p>
+                                                <p class="card-text">
+                                                    <br/>
+                                                </p>
+                                                <p>
+                                                    <a class="o_translate_inline btn rounded-pill btn-custom" href="*product_public_category_4_url*" style="color: rgb(255, 255, 255); background-color: rgb(43, 27, 90); border: 0px solid rgb(43, 27, 90);">Let's see</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Card" class="o_grid_item g-col-lg-3 g-height-6 col-lg-3 order-lg-0" style="z-index: 9; grid-area: 4 / 7 / 10 / 10; order: 4;">
+                                        <div class="s_card card h-100 o_cc my-0 o_cc2 flex-column-reverse o_card_img_bottom o_colored_level parallax border rounded" data-vxml="001" data-snippet="s_card" data-name="Card" style="--box-border-bottom-left-radius: 15px; --box-border-bottom-right-radius: 15px; --box-border-top-right-radius: 15px; --box-border-top-left-radius: 15px; --card-img-aspect-ratio: 72%; background-position: 100% 50%; --box-border-left-width: 0px; --box-border-bottom-width: 0px; --box-border-right-width: 0px; --box-border-top-width: 0px;" data-format-mimetype="image/webp" data-scroll-background-ratio="0.3" data-parallax-type="zoomIn">
+                                            <a class="stretched-link" href="*product_public_category_1_url*"/>
+                                            <span class="s_parallax_bg_wrap">
+                                                <span class="s_parallax_bg oe_img_bg o_bg_img_center o_bg_img_origin_border_box" style="background-image: url(&quot;/web/image/beverage_distributor.img_beverage_distributor_image_08&quot;); background-size: cover; background-position: 100% 50%;" data-resize-width="690" data-mimetype="image/webp"/>
+                                            </span>
+                                            <div class="card-body">
+                                                <h4 class="card-title">
+                                                    <strong>Soft drinks</strong>
+                                                </h4>
+                                                <p class="card-text">Coca, lemonades, energy drinks</p>
+                                                <p class="card-text">
+                                                    <br/>
+                                                </p>
+                                                <p class="card-text">
+                                                    <br/>
+                                                </p>
+                                                <p>
+                                                    <a class="o_translate_inline btn rounded-pill btn-custom" href="*product_public_category_1_url*" style="color: rgb(255, 255, 255); background-color: rgb(43, 27, 90); border: 0px solid rgb(43, 27, 90);">Let's see</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div data-name="Card" class="o_grid_item g-col-lg-3 col-lg-3 g-height-6 order-lg-0" style="z-index: 12; grid-area: 4 / 10 / 10 / 13; order: 5;">
+                                        <div class="s_card card h-100 o_cc my-0 o_cc2 flex-column-reverse o_card_img_bottom o_colored_level parallax border rounded" data-vxml="001" data-snippet="s_card" data-name="Card" style="--card-img-aspect-ratio: 72%; background-position: 100% 50%; --box-border-left-width: 0px; --box-border-bottom-width: 0px; --box-border-right-width: 0px; --box-border-top-width: 0px; --box-border-bottom-left-radius: 16px; --box-border-bottom-right-radius: 16px; --box-border-top-right-radius: 16px; --box-border-top-left-radius: 16px;" data-format-mimetype="image/webp" data-scroll-background-ratio="0.3" data-parallax-type="zoomIn">
+                                            <a class="stretched-link" href="*product_public_category_3_url*"/>
+                                            <span class="s_parallax_bg_wrap">
+                                                <span class="s_parallax_bg oe_img_bg o_bg_img_center o_bg_img_origin_border_box" style="background-image: url(&quot;/web/image/beverage_distributor.img_beverage_distributor_image_09&quot;); background-size: cover; background-position: 100% 50%;" data-resize-width="690" data-mimetype="image/webp"/>
+                                            </span>
+                                            <div class="card-body">
+                                                <h4 class="card-title">
+                                                    <span style="color: rgb(255, 255, 255);">
+                                                        <strong>Wine &amp;amp; spirits</strong>
+                                                    </span>
+                                                </h4>
+                                                <p class="card-text">
+                                                    <span style="color: rgb(255, 255, 255);">Reds, whites, rosés and fine spirits</span>
+                                                </p>
+                                                <p class="card-text">
+                                                    <br/>
+                                                </p>
+                                                <p class="card-text">
+                                                    <br/>
+                                                </p>
+                                                <p>
+                                                    <a class="o_translate_inline btn rounded-pill btn-secondary" href="*product_public_category_3_url*">Let's see</a>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="o_grid_item g-col-lg-12 d-lg-block d-none o_snippet_mobile_invisible g-height-2 col-lg-12 order-lg-0" style="z-index: 13; grid-area: 10 / 1 / 12 / 13; order: 7;" data-invisible="1">
+                                        <p><a href="*product_public_category_4_url*" class="o_translate_inline btn rounded-pill btn-outline-custom text-o-color-5" style="border: 2px solid rgb(43, 27, 90); background-color: rgba(43, 27, 90, 0);">World beers</a>&amp;nbsp; <a href="*product_public_category_11_url*" class="o_translate_inline btn rounded-pill btn-outline-custom" style="border: 2px solid rgb(43, 27, 90); background-color: rgba(43, 27, 90, 0);">Sparkling wine</a>&amp;nbsp;&amp;nbsp;<a href="*product_public_category_6_url*" class="o_translate_inline btn rounded-pill btn-outline-custom" style="border: 2px solid rgb(43, 27, 90); background-color: rgba(43, 27, 90, 0);">Juices &amp;amp; iced tea</a>&amp;nbsp; <a href="/shop" class="o_translate_inline btn rounded-pill btn-outline-custom" style="border: 2px solid rgb(43, 27, 90); background-color: rgba(43, 27, 90, 0);">Coffee &amp;amp; accesories</a>&amp;nbsp; <a href="*product_public_category_12_url*" class="o_translate_inline btn rounded-pill btn-custom" style="color: rgb(255, 255, 255); background-color: rgb(43, 27, 90); border: 1px solid rgb(43, 27, 90);">Gift boxes</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="s_services_grid o_colored_level pt56 pb136" data-snippet="s_services_grid" data-name="Services Grid" style="position: relative;" data-oe-shape-data="{&quot;shape&quot;:&quot;html_builder/Connections/13&quot;,&quot;colors&quot;:{&quot;c5&quot;:&quot;#FFFFFF&quot;},&quot;flip&quot;:[],&quot;showOnMobile&quot;:false,&quot;shapeAnimationSpeed&quot;:&quot;0&quot;,&quot;selectedColor&quot;:true}">
+                            <div class="o_we_shape o_html_builder_Connections_13" style="background-image: url(&quot;/html_editor/shape/html_builder%2FConnections%2F13.svg?c5=%23FFFFFF&quot;);"/>
+                            <div class="container">
+                                <div class="row">
+                                    <div class="o_colored_level col-lg-12 pb32">
+                                        <p class="small" style="text-align: center;">
+                                            <span class="text-o-color-2">
+                                                <strong>WHY FIZZ &amp;amp; POP</strong>
+                                            </span>
+                                        </p>
+                                        <h2 style="text-align: center;">All of the fizz, none of the hassle
+                                        </h2>
+                                    </div>
+                                    <div class="o_cc o_cc1 bg-white o_colored_level col-lg-3 offset-1 offset-lg-0 col-10 border rounded" style="--box-border-left-width: 6px; --box-border-bottom-width: 6px; --box-border-right-width: 6px; --box-border-top-width: 6px; border-left-color: var(--o-color-4) !important; border-bottom-color: var(--o-color-4) !important; border-right-color: var(--o-color-4) !important; border-top-color: var(--o-color-4) !important; --box-border-bottom-left-radius: 21px; --box-border-bottom-right-radius: 21px; --box-border-top-right-radius: 21px; --box-border-top-left-radius: 21px;">
+                                        <p style="text-align: start;">&amp;nbsp;<br/><img src="/web/image/beverage_distributor.img_beverage_distributor_image_10" alt="" class="img img-fluid o_we_custom_image rounded" data-format-mimetype="image/webp" data-resize-width="512" data-mimetype="image/webp" style="width: 27.8%; height: auto;" loading="lazy"/>
+                                        </p>
+                                        <h3>
+                                            <span class="h4-fs">A full range</span>
+                                        </h3>
+                                        <p class="small">
+                                            Beer, soft drinks, water, juice, wine and spirits from the brands your customers ask for.<br/><br/></p>
+                                    </div>
+                                    <div class="o_cc o_cc1 bg-white o_colored_level col-lg-3 offset-1 offset-lg-0 col-10 border rounded" style="--box-border-left-width: 6px; --box-border-bottom-width: 6px; --box-border-right-width: 6px; --box-border-top-width: 6px; border-left-color: var(--o-color-4) !important; border-bottom-color: var(--o-color-4) !important; border-right-color: var(--o-color-4) !important; border-top-color: var(--o-color-4) !important; --box-border-bottom-left-radius: 25px; --box-border-bottom-right-radius: 25px; --box-border-top-right-radius: 25px; --box-border-top-left-radius: 25px;">
+                                        <p style="text-align: start;">&amp;nbsp;<br/><img src="/web/image/beverage_distributor.img_beverage_distributor_image_03" alt="" class="img img-fluid o_we_custom_image rounded" style="width: 27.8%; height: auto;" loading="lazy"/>
+                                        </p>
+                                        <h3>
+                                            <span class="h4-fs">Easy online ordering</span>
+                                        </h3>
+                                        <p class="small">
+                                            Your account, your usual orders, your favourites: reorder in a few clicks.<br/>&amp;nbsp;<br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_cc o_cc1 bg-white o_colored_level col-lg-3 offset-1 offset-lg-0 col-10 border rounded" style="--box-border-bottom-left-radius: 10px; --box-border-bottom-right-radius: 10px; --box-border-top-right-radius: 10px; --box-border-top-left-radius: 10px; --box-border-left-width: 6px; --box-border-bottom-width: 6px; --box-border-right-width: 6px; --box-border-top-width: 6px; border-left-color: var(--o-color-4) !important; border-bottom-color: var(--o-color-4) !important; border-right-color: var(--o-color-4) !important; border-top-color: var(--o-color-4) !important;">
+                                        <p style="text-align: start;">&amp;nbsp;<br/><img src="/web/image/beverage_distributor.img_beverage_distributor_image_02" alt="" class="img img-fluid o_we_custom_image rounded" style="width: 27.39%; height: auto;" loading="lazy"/>
+                                        </p>
+                                        <h3>
+                                            <span class="h4-fs">Fast delivery</span>
+                                        </h3>
+                                        <p class="small">
+                                            Order before 11AM and we deliver the following day right to your storeroom.<br/><br/></p>
+                                    </div>
+                                    <div class="o_cc o_cc1 bg-white o_colored_level col-lg-3 offset-lg-0 offset-1 col-10 border rounded" style="--box-border-left-width: 6px; --box-border-bottom-width: 6px; --box-border-right-width: 6px; --box-border-top-width: 6px; border-left-color: var(--o-color-4) !important; border-bottom-color: var(--o-color-4) !important; border-right-color: var(--o-color-4) !important; border-top-color: var(--o-color-4) !important; --box-border-bottom-left-radius: 25px; --box-border-bottom-right-radius: 25px; --box-border-top-right-radius: 25px; --box-border-top-left-radius: 25px;">
+                                        <p style="text-align: start;">&amp;nbsp;<br/><img src="/web/image/beverage_distributor.img_beverage_distributor_image_11" alt="" class="img img-fluid o_we_custom_image rounded" data-format-mimetype="image/webp" data-resize-width="512" data-mimetype="image/webp" style="width: 26.14%; height: auto;" loading="lazy"/>
+                                        </p>
+                                        <h3>
+                                            <span class="h4-fs">Tailored prices &amp;amp; advice</span>
+                                        </h3>
+                                        <p class="small">
+                                            A dedicated contact for your prices, quantities and drinks menu.<br/><br/></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="s_numbers_framed pt0 pb64 o_colored_level" data-snippet="s_numbers_framed" data-name="Numbers framed" data-oe-shape-data="{&quot;shape&quot;:&quot;html_builder/Connections/14&quot;,&quot;colors&quot;:{&quot;c5&quot;:&quot;#ff8a00&quot;},&quot;flip&quot;:[],&quot;showOnMobile&quot;:false,&quot;shapeAnimationSpeed&quot;:&quot;0&quot;,&quot;selectedColor&quot;:false}" style="position: relative; background-color: rgb(255, 255, 255);">
+                            <div class="o_we_shape o_html_builder_Connections_14" style="background-image: url(&quot;/html_editor/shape/html_builder%2FConnections%2F14.svg?c5=%23ff8a00&quot;);"/>
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-5 o_animate o_animate_on_scroll o_anim_slide_in o_anim_from_left o_colored_level" style="--wanim-intensity: 30;" data-scroll-zone-start="0" data-scroll-zone-end="100">
+                                        <p class="small"><strong><span class="text-o-color-2">HOW IT WORKS</span></strong>&amp;nbsp;</p>
+                                        <h2>Three steps, zero hassle
+                                        </h2>
+                                        <p>Whether you run a bar, throw a party or stock the office fridge, we take care of the rest.</p>
+                                        <p>
+                                            <a href="/web/login" class="o_translate_inline btn rounded-pill btn-custom" style="border: 0px solid rgb(253, 238, 216); color: rgb(255, 248, 238); background-color: rgb(43, 27, 90); font-weight: bolder;">Create my account</a>
+                                        </p>
+                                    </div>
+                                    <div class="o_cc o_cc1 rounded offset-2 col-8 o_anim_from_right o_anim_slide_in o_animate o_animate_on_scroll o_colored_level offset-lg-1 col-lg-2 border" style="--box-border-bottom-left-radius: 25px; --box-border-bottom-right-radius: 25px; --box-border-top-right-radius: 25px; --box-border-top-left-radius: 25px; --wanim-intensity: 30; --box-border-left-width: 6px; --box-border-bottom-width: 6px; --box-border-right-width: 6px; --box-border-top-width: 6px; border-color: rgb(255, 255, 255) !important;" data-scroll-zone-start="0" data-scroll-zone-end="100">
+                                        <h4>&amp;nbsp;<br/><img src="/web/image/beverage_distributor.img_beverage_distributor_image_14" alt="" class="img img-fluid o_we_custom_image" data-format-mimetype="image/webp" data-resize-width="512" data-mimetype="image/webp" style="width: 35.42%; height: auto;" loading="lazy"/>
+                                        </h4>
+                                        <h4>
+                                            <strong>Create your account</strong>
+                                        </h4>
+                                        <p class="small">Private or business, it’s quick and free.</p>
+                                        <p>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_cc col-lg-2 o_cc1 rounded offset-lg-0 offset-2 col-8 o_anim_from_right o_anim_slide_in o_animate o_animate_on_scroll o_colored_level border" style="--box-border-bottom-left-radius: 25px; --box-border-bottom-right-radius: 25px; --box-border-top-right-radius: 25px; --box-border-top-left-radius: 25px; --wanim-intensity: 30; --box-border-left-width: 6px; --box-border-bottom-width: 6px; --box-border-right-width: 6px; --box-border-top-width: 6px; border-color: rgb(255, 255, 255) !important;" data-scroll-zone-start="0" data-scroll-zone-end="100">
+                                        <h4>&amp;nbsp;<br/><img src="/web/image/beverage_distributor.img_beverage_distributor_image_13" alt="" class="img img-fluid o_we_custom_image" data-format-mimetype="image/webp" data-resize-width="512" data-mimetype="image/webp" style="width: 38.19%; height: auto;" loading="lazy"/>
+                                        </h4>
+                                        <h4>
+                                            <strong>Fill your cart</strong>
+                                        </h4>
+                                        <p class="small">By the bottle, the crate or the keg, as you need.</p>
+                                        <p>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_cc o_cc1 rounded offset-lg-0 offset-2 col-lg-2 col-8 o_anim_from_right o_anim_slide_in o_animate o_animate_on_scroll o_colored_level border" style="--box-border-bottom-left-radius: 25px; --box-border-bottom-right-radius: 25px; --box-border-top-right-radius: 25px; --box-border-top-left-radius: 25px; --wanim-intensity: 30; --box-border-left-width: 6px; --box-border-bottom-width: 6px; --box-border-right-width: 6px; --box-border-top-width: 6px; border-color: rgb(255, 255, 255) !important;" data-scroll-zone-start="0" data-scroll-zone-end="100">
+                                        <h4>&amp;nbsp;<br/><img src="/web/image/beverage_distributor.img_beverage_distributor_image_12" alt="" class="img img-fluid o_we_custom_image" data-format-mimetype="image/webp" data-resize-width="512" data-mimetype="image/webp" style="width: 36.11%; height: auto;" loading="lazy"/>
+                                        </h4>
+                                        <h4>
+                                            <strong>Delivery or pickup</strong>
+                                        </h4>
+                                        <p class="small">At your door, at your event, or collect it from our depot.</p>
+                                        <p>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="s_text_image o_colored_level o_cc o_cc4 oe_img_bg o_bg_img_center o_bg_img_origin_border_box pt0 pb32" data-snippet="s_text_image" data-name="Text - Image" style="background-image: url(&quot;/web/image/beverage_distributor.img_beverage_distributor_image_04&quot;);">
+                            <div class="container">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-5 o_colored_level pt32 pb32 order-lg-0" style="order: 1;">
+                                        <p class="small">
+                                            <span style="color: rgb(255, 255, 255);">
+                                                <strong>EVENTS &amp;amp; GIFTS</strong>
+                                            </span>
+                                        </p>
+                                        <h2>Got a party coming up?
+                                        </h2>
+                                        <p>
+                                            <span class="text-o-color-5">Birthday, wedding, corporate event or street party: we help you plan the right quantities and deliver drinks on site.</span>
+                                        </p>
+                                        <p>
+                                            <br/>
+                                            <a href="/contactus" class="o_translate_inline btn rounded-pill btn-primary" style="font-weight: bolder;">Request a quote</a>
+                                        </p>
+                                        <p>
+                                            <a href="/shop" class="o_translate_inline btn rounded-pill btn-outline-custom" style="border-style: solid; border-image: initial; border-left-color: var(--o-color-5); border-bottom-color: var(--o-color-5); border-right-color: var(--o-color-5); border-top-color: var(--o-color-5); background-color: rgba(253, 238, 216, 0); font-weight: bolder; border-width: 2px;">Our gift boxes</a>
+                                        </p>
+                                    </div>
+                                    <div class="o_colored_level col-lg-5 offset-lg-2 pt0 pb0 order-lg-0" style="order: 0;">
+                                        <img src="/web/image/beverage_distributor.img_beverage_distributor_image_15" alt="" class="img img-fluid mx-auto rounded o_we_custom_image" data-format-mimetype="image/webp" data-resize-width="690" data-mimetype="image/webp" loading="lazy"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="s_text_image pt80 o_colored_level o_cc o_cc5 d-lg-block d-none o_snippet_mobile_invisible pb32" data-snippet="s_text_image" data-name="Text - Image" data-oe-shape-data="{&quot;shape&quot;:&quot;html_builder/Connections/14&quot;,&quot;colors&quot;:{&quot;c5&quot;:&quot;#ff8a00&quot;},&quot;flip&quot;:[&quot;y&quot;],&quot;showOnMobile&quot;:false,&quot;shapeAnimationSpeed&quot;:&quot;0&quot;,&quot;selectedColor&quot;:false}" style="position: relative;" data-invisible="1">
+                            <div class="o_we_shape o_html_builder_Connections_14" style="background-image: url(&quot;/html_editor/shape/html_builder%2FConnections%2F14.svg?c5=%23ff8a00&amp;flip=y&quot;); background-position: 50% 0%;"/>
+                            <div class="container">
+                                <div class="row">
+                                    <div class="o_colored_level col-lg-3">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <span class="text-o-color-1">214</span>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">products in stock</span>
+                                        </p>
+                                    </div>
+                                    <div class="col-lg-3 o_colored_level">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <span class="text-o-color-2">3457</span>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">happy customers</span>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="col-lg-3 o_colored_level">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <span class="text-o-color-3">42</span>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">delivery days a week</span>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="col-lg-3 o_colored_level">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <span class="text-o-color-2">12</span>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">years of experience</span>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="s_cta_centered pb80 o_colored_level o_cc o_cc5 pt24" data-snippet="s_cta_centered" data-name="Centered Call to Action">
+                            <div class="container">
+                                <div class="s_card card o_cc o_colored_level o_cc1 border rounded" data-snippet="s_card" data-vxml="001" data-name="Card" style="--card-spacer-x: 64px; --card-spacer-y: 64px; --box-border-left-width: 0px; --box-border-bottom-width: 0px; --box-border-right-width: 0px; --box-border-top-width: 0px; --box-border-bottom-left-radius: 24px; --box-border-bottom-right-radius: 24px; --box-border-top-right-radius: 24px; --box-border-top-left-radius: 24px;">
+                                    <div class="card-body">
+                                        <div class="o_text_columns o-contenteditable-false">
+                                            <div class="row">
+                                                <div class="col-4 o-contenteditable-true o_colored_level col-lg-12">
+                                                    <h2 style="text-align: center;">
+                                                        <span class="h3-fs">Running a bar, hotel or restaurant?</span>
+                                                    </h2>
+                                                    <p style="text-align: center;">
+                                                        <span class="h4-fs">Open a business account for tailored prices, a dedicated contact and regular deliveries.</span>
+                                                    </p>
+                                                </div>
+                                                <div class="col-4 o-contenteditable-true o_colored_level col-lg-12 pt16">
+                                                    <h2 style="text-align: center;"><a href="/web/login" class="o_translate_inline btn rounded-pill btn-custom bg-o-color-1" style="color: rgb(33, 37, 41); border-width: 3px; border-style: solid; border-image: none; border-left-color: var(--o-color-1); border-bottom-color: var(--o-color-1); border-right-color: var(--o-color-1); border-top-color: var(--o-color-1);">Become a customer</a>&amp;nbsp;<a href="/contactus" class="o_translate_inline btn rounded-pill btn-outline-custom text-o-color-5" style="background-color: rgba(0, 0, 0, 0); border-style: solid; border-image: initial; border-left-color: var(--o-color-5); border-bottom-color: var(--o-color-5); border-right-color: var(--o-color-5); border-top-color: var(--o-color-5); border-width: 2px;">Contact us</a></h2>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="s_text_image o_cc o_cc5 o_colored_level d-lg-none o_snippet_desktop_invisible pt48 pb64" data-snippet="s_text_image" data-name="Text - Image" data-oe-shape-data="{&quot;shape&quot;:&quot;html_builder/Connections/14&quot;,&quot;colors&quot;:{&quot;c5&quot;:&quot;#fff8ee&quot;},&quot;flip&quot;:[&quot;y&quot;],&quot;showOnMobile&quot;:false,&quot;shapeAnimationSpeed&quot;:&quot;0&quot;,&quot;selectedColor&quot;:false}" style="position: relative;" data-invisible="1">
+                            <div class="o_we_shape o_html_builder_Connections_14" style="background-image: url(&quot;/html_editor/shape/html_builder%2FConnections%2F14.svg?c5=%23fff8ee&amp;flip=y&quot;); background-position: 50% 0%;"/>
+                            <div class="container">
+                                <div class="row o_grid_mode" data-row-count="8">
+                                    <div class="o_grid_item g-height-3 g-col-lg-3 col-lg-3 o_colored_level" style="grid-area: 1 / 1 / 4 / 4; z-index: 1;">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <strong>
+                                                    <span class="text-o-color-3">214</span>
+                                                </strong>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">products in stock</span>
+                                        </p>
+                                    </div>
+                                    <div class="o_grid_item g-height-3 g-col-lg-3 col-lg-3 o_colored_level" style="z-index: 2; grid-area: 1 / 4 / 4 / 7;">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <strong>
+                                                    <span class="text-o-color-2">3457</span>
+                                                </strong>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">happy customers</span>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_grid_item g-height-3 g-col-lg-3 col-lg-3 o_colored_level" style="z-index: 3; grid-area: 1 / 7 / 4 / 10;">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <strong>
+                                                    <span class="text-o-color-3">42</span>
+                                                </strong>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">delivery days a week</span>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_grid_item g-height-3 g-col-lg-3 col-lg-3 o_colored_level" style="z-index: 4; grid-area: 1 / 10 / 4 / 13;">
+                                        <h2 style="text-align: center;">
+                                            <span class="display-3-fs">
+                                                <strong>
+                                                    <span class="text-o-color-2">12</span>
+                                                </strong>
+                                            </span>
+                                        </h2>
+                                        <p style="text-align: center;">
+                                            <span class="h4-fs">years of experience</span>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_cc o_grid_item o_cc1 rounded g-height-4 g-col-lg-8 col-lg-8 o_colored_level" style="--grid-item-padding-x: 15px; --box-border-bottom-left-radius: 25px; --box-border-bottom-right-radius: 25px; --box-border-top-right-radius: 25px; --box-border-top-left-radius: 25px; z-index: 6; grid-area: 5 / 1 / 9 / 9; background-color: rgba(255, 248, 238, 0); --grid-item-padding-y: 31px;">
+                                        <h2>
+                                            <span class="text-o-color-4">
+                                                <strong>Running a bar, hotel or restaurant?</strong>
+                                            </span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-o-color-4">
+                                                <span class="h4-fs">Open a business account for tailored prices, a dedicated contact and regular deliveries.</span>
+                                            </span>
+                                            <br/>
+                                        </p>
+                                    </div>
+                                    <div class="o_cc o_grid_item o_cc1 rounded g-height-3 g-col-lg-5 col-lg-5 o_colored_level" style="--grid-item-padding-x: 15px; --box-border-bottom-left-radius: 25px; --box-border-bottom-right-radius: 25px; --box-border-top-right-radius: 25px; --box-border-top-left-radius: 25px; --grid-item-padding-y: 20px; z-index: 5; background-color: rgba(255, 248, 238, 0); grid-area: 6 / 8 / 9 / 13;">
+                                        <h2 style="text-align: center;"><a href="/web/login" class="o_translate_inline btn rounded-pill btn-custom bg-o-color-3" style="color: rgb(33, 37, 41); border: 0px solid rgb(253, 238, 216); font-weight: bolder;">Become a customer</a>&amp;nbsp;<a href="/contactus" class="o_translate_inline btn rounded-pill btn-outline-custom text-o-color-4" style="background-color: rgba(0, 0, 0, 0); border-width: 3px; border-style: solid; border-image: initial; font-weight: bolder; border-left-color: var(--o-color-4); border-bottom-color: var(--o-color-4); border-right-color: var(--o-color-4); border-top-color: var(--o-color-4);">Call us</a></h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </t>
+            </t>
+        </field>
+    </record>
+    <function model="ir.ui.view" name="write">
+        <value eval="[ref('view_page_home')]"/>
+        <value model="ir.ui.view" eval="{'arch': obj().env.ref('beverage_distributor.view_page_home').arch             .replace('*product_public_category_1_url*', obj().env.ref('beverage_distributor.product_public_category_1').website_url)             .replace('*product_public_category_3_url*', obj().env.ref('beverage_distributor.product_public_category_3').website_url)             .replace('*product_public_category_4_url*', obj().env.ref('beverage_distributor.product_public_category_4').website_url)             .replace('*product_public_category_5_url*', obj().env.ref('beverage_distributor.product_public_category_5').website_url)             .replace('*product_public_category_6_url*', obj().env.ref('beverage_distributor.product_public_category_6').website_url)             .replace('*product_public_category_11_url*', obj().env.ref('beverage_distributor.product_public_category_11').website_url)             .replace('*product_public_category_12_url*', obj().env.ref('beverage_distributor.product_public_category_12').website_url)         }"/>
+    </function>
+    <data noupdate="1">
+        <record id="page_home" model="website.page" forcecreate="0">
+            <field name="view_id" ref="view_page_home"/>
+            <field name="url">/</field>
+            <field name="website_id" ref="website_industry"/>
+            <field name="is_published" eval="True"/>
+            <field name="website_indexed" eval="True"/>
+        </record>
+    </data>
+</odoo>

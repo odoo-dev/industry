@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="documents_document_23" model="documents.document">
+    <field name="website_id" ref="base.default_website"/>
+  </record>
+  <record id="documents_document_22" model="documents.document">
+    <field name="website_id" ref="base.default_website"/>
+  </record>
+  <record id="documents_document_21" model="documents.document">
+    <field name="website_id" ref="base.default_website"/>
+  </record>
+  <record id="documents_document_20" model="documents.document">
+    <field name="website_id" ref="base.default_website"/>
+  </record>
+  <record id="documents_document_15" model="documents.document">
+    <field name="website_id" ref="base.default_website"/>
+  </record>
+</odoo>

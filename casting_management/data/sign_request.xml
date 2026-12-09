@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="sign_request_2" model="sign.request">
+    <field name="subject">Signature Request - Talent_Agreement_Model_Release.pdf</field>
+    <field name="reference">Talent_Agreement_Model_Release.pdf</field>
+    <field name="validity">2027-01-24</field>
+    <field name="last_reminder">2026-11-25</field>
+    <field name="certificate_reference" eval="True"/>
+    <field name="template_id" ref="sign_template_5"/>
+    <field name="request_item_ids" eval="[
+            Command.clear(),
+            Command.create({
+                'partner_id': ref('base.partner_admin'),
+                'role_id': ref('sign_item_role_13'),
+                'state': 'sent',
+            }),
+            Command.create({
+                'partner_id': ref('base.partner_admin'),
+                'role_id': ref('sign_item_role_14'),
+                'state': 'sent',
+            }),
+        ]"/>
+  </record>
+</odoo>

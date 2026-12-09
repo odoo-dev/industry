@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="website_page_5" model="website.page">
+    <field name="is_published" eval="True"/>
+    <field name="published_date">2026-11-22 06:56:47</field>
+    <field name="view_id" ref="homepage"/>
+    <field name="name">Home</field>
+    <field name="url">/</field>
+  </record>
+  <record id="website_page_8" model="website.page">
+    <field name="is_published" eval="True"/>
+    <field name="published_date">2026-11-25 13:29:00</field>
+    <field name="view_id" ref="ir_ui_view_3875"/>
+    <field name="name">Contact Us</field>
+    <field name="url">/contactus</field>
+  </record>
+  </odoo>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo auto_sequence="1" noupdate="1">
+  <record id="planning.planning_slot_template_standard" model="planning.slot.template" forcecreate="1">
+    <field name="start_time">9.0</field>
+    <field name="name">9:00 - 17:00</field>
+  </record>
+  <record id="planning.planning_slot_template_morning" model="planning.slot.template" forcecreate="1">
+    <field name="start_time">6.0</field>
+    <field name="end_time">14.0</field>
+    <field name="name">6:00 - 14:00</field>
+  </record>
+  <record id="planning.planning_slot_template_afternoon" model="planning.slot.template" forcecreate="1">
+    <field name="start_time">14.0</field>
+    <field name="end_time">22.0</field>
+    <field name="name">14:00 - 22:00</field>
+  </record>
+  <record id="planning.planning_slot_template_night" model="planning.slot.template" forcecreate="1">
+    <field name="start_time">22.0</field>
+    <field name="end_time">6.0</field>
+    <field name="name">22:00 - 6:00</field>
+    <field name="duration_days">2</field>
+  </record>
+</odoo>

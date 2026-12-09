@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="crm_lead_10" model="crm.lead">
+    <field name="team_id" ref="sales_team.team_sales_department"/>
+    <field name="stage_id" ref="crm.stage_lead2"/>
+    <field name="partner_id" ref="res_partner_23"/>
+    <field name="phone_sanitized">+16506913279</field>
+    <field name="name">Tour of World</field>
+    <field name="lead_properties" eval="{'7f84b87981149018': 'Music Video', '98ce5c76a09b0ffc': '2027-02-08', 'cce47aae4e168fbb': 10, 'f2c5db0ee347273d': 'India, Germany, Switzerland'}"/>
+    <field name="description"><![CDATA[<p>Other Information:<br>
+___________<br>
+<br>
+Country : Australia<br>
+I am a.. : Event Company<br>
+Casting Deadline : 30/12/2026<br>
+Talent Needed : Actors,Models,Dancers,Influencers,Background / Extras<br>
+Languages Required : English, Hindi, Swiss (Any)<br>
+Estimated Budget &amp; Currency : USD 30000<br>
+<br>
+</p>]]></field>
+    <field name="phone_state">correct</field>
+  </record>
+  <record id="crm_lead_9" model="crm.lead">
+    <field name="team_id" ref="sales_team.team_sales_department"/>
+    <field name="stage_id" ref="crm.stage_lead2"/>
+    <field name="partner_id" ref="res_partner_21"/>
+    <field name="phone_sanitized">+16506913278</field>
+    <field name="name">Camara</field>
+    <field name="lead_properties" eval="{'7f84b87981149018': 'Corporate Film / Event', '98ce5c76a09b0ffc': '2027-01-14', 'cce47aae4e168fbb': 3, 'f2c5db0ee347273d': 'Los Angeles'}"/>
+    <field name="description"><![CDATA[<p>Other Information:<br>
+___________<br>
+<br>
+Country : USA<br>
+I am a.. : Independent Filmmaker<br>
+Casting Deadline : 15/12/2026<br>
+Talent Needed : Actors,Voice-over Artists<br>
+Languages Required : English<br>
+Estimated Budget &amp; Currency : USD 15000<br>
+<br>
+</p>]]></field>
+    <field name="phone_state">correct</field>
+  </record>
+  <record id="crm_lead_8" model="crm.lead">
+    <field name="team_id" ref="sales_team.team_sales_department"/>
+    <field name="stage_id" ref="crm.stage_lead2"/>
+    <field name="partner_id" ref="res_partner_22"/>
+    <field name="phone_sanitized">+16506913277</field>
+    <field name="name">Car Ad</field>
+    <field name="lead_properties" eval="{'7f84b87981149018': 'TV Commercial', '98ce5c76a09b0ffc': '2026-12-15', 'cce47aae4e168fbb': 2, 'f2c5db0ee347273d': 'London'}"/>
+    <field name="description"><![CDATA[<p>Other Information:<br>
+___________<br>
+<br>
+Country : England<br>
+I am a.. : Ad Agency<br>
+Casting Deadline : 03/12/2026<br>
+Talent Needed : Models,Influencers<br>
+Languages Required : English<br>
+Estimated Budget &amp; Currency : EUR 10,000<br>
+<br>
+</p>]]></field>
+    <field name="phone_state">correct</field>
+  </record>
+  <record id="crm_lead_7" model="crm.lead">
+    <field name="team_id" ref="sales_team.team_sales_department"/>
+    <field name="stage_id" ref="crm.stage_lead2"/>
+    <field name="partner_id" ref="res_partner_19"/>
+    <field name="name">David S.'s opportunity</field>
+    <field name="phone_state">incorrect</field>
+  </record>
+</odoo>

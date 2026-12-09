@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="ir_attachment_1" model="ir.attachment" forcecreate="1">
+    <field name="name">website.set_2_square_md_6</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/693-website.set_2_square_md_6"/>
+    <field name="key">website.set_2_square_md_6</field>
+    <field name="public" eval="True"/></record>
+  <record id="ir_attachment_2" model="ir.attachment" forcecreate="1">
+    <field name="name">website.set_2_square_md_4</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/691-website.set_2_square_md_4"/>
+    <field name="key">website.set_2_square_md_4</field>
+    <field name="public" eval="True"/></record>
+  <record id="ir_attachment_3" model="ir.attachment" forcecreate="1">
+    <field name="name">website.set_2_square_md_3</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/690-website.set_2_square_md_3"/>
+    <field name="key">website.set_2_square_md_3</field>
+    <field name="public" eval="True"/></record>
+  <record id="ir_attachment_4" model="ir.attachment" forcecreate="1">
+    <field name="name">website.set_2_square_md_2</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/689-website.set_2_square_md_2"/>
+    <field name="key">website.set_2_square_md_2</field>
+    <field name="public" eval="True"/></record>
+  <record id="ir_attachment_5" model="ir.attachment" forcecreate="1">
+    <field name="name">website.set_2_square_md_1</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/688-website.set_2_square_md_1"/>
+    <field name="key">website.set_2_square_md_1</field>
+    <field name="public" eval="True"/></record>
+  <record id="ir_attachment_6" model="ir.attachment" forcecreate="1">
+    <field name="name">website.set_1_landscape_md_2</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/686-website.set_1_landscape_md_2"/>
+    <field name="key">website.set_1_landscape_md_2</field>
+    <field name="public" eval="True"/></record>
+  <record id="ir_attachment_7" model="ir.attachment" forcecreate="1">
+    <field name="name">website.portrait_lg_3</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/684-website.portrait_lg_3"/>
+    <field name="key">website.portrait_lg_3</field>
+    <field name="public" eval="True"/></record>
+  <record id="ir_attachment_8" model="ir.attachment" forcecreate="1">
+    <field name="name">website.landscape_md_7</field>
+    <field name="raw" type="bytes" file="casting_management/static/src/binary/ir_attachment/676-website.landscape_md_7"/>
+    <field name="key">website.landscape_md_7</field>
+    <field name="public" eval="True"/></record>
+  </odoo>

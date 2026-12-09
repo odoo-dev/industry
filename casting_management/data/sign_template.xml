@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <!-- Archived copy of the Talent Agreement, used by sign_request_2 (as in the original DB),
+       so that sign_template_8 stays editable -->
+  <record id="sign_template_5" model="sign.template" forcecreate="0">
+    <field name="name">Talent_Agreement_Model_Release.pdf</field>
+    <field name="user_id" ref="base.user_admin"/>
+    <field name="active" eval="False"/>
+  </record>
+  <record id="sign_document_5" model="sign.document" forcecreate="0">
+    <field name="attachment_id" ref="ir_attachment_10"/>
+    <field name="template_id" ref="sign_template_5" />
+  </record>
+  <record id="sign_template_8" model="sign.template" forcecreate="0">
+    <field name="name">Talent_Agreement_Model_Release.pdf</field>
+    <field name="favorited_ids" eval="[(6, 0, [ref('base.user_admin')])]"/>
+    <field name="user_id" ref="base.user_admin"/>
+  </record>
+  <record id="sign_document_8" model="sign.document" forcecreate="0">
+    <field name="attachment_id" ref="ir_attachment_10"/>
+    <field name="template_id" ref="sign_template_8" />
+  </record>
+
+  <record id="sign_template_9" model="sign.template" forcecreate="0">
+    <field name="name">Child_Artist_Agreement.pdf</field>
+    <field name="favorited_ids" eval="[(6, 0, [ref('base.user_admin')])]"/>
+    <field name="user_id" ref="base.user_admin"/>
+  </record>
+  <record id="sign_document_9" model="sign.document" forcecreate="0">
+    <field name="attachment_id" ref="ir_attachment_13"/>
+    <field name="template_id" ref="sign_template_9" />
+  </record>
+
+  <record id="sign_template_10" model="sign.template" forcecreate="0">
+    <field name="name">Client_Casting_Agreement.pdf</field>
+    <field name="favorited_ids" eval="[(6, 0, [ref('base.user_admin')])]"/>
+    <field name="user_id" ref="base.user_admin"/>
+  </record>
+  <record id="sign_document_10" model="sign.document" forcecreate="0">
+    <field name="attachment_id" ref="ir_attachment_11"/>
+    <field name="template_id" ref="sign_template_10" />
+  </record>
+
+  <record id="sign_template_11" model="sign.template" forcecreate="0">
+    <field name="name">Non_Disclosure_Agreement.pdf</field>
+    <field name="favorited_ids" eval="[(6, 0, [ref('base.user_admin')])]"/>
+    <field name="user_id" ref="base.user_admin"/>
+  </record>
+  <record id="sign_document_11" model="sign.document" forcecreate="0">
+    <field name="attachment_id" ref="ir_attachment_12"/>
+    <field name="template_id" ref="sign_template_11" />
+  </record>
+</odoo>

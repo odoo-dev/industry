@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="res_partner_22" model="res.partner">
+    <field name="name">Andrew</field>
+    <field name="street">1501 Euclid Ave, Cleveland, OH 44115-2113, US</field>
+    <field name="zip">44115</field>
+    <field name="city">Cleveland</field>
+    <field name="state_id" ref="base.state_us_30"/>
+    <field name="country_id" ref="base.us"/>
+    <field name="email">andrew@test.com</field>
+    <field name="phone">+1 650-691-3277</field>
+    <field name="commercial_company_name">Andrew</field>
+    <field name="street_name">Euclid Ave, Cleveland, OH 44115-2113, US</field>
+    <field name="street_number">1501</field>
+  </record>
+  <record id="res_partner_19" model="res.partner">
+    <field name="name">David S.</field>
+    <field name="email">david@test.com</field>
+    <field name="phone">+1 5555555</field>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="commercial_company_name">David S.</field>
+  </record>
+  <record id="res_partner_21" model="res.partner">
+    <field name="name">Joey</field>
+    <field name="street">1501 Euclid Ave, Cleveland, OH 44115-2113, US</field>
+    <field name="zip">44115</field>
+    <field name="city">Cleveland</field>
+    <field name="state_id" ref="base.state_us_30"/>
+    <field name="country_id" ref="base.us"/>
+    <field name="email">joey@test.com</field>
+    <field name="phone">+1 650-691-3278</field>
+    <field name="commercial_company_name">Joey</field>
+    <field name="street_name">Euclid Ave, Cleveland, OH 44115-2113, US</field>
+    <field name="street_number">1501</field>
+  </record>
+  <record id="res_partner_23" model="res.partner">
+    <field name="name">John</field>
+    <field name="street">1501 Euclid Ave, Cleveland, OH 44115-2113, US</field>
+    <field name="zip">44115</field>
+    <field name="city">Cleveland</field>
+    <field name="state_id" ref="base.state_us_30"/>
+    <field name="country_id" ref="base.us"/>
+    <field name="email">john@test.com</field>
+    <field name="phone">+1 650-691-3279</field>
+    <field name="commercial_company_name">John</field>
+    <field name="street_name">Euclid Ave, Cleveland, OH 44115-2113, US</field>
+    <field name="street_number">1501</field>
+  </record>
+  <record id="res_partner_79" model="res.partner">
+    <field name="name">Lizzie</field>
+    <field name="email">lizzie@test.com</field>
+    <field name="phone">+1 650-691-3208</field>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="commercial_company_name">Lizzie</field>
+  </record>
+  <record id="res_partner_78" model="res.partner">
+    <field name="name">Maria E.</field>
+    <field name="email">e.maria@test.com</field>
+    <field name="phone">+1 678904321</field>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="commercial_company_name">Maria E.</field>
+  </record>
+  <record id="base.main_partner" model="res.partner" forcecreate="1">
+    <field name="is_published" eval="True"/>
+    <field name="published_date">2026-11-22 06:56:49</field>
+    <field name="image_1920" type="bytes" file="casting_management/static/src/binary/res_partner/1-image_1920"/>
+    <field name="name">MyCompany</field>
+    <field name="website">http://odoo.com</field>
+    <field name="street">Rue des Bourlottes 9</field>
+    <field name="zip">1367</field>
+    <field name="city">Ramillies</field>
+    <field name="country_id" ref="base.in"/>
+    <field name="email">hello@yourcompany.example.com</field>
+    <field name="phone">+1 650-691-3277</field>
+    <field name="is_company" eval="True"/>
+    <field name="commercial_company_name">MyCompany</field>
+    <field name="street_name">Rue des Bourlottes</field>
+    <field name="street_number">9</field>
+  </record>
+  <record id="res_partner_18" model="res.partner">
+    <field name="name">Peter D.</field>
+    <field name="email">d.peter@test.com</field>
+    <field name="phone">+1 55555555</field>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="commercial_company_name">Peter D.</field>
+  </record>
+  <record id="res_partner_20" model="res.partner">
+    <field name="properties" eval="{'daf1b4a2f352cdca': 'Active'}"/>
+    <field name="name">RK Studios</field>
+    <field name="street">Street 1</field>
+    <field name="zip">456321</field>
+    <field name="city">Mumbai</field>
+    <field name="state_id" ref="base.state_in_mh"/>
+    <field name="country_id" ref="base.in"/>
+    <field name="email">rkstudio@test.com</field>
+    <field name="phone">+1 5555555</field>
+    <field name="commercial_company_name">RK Studios</field>
+    <field name="street_name">Street</field>
+    <field name="street_number">1</field>
+  </record>
+  <record id="res_partner_17" model="res.partner">
+    <field name="name">Sanjit Singh</field>
+    <field name="email">s.singh@test.com</field>
+    <field name="phone">+1 555555555</field>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="commercial_company_name">Sanjit Singh</field>
+  </record>
+  </odoo>

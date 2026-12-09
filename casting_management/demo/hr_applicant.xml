@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo auto_sequence="1" noupdate="1">
+  <record id="hr_applicant_6" model="hr.applicant">
+    <field name="job_id" ref="hr_job_3"/>
+    <field name="stage_id" ref="hr_recruitment_stage_7"/>
+    <field name="partner_id" ref="res_partner_78"/>
+    <field name="partner_phone">+1 678904321</field>
+    <field name="partner_name">Maria E.</field>
+    <field name="email_from">e.maria@test.com</field>
+    <field name="partner_phone_sanitized">+1 678904321</field>
+    <field name="last_stage_id" ref="hr_recruitment.stage_job0"/>
+    <field name="categ_ids" eval="[(6, 0, [ref('hr_recruitment.tag_applicant_reserve'), ref('hr_recruitment.tag_applicant_sales')])]"/>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="date_last_stage_update">2026-11-26 05:36:42</field>
+    <field name="applicant_properties" eval="{'086f2676b97d3721': 'Long', '25fad39a2604fbcd': '24 - 31 years', '2899fcaf2b23b0af': 'Female', '3ea128154456a0c9': 'Black', '52d72819a1ca37e6': '1998-01-18T00:00:00.000+05:30', '71769c4ed81978bd': False, '885dea7797a2c231': 'Yes', '8fb5e4bb676c2e8e': 'Blue', 'c86d159dae94db82': 'Professional', 'cd630f1c0597c8bd': 'Yes', 'd17b3eb2a21a6fb9': 'Slim', 'f64da13e81a1acbe': 156}"/>
+    <field name="interview_invite_code">806808012ef74c9e</field>
+    <field name="matching_score">29</field>
+    <field name="skills_score">29</field>
+  </record>
+  <record id="hr_applicant_3" model="hr.applicant">
+    <field name="job_id" ref="hr_job_2"/>
+    <field name="stage_id" ref="hr_recruitment.stage_job1"/>
+    <field name="partner_id" ref="res_partner_17"/>
+    <field name="partner_phone">+1 555555555</field>
+    <field name="partner_name">Sanjit Singh</field>
+    <field name="email_from">s.singh@test.com</field>
+    <field name="partner_phone_sanitized">+1 555555555</field>
+    <field name="type_id" ref="hr_recruitment.degree_bachelor"/>
+    <field name="last_stage_id" ref="hr_recruitment_stage_7"/>
+    <field name="categ_ids" eval="[(6, 0, [ref('hr_recruitment.tag_applicant_reserve'), ref('hr_recruitment.tag_applicant_sales')])]"/>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="date_last_stage_update">2026-11-25 09:50:30</field>
+    <field name="applicant_properties" eval="{'086f2676b97d3721': 'Short', '25fad39a2604fbcd': '28 - 35 years', '2899fcaf2b23b0af': 'Male', '3ea128154456a0c9': 'Black', '52d72819a1ca37e6': '1992-01-28', '71769c4ed81978bd': [1, 4, 3, 5, 6], '885dea7797a2c231': 'Yes', '8fb5e4bb676c2e8e': 'Brown', 'c86d159dae94db82': 'Professional', 'cd630f1c0597c8bd': 'Yes', 'd17b3eb2a21a6fb9': 'Muscular', 'f64da13e81a1acbe': 180}"/>
+    <field name="applicant_notes"><![CDATA[<div data-last-history-commits=",1959484834458689,988863136647765,3983009553435711,2246475558847019,3753777380732510"><br></div>]]></field>
+    <field name="interview_invite_code">e7499eb6c6264aa7</field>
+    <field name="extract_state">waiting_validation</field>
+    <field name="extract_status">success</field>
+    <field name="extract_document_uuid">db2d9c2a-234d-4970-be7b-42cf8e7636ee</field>
+    <field name="matching_score">100</field>
+    <field name="skills_score">100</field>
+  </record>
+  <record id="hr_applicant_7" model="hr.applicant">
+    <field name="job_id" ref="hr_job_3"/>
+    <field name="stage_id" ref="hr_recruitment.stage_job1"/>
+    <field name="medium_id" ref="utm.utm_medium_website"/>
+    <field name="partner_id" ref="res_partner_79"/>
+    <field name="partner_phone">+1 650-691-3208</field>
+    <field name="phone_sanitized">+16506913208</field>
+    <field name="partner_name">Lizzie</field>
+    <field name="email_from">lizzie@test.com</field>
+    <field name="partner_phone_sanitized">+16506913208</field>
+    <field name="last_stage_id" ref="hr_recruitment_stage_7"/>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="date_last_stage_update">2026-11-26 06:42:49</field>
+    <field name="applicant_properties" eval="{'086f2676b97d3721': 'Bald / Shaved', '25fad39a2604fbcd': '25 - 32 years', '2899fcaf2b23b0af': 'Female', '3ea128154456a0c9': 'Black', '52d72819a1ca37e6': '1996-07-18', '71769c4ed81978bd': [1, 3, 4, 5, 6], '885dea7797a2c231': 'Yes', '8fb5e4bb676c2e8e': 'Black', 'c86d159dae94db82': 'Fresher', 'cd630f1c0597c8bd': 'Yes', 'd17b3eb2a21a6fb9': 'Slim', 'f64da13e81a1acbe': 168}"/>
+    <field name="interview_invite_code">6592760d1738431f</field>
+    <field name="extract_state">waiting_validation</field>
+    <field name="extract_status">success</field>
+    <field name="extract_document_uuid">5efdde12-5152-49b1-a7ad-fb20b939da88</field>
+  </record>
+  <record id="hr_applicant_4" model="hr.applicant">
+    <field name="job_id" ref="hr_job_2"/>
+    <field name="stage_id" ref="hr_recruitment.stage_job1"/>
+    <field name="partner_id" ref="res_partner_18"/>
+    <field name="partner_phone">+1 55555555</field>
+    <field name="partner_name">Peter D.</field>
+    <field name="email_from">d.peter@test.com</field>
+    <field name="partner_phone_sanitized">+1 55555555</field>
+    <field name="last_stage_id" ref="hr_recruitment_stage_7"/>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="date_last_stage_update">2026-11-26 06:42:52</field>
+    <field name="applicant_properties" eval="{'086f2676b97d3721': 'Short', '25fad39a2604fbcd': '25 - 32 years', '2899fcaf2b23b0af': 'Male', '3ea128154456a0c9': 'Brown', '52d72819a1ca37e6': '1994-03-15', '71769c4ed81978bd': [4, 3, 5], '885dea7797a2c231': 'Yes', '8fb5e4bb676c2e8e': 'Green', 'c86d159dae94db82': 'Intermediate', 'cd630f1c0597c8bd': 'Yes', 'd17b3eb2a21a6fb9': 'Athletic', 'f64da13e81a1acbe': 172}"/>
+    <field name="interview_invite_code">c5f016fa35b942ea</field>
+    <field name="matching_score">62</field>
+    <field name="skills_score">62</field>
+  </record>
+  <record id="hr_applicant_5" model="hr.applicant">
+    <field name="job_id" ref="hr_job_2"/>
+    <field name="stage_id" ref="hr_recruitment.stage_job0"/>
+    <field name="partner_id" ref="res_partner_19"/>
+    <field name="partner_phone">+1 5555555</field>
+    <field name="partner_name">David S.</field>
+    <field name="email_from">david@test.com</field>
+    <field name="partner_phone_sanitized">+1 5555555</field>
+    <field name="company_id" ref="base.main_company"/>
+    <field name="date_last_stage_update">2026-11-25 12:34:54</field>
+    <field name="applicant_properties" eval="{'086f2676b97d3721': 'Short', '25fad39a2604fbcd': '25 - 29 years', '2899fcaf2b23b0af': 'Male', '3ea128154456a0c9': 'Dark Brown', '52d72819a1ca37e6': '1996-05-05', '71769c4ed81978bd': [1, 3, 6], '885dea7797a2c231': 'No', '8fb5e4bb676c2e8e': 'Blue', 'c86d159dae94db82': 'Fresher', 'cd630f1c0597c8bd': 'Yes', 'd17b3eb2a21a6fb9': 'Muscular', 'f64da13e81a1acbe': 176, '802b64b1f0617151_html': '&lt;p data-oe-version=&quot;2.0&quot;&gt;&lt;br&gt;&lt;/p&gt;'}"/>
+    <field name="interview_invite_code">b35219ee9f2446e1</field>
+    <field name="is_in_extractable_state" eval="True"/>
+    <field name="matching_score">54</field>
+    <field name="skills_score">54</field>
+  </record>
+</odoo>

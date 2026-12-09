@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1">
+  <record id="product_product_6" model="product.product">
+    <field name="lst_price">5000.0</field>
+    <field name="product_tmpl_id" ref="product_template_6"/>
+    <field name="name">Audition / Studio Session Fee</field>
+    <field name="invoice_policy">order</field>
+  </record>
+  <record id="product_product_2" model="product.product">
+    <field name="lst_price">10000.0</field>
+    <field name="product_tmpl_id" ref="product_template_2"/>
+    <field name="name">Casting Service Fee</field>
+    <field name="type">service</field>
+    <field name="service_tracking">task_in_project</field>
+    <field name="invoice_policy">order</field>
+  </record>
+  <record id="product_product_3" model="product.product">
+    <field name="lst_price">20000.0</field>
+    <field name="product_tmpl_id" ref="product_template_3"/>
+    <field name="name">Talent Day Rate – Actor</field>
+    <field name="invoice_policy">delivery</field>
+  </record>
+  <record id="product_product_4" model="product.product">
+    <field name="lst_price">15000.0</field>
+    <field name="product_tmpl_id" ref="product_template_4"/>
+    <field name="name">Talent Day Rate – Model</field>
+    <field name="invoice_policy">delivery</field>
+  </record>
+  <record id="product_product_5" model="product.product">
+    <field name="lst_price">10000.0</field>
+    <field name="product_tmpl_id" ref="product_template_5"/>
+    <field name="name">Talent Day Rate – Voice-over</field>
+    <field name="invoice_policy">delivery</field>
+  </record>
+</odoo>

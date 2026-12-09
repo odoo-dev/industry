@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo auto_sequence="1" noupdate="1">
+  <!-- <record id="documents_document_25" model="documents.document">
+    <field name="name">Default Template</field>
+    <field name="type">folder</field>
+    <field name="res_model">project.project</field>
+    <field name="res_id" ref="project_project_2"/>
+    <field name="owner_id" eval="False"/>
+    <field name="access_via_link">view</field>
+    <field name="access_internal">edit</field>
+    <field name="folder_id" ref="documents_project.document_project_folder"/>
+  </record> -->
+  <record id="documents_document_23" model="documents.document">
+    <field name="name">Purchase</field>
+    <field name="type">folder</field>
+    <field name="owner_id" eval="False"/>
+    <field name="access_internal">edit</field>
+    <field name="folder_id" ref="documents.document_finance_folder"/>
+    <field name="company_id" ref="base.main_company"/>
+  </record>
+  <record id="documents_document_22" model="documents.document">
+    <field name="name">Bank</field>
+    <field name="type">folder</field>
+    <field name="owner_id" eval="False"/>
+    <field name="access_internal">edit</field>
+    <field name="folder_id" ref="documents.document_finance_folder"/>
+    <field name="company_id" ref="base.main_company"/>
+  </record>
+  <record id="documents_document_21" model="documents.document">
+    <field name="name">Miscellaneous</field>
+    <field name="type">folder</field>
+    <field name="owner_id" eval="False"/>
+    <field name="access_internal">edit</field>
+    <field name="folder_id" ref="documents.document_finance_folder"/>
+    <field name="company_id" ref="base.main_company"/>
+  </record>
+  <record id="documents_document_20" model="documents.document">
+    <field name="name">Sales</field>
+    <field name="type">folder</field>
+    <field name="owner_id" eval="False"/>
+    <field name="access_internal">edit</field>
+    <field name="folder_id" ref="documents.document_finance_folder"/>
+    <field name="company_id" ref="base.main_company"/>
+  </record>
+  <record id="documents_document_15" model="documents.document">
+    <field name="name">Employees - My Company</field>
+    <field name="type">folder</field>
+    <field name="owner_id" eval="False"/>
+    <field name="is_access_via_link_hidden" eval="True"/>
+    <field name="company_id" ref="base.main_company"/>
+  </record>
+</odoo>

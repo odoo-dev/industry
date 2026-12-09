@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo auto_sequence="1" noupdate="1">
+  <record id="mail.mail_activity_data_todo" model="mail.activity.type" forcecreate="1">
+    <field name="name">To-Do</field>
+    <field name="summary">To-Do</field>
+    <field name="delay_count">5</field>
+    <field name="icon">check</field>
+  </record>
+  <record id="mail.mail_activity_data_email" model="mail.activity.type" forcecreate="1">
+    <field name="name">Email</field>
+    <field name="summary">Email</field>
+    <field name="icon">mail</field>
+  </record>
+  <record id="mail.mail_activity_data_call" model="mail.activity.type" forcecreate="1">
+    <field name="name">Call</field>
+    <field name="summary">Call</field>
+    <field name="delay_count">2</field>
+    <field name="icon">phone</field>
+    <field name="category">phonecall</field>
+  </record>
+  <record id="mail.mail_activity_data_meeting" model="mail.activity.type" forcecreate="1">
+    <field name="name">Meeting</field>
+    <field name="summary">Meeting</field>
+    <field name="icon">calendar_today</field>
+    <field name="category">meeting</field>
+  </record>
+  <record id="documents.mail_documents_activity_data_Inbox" model="mail.activity.type" forcecreate="1">
+    <field name="name">Inbox</field>
+    <field name="summary">Inbox</field>
+    <field name="icon">inbox</field>
+    <field name="res_model">documents.document</field>
+  </record>
+  <record id="mail.mail_activity_data_upload_document" model="mail.activity.type" forcecreate="1">
+    <field name="name">Document</field>
+    <field name="summary">Document</field>
+    <field name="delay_count">5</field>
+    <field name="icon">upload</field>
+    <field name="category">upload_file</field>
+  </record>
+  <record id="sign.mail_activity_data_signature_request" model="mail.activity.type" forcecreate="1">
+    <field name="name">Signature</field>
+    <field name="summary">Signature</field>
+    <field name="delay_count">7</field>
+    <field name="icon">edit_square</field>
+    <field name="category">sign_request</field>
+  </record>
+</odoo>

@@ -16,6 +16,7 @@ action = {
         <field name="model_id" ref="base.model_res_partner"/>
         <field name="state">code</field>
         <field name="name">Request Identity Document</field>
+        <field name="path">request-identity-document</field>
         <field name="binding_model_id" ref="base.model_res_partner"/>
         <field name="binding_view_types">form,list</field>
         <field name="code"><![CDATA[

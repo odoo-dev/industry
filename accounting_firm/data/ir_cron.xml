@@ -7,11 +7,11 @@
         <field name="model_id" ref="base.model_res_partner"/>
         <field name="state">code</field>
         <field name="code"><![CDATA[
-contacts = model.search([('x_identity_document_expiration', '!=', False), ('x_identity_document_expiration', '<', datetime.datetime.today().date() + dateutil.relativedelta.relativedelta(days=7))], order='id')
+action = env['ir.actions.server'].search([('path', '=', 'request-identity-document')], limit=1)
+contacts = model.search([('x_identity_document_expiration', '!=', False), ('x_identity_document_expiration', '<', datetime.datetime.today().date() + dateutil.relativedelta.relativedelta(days=7))], order='id') if action else model.browse()
 contacts_with_open_request = env['documents.document'].search_fetch([('partner_id', 'in', contacts.ids), ('x_is_identity_document_request', '!=', False), ('attachment_id', '=', False),], ['partner_id']).mapped('partner_id')
 contacts_to_request = contacts - contacts_with_open_request
 env['ir.cron']._commit_progress(remaining=len(contacts_to_request))
-action = env.ref('accounting_firm.action_server_request_identity_document')
 for i in range(0, len(contacts_to_request), 50):
     batch = contacts_to_request[i:i+50]
     action.with_context(active_model='res.partner', active_ids=batch.ids, from_cron=True).run()

@@ -12,6 +12,7 @@
     <record id="project_task_type_17" model="project.task.type">
         <field name="name">Clean</field>
         <field name="x_color">4</field>
+        <field name="x_is_clean_stage" eval="True"/>
     </record>
     <record id="project_task_type_18" model="project.task.type">
         <field name="name">Ready</field>

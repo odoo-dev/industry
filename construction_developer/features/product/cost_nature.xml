@@ -40,8 +40,9 @@
         <field name="copied" eval="False"/>
         <field name="depends">categ_id,uom_id</field>
         <field name="compute"><![CDATA[
+time_uom = self.env.company.project_time_mode_id
 for record in self:
-    record['x_uom_matches_category'] = record.categ_id.x_cost_nature not in ['equipment', 'labour'] or (record.uom_id and record.uom_id._has_common_reference(self.env.ref('uom.product_uom_hour')))
+    record['x_uom_matches_category'] = record.categ_id.x_cost_nature not in ['equipment', 'labour'] or bool(record.uom_id and time_uom and record.uom_id._has_common_reference(time_uom))
 ]]></field>
     </record>
 

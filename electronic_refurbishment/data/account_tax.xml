@@ -8,6 +8,7 @@
     <field name="description"><![CDATA[<div>VAT Margin Scheme</div>]]></field>
     <field name="invoice_label">VAT Margin Scheme</field>
     <field name="include_base_amount" eval="True"/>
+    <field name="x_is_margin_scheme" eval="True"/>
     <field name="invoice_legal_notes"><![CDATA[<div>VAT Margin Scheme :&nbsp;Supply subject to the special margin scheme. VAT not deductible.</div>]]></field>
   </record>
   <record id="account_tax_2" model="account.tax">
@@ -18,6 +19,7 @@
     <field name="description"><![CDATA[<div>VAT Margin Scheme</div>]]></field>
     <field name="invoice_label">VAT Margin Scheme</field>
     <field name="include_base_amount" eval="True"/>
+    <field name="x_is_margin_scheme" eval="True"/>
     <field name="invoice_legal_notes"><![CDATA[<div>VAT Margin Scheme :&nbsp;Supply subject to the special margin scheme. VAT not deductible.</div>]]></field>
   </record>
 </odoo>

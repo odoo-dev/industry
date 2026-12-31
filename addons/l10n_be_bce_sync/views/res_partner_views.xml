@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="equity_view_partner_form" model="ir.ui.view">
+        <field name="name">res.partner.form.l10n_be_bce_sync</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="equity.equity_view_partner_form"/>
+        <field name="arch" type="xml">
+            <div name="warning_tax" position="after">
+                <div class="alert alert-warning oe_edit_only" role="alert" name="warning_niss" invisible="not l10n_be_bce_same_niss_partner_id">
+                    Potential duplicates:
+                    <field name="l10n_be_bce_same_niss_partner_id" context="{'show_address': False, 'show_identifier': False}"/>
+                    (Same NISS)
+                </div>
+            </div>
+            <div name="identifiers" position="after">
+                <field name="ubo_national_identifier" string="NISS" placeholder="e.g. 85.07.30-033.28"
+                       invisible="is_company or l10n_be_is_bce_company or country_code not in (False, 'BE')"/>
+                <field name="l10n_be_bce_legal_form_id" string="Legal Form" options="{'no_create': True, 'no_open': True}"
+                       invisible="not l10n_be_is_bce_company" readonly="l10n_be_bce_synced"/>
+                <field name="l10n_be_bce_legal_status_id" options="{'no_create': True, 'no_open': True}"
+                       invisible="not l10n_be_is_bce_company" readonly="l10n_be_bce_synced"/>
+                <field name="l10n_be_bce_legal_situation_id" options="{'no_create': True, 'no_open': True}"
+                       invisible="not l10n_be_is_bce_company or not l10n_be_bce_legal_situation_id" readonly="l10n_be_bce_synced"/>
+                <field name="equity_formation_date" string="Incorporation Date"
+                       invisible="not l10n_be_is_bce_company" readonly="l10n_be_bce_synced"/>
+                <field name="l10n_be_bce_establishment_number"
+                       invisible="not parent_id or type == 'contact' or country_code not in (False, 'BE')"/>
+            </div>
+            <field name="category_id" position="after">
+                <field name="l10n_be_bce_nace_ids" widget="many2many_tags" options="{'no_create': True}"
+                       context="{'l10n_be_bce_short_name': True}"
+                       invisible="not l10n_be_is_bce_company" readonly="l10n_be_bce_synced"/>
+                <field name="l10n_be_bce_vat_regime" invisible="not l10n_be_is_bce_company"/>
+                <field name="l10n_be_bce_synced" invisible="not l10n_be_is_bce_company"/>
+                <field name="l10n_be_bce_last_sync" invisible="not l10n_be_bce_last_sync"/>
+            </field>
+            <xpath expr="//field[@name='child_ids']/form//div[@name='div_address']" position="after">
+                <field name="l10n_be_bce_establishment_number" invisible="country_code not in (False, 'BE')"/>
+            </xpath>
+            <page name="equity_ubo" position="before">
+                <page string="Holders" name="l10n_be_bce_holders" invisible="not l10n_be_is_bce_company">
+                    <field name="l10n_be_bce_holder_ids" nolabel="1">
+                        <list editable="bottom" create="0" delete="0" decoration-muted="end_date">
+                            <field name="company_id" column_invisible="True"/>
+                            <field name="name" readonly="1" optional="show"/>
+                            <field name="holder_id" context="{'default_name': name}"/>
+                            <field name="representative_name" readonly="1" optional="show"/>
+                            <field name="representative_id" readonly="not representative_name" context="{'default_name': representative_name}"/>
+                            <field name="function_id" readonly="1"/>
+                            <field name="start_date" readonly="1"/>
+                            <field name="end_date" readonly="1"/>
+                        </list>
+                    </field>
+                </page>
+            </page>
+        </field>
+    </record>
+
+    <record id="action_l10n_be_bce_fetch" model="ir.actions.server">
+        <field name="name">Fetch from BCE/KBO</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="binding_model_id" ref="base.model_res_partner"/>
+        <field name="binding_view_types">form,list</field>
+        <field name="group_ids" eval="[Command.link(ref('base.group_partner_manager'))]"/>
+        <field name="state">code</field>
+        <field name="code">
+            if records:
+                action = records.action_l10n_be_bce_fetch()
+        </field>
+    </record>
+</odoo>

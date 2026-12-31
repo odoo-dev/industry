@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+access_l10n_be_bce_code_user,l10n_be.bce.code.user,l10n_be.bce.code,base.group_user,r,
+access_l10n_be_bce_code_system,l10n_be.bce.code.system,l10n_be.bce.code,base.group_system,crud,
+access_l10n_be_bce_holder_user,l10n_be.bce.holder.user,l10n_be.bce.holder,base.group_user,r,
+access_l10n_be_bce_holder_partner_manager,l10n_be.bce.holder.partner.manager,l10n_be.bce.holder,base.group_partner_manager,crud,
+l10n_be_bce_holder_company_rule,Company BCE holder,l10n_be.bce.holder,,crud,"['|', ('company_id', 'parent_of', company_ids), ('company_id', '=', False)]"

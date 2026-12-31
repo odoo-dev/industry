@@ -1,0 +1,302 @@
+<ReadEnterpriseReply xmlns="http://economie.fgov.be/kbopub/webservices/v1/messages" xmlns:n="http://economie.fgov.be/kbopub/webservices/v1/datamodel">
+  <n:Enterprise>
+    <n:Number>314595348</n:Number>
+    <n:JuridicalSituation>
+      <n:Code>000</n:Code>
+      <n:Description>
+        <n:Value>Situation normale</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Normale toestand</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:ValidityPeriod>
+        <n:Begin>1968-01-01</n:Begin>
+      </n:ValidityPeriod>
+      <n:Status>
+        <n:Code>AC</n:Code>
+        <n:Description>
+          <n:Value>Actif</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Actief</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+      </n:Status>
+    </n:JuridicalSituation>
+    <n:Period>
+      <n:Begin>1968-01-01+01:00</n:Begin>
+    </n:Period>
+    <n:TypeOfEnterprise>ELP</n:TypeOfEnterprise>
+    <n:JuridicalForm>
+      <n:Code>015</n:Code>
+      <n:Description>
+        <n:Value>Société privée à responsabilité limitée</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Besloten vennootschap met beperkte aansprakelijkheid</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:JuridicalFormCAC>
+        <n:Code>610</n:Code>
+        <n:Description>
+          <n:Value>Société à responsabilité limitée</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Besloten vennootschap</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+        <n:CACDate>2020-01-01</n:CACDate>
+      </n:JuridicalFormCAC>
+    </n:JuridicalForm>
+    <n:BusinessUnits>2</n:BusinessUnits>
+    <n:Activity>
+      <n:Code>84130</n:Code>
+      <n:ActivityGroupAdministration>
+        <n:ActivityGroup>006</n:ActivityGroup>
+        <n:Description>
+          <n:Value>Groupe 006</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Groep 006</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+      </n:ActivityGroupAdministration>
+      <n:Version>2025</n:Version>
+      <n:Description>
+        <n:Value>Economic affairs (fr)</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Economic affairs (nl)</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2008-01-01</n:Begin>
+      </n:Period>
+    </n:Activity>
+    <n:Activity>
+      <n:Code>75130</n:Code>
+      <n:ActivityGroupAdministration>
+        <n:ActivityGroup>006</n:ActivityGroup>
+        <n:Description>
+          <n:Value>Groupe 006</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Groep 006</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+      </n:ActivityGroupAdministration>
+      <n:Version>2003</n:Version>
+      <n:Description>
+        <n:Value>Economic affairs (fr)</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Economic affairs (nl)</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2008-01-01</n:Begin>
+      </n:Period>
+    </n:Activity>
+    <n:Activity>
+      <n:Code>62010</n:Code>
+      <n:ActivityGroupAdministration>
+        <n:ActivityGroup>003</n:ActivityGroup>
+        <n:Description>
+          <n:Value>Groupe 003</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Groep 003</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+      </n:ActivityGroupAdministration>
+      <n:Version>2008</n:Version>
+      <n:Description>
+        <n:Value>Programming (fr)</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Programming (nl)</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2008-01-01</n:Begin>
+      </n:Period>
+    </n:Activity>
+    <n:Activity>
+      <n:Code>7220001</n:Code>
+      <n:ActivityGroupAdministration>
+        <n:ActivityGroup>003</n:ActivityGroup>
+        <n:Description>
+          <n:Value>Groupe 003</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Groep 003</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+      </n:ActivityGroupAdministration>
+      <n:Version>2003</n:Version>
+      <n:Description>
+        <n:Value>Programming (fr)</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Programming (nl)</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2008-01-01</n:Begin>
+      </n:Period>
+    </n:Activity>
+    <n:Activity>
+      <n:Code>84112</n:Code>
+      <n:ActivityGroupAdministration>
+        <n:ActivityGroup>001</n:ActivityGroup>
+        <n:Description>
+          <n:Value>Groupe 001</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Groep 001</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+      </n:ActivityGroupAdministration>
+      <n:Version>2008</n:Version>
+      <n:Description>
+        <n:Value>Public administration (fr)</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Public administration (nl)</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2008-01-01</n:Begin>
+      </n:Period>
+    </n:Activity>
+    <n:Activity>
+      <n:Code>75130</n:Code>
+      <n:ActivityGroupAdministration>
+        <n:ActivityGroup>001</n:ActivityGroup>
+        <n:Description>
+          <n:Value>Groupe 001</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Groep 001</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+      </n:ActivityGroupAdministration>
+      <n:Version>2003</n:Version>
+      <n:Description>
+        <n:Value>Economic affairs (fr)</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Economic affairs (nl)</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2008-01-01</n:Begin>
+      </n:Period>
+    </n:Activity>
+    <n:Function>
+      <n:Code>10006</n:Code>
+      <n:Description>
+        <n:Value>Gérant</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Zaakvoerder</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2008-02-07</n:Begin>
+      </n:Period>
+      <n:Person>
+        <n:Surname>Doe</n:Surname>
+        <n:GivenName>Jane</n:GivenName>
+      </n:Person>
+      <n:FunctionCAC>
+        <n:Code>10002</n:Code>
+        <n:Description>
+          <n:Value>Administrateur</n:Value>
+          <n:Language>fr</n:Language>
+        </n:Description>
+        <n:Description>
+          <n:Value>Bestuurder</n:Value>
+          <n:Language>nl</n:Language>
+        </n:Description>
+        <n:CACPeriod>
+          <n:Begin>2020-01-01</n:Begin>
+        </n:CACPeriod>
+      </n:FunctionCAC>
+    </n:Function>
+    <n:Function>
+      <n:Code>10003</n:Code>
+      <n:Description>
+        <n:Value>Représentant permanent</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Vast vertegenwoordiger</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2012-05-31+02:00</n:Begin>
+      </n:Period>
+      <n:Person>
+        <n:Surname>Doe</n:Surname>
+        <n:GivenName>John</n:GivenName>
+      </n:Person>
+      <n:EnterpriseNumber>447757344</n:EnterpriseNumber>
+    </n:Function>
+    <n:Function>
+      <n:Code>10031</n:Code>
+      <n:Description>
+        <n:Value>Représentant légal</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Wettelijk vertegenwoordiger</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2011-12-31</n:Begin>
+      </n:Period>
+      <n:EnterpriseNumber>840781746</n:EnterpriseNumber>
+    </n:Function>
+    <n:Function>
+      <n:Code>10008</n:Code>
+      <n:Description>
+        <n:Value>Syndic</n:Value>
+        <n:Language>fr</n:Language>
+      </n:Description>
+      <n:Description>
+        <n:Value>Syndicus</n:Value>
+        <n:Language>nl</n:Language>
+      </n:Description>
+      <n:Period>
+        <n:Begin>2014-09-08</n:Begin>
+      </n:Period>
+      <n:Person>
+        <n:Surname>Doe</n:Surname>
+        <n:GivenName>Mary</n:GivenName>
+      </n:Person>
+      <n:ProfessionalSyndic>
+        <n:EnterpriseNumber>788006323</n:EnterpriseNumber>
+      </n:ProfessionalSyndic>
+      <n:StrikingOff>2025-08-01</n:StrikingOff>
+    </n:Function>
+  </n:Enterprise>
+</ReadEnterpriseReply>

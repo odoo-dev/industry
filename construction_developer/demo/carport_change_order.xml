@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1" context="{'mail_auto_subscribe_no_notify': True}">
+    <!--
+        Change order on Jessica Martinez's carport: an extra 6 m of gutter sold as a separate SO,
+        delivered to the same site and attached to the carport project, so its work item shows
+        up next to the carport ones.
+    -->
+    <record model="sale.order" id="sale_order_carport_change_order">
+        <field name="partner_id" ref="base_industry_data.res_partner_25"/>
+        <field name="partner_shipping_id" model="sale.order"
+               eval="obj().env.ref('construction_developer.sale_order_carport_jessica_martinez').partner_shipping_id.id"/>
+        <field name="project_id" ref="project_carport_jessica_martinez"/>
+        <field name="user_id" ref="base.user_admin"/>
+    </record>
+    <!-- the BOM is preselected on the line from the product's template BOM -->
+    <record model="sale.order.line" id="sale_order_line_carport_change_order_gutter">
+        <field name="order_id" ref="sale_order_carport_change_order"/>
+        <field name="product_id" ref="product_product_67"/>
+        <field name="product_uom_qty">6.0</field>
+    </record>
+
+    <function name="action_confirm" model="sale.order" eval="[[ref('sale_order_carport_change_order')]]"/>
+    <function name="write" model="sale.order">
+        <value eval="[ref('sale_order_carport_change_order')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=5)}"/>
+    </function>
+</odoo>

@@ -2,8 +2,8 @@
 <odoo noupdate="1" context="{'mail_auto_subscribe_no_notify': True}">
     <!--
         Carport showcase for Jessica Martinez: receive raw materials, confirm a Carport SO,
-        schedule MOs for the WBS gantt, move materials to the worksite, and
-        dropship concrete to site.
+        schedule MOs for the WBS gantt, move materials to the worksite, dropship concrete to site,
+        then record work progress on the MOs and invoice the delivered quantities.
     -->
 
     <!-- receipt from fourth company into WH/Stock -->
@@ -114,6 +114,52 @@
     </record>
     <function name="_onchange_sale_order_template_id" model="sale.order" eval="[[ref('sale_order_carport_jessica_martinez')]]"/>
     <function name="action_confirm" model="sale.order" eval="[[ref('sale_order_carport_jessica_martinez')]]"/>
+    <function name="write" model="sale.order">
+        <value eval="[ref('sale_order_carport_jessica_martinez')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=14)}"/>
+    </function>
+    <function model="ir.model.data" name="_update_xmlids">
+        <value model="project.project" eval="[{'xml_id': 'construction_developer.project_carport_jessica_martinez', 'record': obj().search([('sale_order_id', '=', ref('construction_developer.sale_order_carport_jessica_martinez'))])}]"/>
+    </function>
+
+    <!-- a full day of work per timesheet on the carport since the order -->
+    <record model="account.analytic.line" id="account_analytic_line_carport_1">
+        <field name="date" eval="(DateTime.today() - relativedelta(days=12)).date()"/>
+        <field name="name">Work</field>
+        <field name="employee_id" ref="construction.hr_employee_4"/>
+        <field name="project_id" ref="project_carport_jessica_martinez"/>
+        <field name="task_id" search="[('project_id', '=', ref('project_carport_jessica_martinez'))]"/>
+        <field name="product_uom_id" ref="uom.product_uom_hour"/>
+        <field name="unit_amount">7.6</field>
+    </record>
+    <record model="account.analytic.line" id="account_analytic_line_carport_2">
+        <field name="date" eval="(DateTime.today() - relativedelta(days=9)).date()"/>
+        <field name="name">Work</field>
+        <field name="employee_id" ref="construction.hr_employee_6"/>
+        <field name="project_id" ref="project_carport_jessica_martinez"/>
+        <field name="task_id" search="[('project_id', '=', ref('project_carport_jessica_martinez'))]"/>
+        <field name="product_uom_id" ref="uom.product_uom_hour"/>
+        <field name="unit_amount">7.6</field>
+    </record>
+    <record model="account.analytic.line" id="account_analytic_line_carport_3">
+        <field name="date" eval="(DateTime.today() - relativedelta(days=6)).date()"/>
+        <field name="name">Work</field>
+        <field name="employee_id" ref="construction.hr_employee_4"/>
+        <field name="project_id" ref="project_carport_jessica_martinez"/>
+        <field name="task_id" search="[('project_id', '=', ref('project_carport_jessica_martinez'))]"/>
+        <field name="product_uom_id" ref="uom.product_uom_hour"/>
+        <field name="unit_amount">7.6</field>
+    </record>
+    <record model="account.analytic.line" id="account_analytic_line_carport_4">
+        <field name="date" eval="(DateTime.today() - relativedelta(days=2)).date()"/>
+        <field name="name">Work</field>
+        <field name="employee_id" ref="construction.hr_employee_6"/>
+        <field name="project_id" ref="project_carport_jessica_martinez"/>
+        <field name="task_id" search="[('project_id', '=', ref('project_carport_jessica_martinez'))]"/>
+        <field name="product_uom_id" ref="uom.product_uom_hour"/>
+        <field name="unit_amount">7.6</field>
+    </record>
+
 
 
     <!-- spread the created MOs across the WBS gantt -->
@@ -248,6 +294,7 @@
         <field name="user_id" ref="base.user_admin"/>
         <field name="picking_type_id" ref="stock_picking_type_construction_vendor_on_site_delivery"/>
         <field name="x_delivery_site_id" ref="stock_location_worksite_jessica_martinez"/>
+        <field name="project_id" ref="project_carport_jessica_martinez"/>
     </record>
     <record model="purchase.order.line" id="purchase_order_line_carport_concrete">
         <field name="order_id" ref="purchase_order_carport_concrete_dropship"/>
@@ -258,5 +305,79 @@
     <function name="button_confirm" model="purchase.order" eval="[[ref('purchase_order_carport_concrete_dropship')]]"/>
     <function name="button_validate" model="stock.picking">
         <value model="stock.picking" eval="obj().env.ref('construction_developer.purchase_order_carport_concrete_dropship').picking_ids.ids"/>
+    </function>
+
+    <!-- work progress on the carport MOs, once materials and concrete are on site -->
+    <!-- Ground Preparation: fully produced, done three days ago -->
+    <function name="write" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_61'))]"/>
+        <value eval="{'qty_producing': 12}"/>
+    </function>
+    <function name="set_qty_producing" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_61'))]"/>
+    </function>
+    <function name="button_mark_done" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_61'))]"/>
+    </function>
+    <!-- button_mark_done can return a wizard instead of finishing: fail loudly if the MO is not done -->
+    <function name="ensure_one" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_61')), ('state', '=', 'done')]"/>
+    </function>
+    <function name="write" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_61')), ('state', '=', 'done')]"/>
+        <value eval="{'date_finished': DateTime.now() - relativedelta(days=3)}"/>
+    </function>
+    <!-- Drainage: fully produced, done three days ago -->
+    <function name="write" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_65'))]"/>
+        <value eval="{'qty_producing': 10}"/>
+    </function>
+    <function name="set_qty_producing" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_65'))]"/>
+    </function>
+    <function name="button_mark_done" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_65'))]"/>
+    </function>
+    <!-- button_mark_done can return a wizard instead of finishing: fail loudly if the MO is not done -->
+    <function name="ensure_one" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_65')), ('state', '=', 'done')]"/>
+    </function>
+    <function name="write" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_65')), ('state', '=', 'done')]"/>
+        <value eval="{'date_finished': DateTime.now() - relativedelta(days=3)}"/>
+    </function>
+    <!-- Foundation Footing: 2 out of 4 produced (50% progress) -->
+    <function name="write" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_66'))]"/>
+        <value eval="{'qty_producing': 2}"/>
+    </function>
+    <function name="set_qty_producing" model="mrp.production">
+        <value model="mrp.production" search="[('sale_line_id.order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '=', ref('product_product_66'))]"/>
+    </function>
+
+
+    <!-- invoice the delivered quantities of S00003 -->
+    <record model="sale.advance.payment.inv" id="sale_advance_payment_inv_carport_delivered">
+        <field name="advance_payment_method">delivered</field>
+        <field name="sale_order_ids" eval="[Command.set([ref('sale_order_carport_jessica_martinez')])]"/>
+    </record>
+    <function name="create_invoices" model="sale.advance.payment.inv" eval="[ref('sale_advance_payment_inv_carport_delivered')]"/>
+    <function name="write" model="account.move">
+        <value model="account.move" eval="obj().env.ref('construction_developer.sale_order_carport_jessica_martinez').invoice_ids.ids"/>
+        <value eval="{'invoice_date': DateTime.now() - relativedelta(days=2)}"/>
+    </function>
+    <function name="action_post" model="account.move">
+        <value model="account.move" eval="obj().env.ref('construction_developer.sale_order_carport_jessica_martinez').invoice_ids.ids"/>
+    </function>
+
+
+    <!-- bill the dropshipped concrete (P00005) today, posted and left unpaid -->
+    <function name="action_create_invoice" model="purchase.order" eval="[[ref('purchase_order_carport_concrete_dropship')]]"/>
+    <function name="write" model="account.move">
+        <value model="account.move" eval="obj().env.ref('construction_developer.purchase_order_carport_concrete_dropship').invoice_ids.ids"/>
+        <value eval="{'invoice_date': DateTime.now()}"/>
+    </function>
+    <function name="action_post" model="account.move">
+        <value model="account.move" eval="obj().env.ref('construction_developer.purchase_order_carport_concrete_dropship').invoice_ids.ids"/>
     </function>
 </odoo>

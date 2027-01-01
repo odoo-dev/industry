@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1" context="{'mail_auto_subscribe_no_notify': True}">
+    <!--
+        Contract types on the demo SOs and the architect approving the progress of the projects.
+    -->
+
+    <!-- S00001: fixed price, S00002: open book -->
+    <function name="write" model="sale.order">
+        <value eval="[ref('construction.sale_order_1')]"/>
+        <value eval="{'x_so_contract_type': 'fixed_price'}"/>
+    </function>
+    <function name="write" model="sale.order">
+        <value eval="[ref('construction.sale_order_6')]"/>
+        <value eval="{'x_so_contract_type': 'open_book'}"/>
+    </function>
+
+    <!-- S00003: per line, open book except Foundation Footing (2.3) and Structure (3.1) at fixed price -->
+    <function name="write" model="sale.order">
+        <value eval="[ref('sale_order_carport_jessica_martinez')]"/>
+        <value eval="{'x_so_contract_type': 'per_line'}"/>
+    </function>
+    <function name="write" model="sale.order.line">
+        <value model="sale.order.line" eval="obj().search([('order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', '!=', False)]).ids"/>
+        <value eval="{'x_sol_contract_type': 'open_book'}"/>
+    </function>
+    <function name="write" model="sale.order.line">
+        <value model="sale.order.line" eval="obj().search([('order_id', '=', ref('sale_order_carport_jessica_martinez')), ('product_id', 'in', [ref('product_product_66'), ref('product_product_69')])]).ids"/>
+        <value eval="{'x_sol_contract_type': 'fixed_price'}"/>
+    </function>
+
+    <!-- architect approving the progress of S00002 and the carport -->
+    <record model="res.partner" id="res_partner_architect">
+        <field name="name">Clara Whitfield</field>
+        <field name="function">Architect</field>
+        <field name="email">clara.whitfield@example.com</field>
+    </record>
+    <function name="write" model="project.project">
+        <value eval="[ref('construction.project_project_7'), ref('project_carport_jessica_martinez')]"/>
+        <value eval="{'x_progress_approver': ref('res_partner_architect')}"/>
+    </function>
+</odoo>

@@ -1,6 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <odoo noupdate="1">
     <function model="purchase.order" name="button_confirm" eval="[[ref('purchase_order_1'), ref('purchase_order_2'), ref('purchase_order_3'), ref('purchase_order_4')]]"/>
+    <!-- Restore historical order dates (confirmation sets them to now) -->
+    <function model="purchase.order" name="write">
+        <value eval="[ref('purchase_order_1')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=40), 'date_approve': DateTime.now() - relativedelta(days=40)}"/>
+    </function>
+    <function model="purchase.order" name="write">
+        <value eval="[ref('purchase_order_2')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=33), 'date_approve': DateTime.now() - relativedelta(days=33)}"/>
+    </function>
+    <function model="purchase.order" name="write">
+        <value eval="[ref('purchase_order_3')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=27), 'date_approve': DateTime.now() - relativedelta(days=27)}"/>
+    </function>
+    <function model="purchase.order" name="write">
+        <value eval="[ref('purchase_order_4')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=20), 'date_approve': DateTime.now() - relativedelta(days=20)}"/>
+    </function>
     <function name="button_validate" model="stock.picking">
         <value model="stock.picking" eval="
         (
@@ -10,12 +27,34 @@
             obj().env.ref('construction.purchase_order_4')
         ).reference_ids.picking_ids.ids"/>
     </function>
+    <!-- Receipts are done two days after their purchase order -->
+    <function model="stock.picking" name="write">
+        <value model="stock.picking" eval="obj().env.ref('construction.purchase_order_1').picking_ids.ids"/>
+        <value eval="{'date_done': DateTime.now() - relativedelta(days=38)}"/>
+    </function>
+    <function model="stock.picking" name="write">
+        <value model="stock.picking" eval="obj().env.ref('construction.purchase_order_2').picking_ids.ids"/>
+        <value eval="{'date_done': DateTime.now() - relativedelta(days=31)}"/>
+    </function>
+    <function model="stock.picking" name="write">
+        <value model="stock.picking" eval="obj().env.ref('construction.purchase_order_3').picking_ids.ids"/>
+        <value eval="{'date_done': DateTime.now() - relativedelta(days=25)}"/>
+    </function>
+    <function model="stock.picking" name="write">
+        <value model="stock.picking" eval="obj().env.ref('construction.purchase_order_4').picking_ids.ids"/>
+        <value eval="{'date_done': DateTime.now() - relativedelta(days=18)}"/>
+    </function>
 
     <!-- Create and validates invoices-->
     <function model="purchase.order" name="action_create_invoice" eval="[[ref('purchase_order_2'), ref('purchase_order_3'), ref('purchase_order_4')]]"/>
     <function model="account.move" name="write">
-        <value model="account.move" eval="obj().env.ref('construction.purchase_order_4').invoice_ids.ids"/>
-        <value eval="{'invoice_date': DateTime.now()}"/>
+        <value model="account.move" eval="(
+                obj().env.ref('construction.purchase_order_2') +
+                obj().env.ref('construction.purchase_order_3') +
+                obj().env.ref('construction.purchase_order_4')
+            ).invoice_ids.ids
+        "/>
+        <value eval="{'invoice_date': DateTime.now() - relativedelta(days=18)}"/>
     </function>
     <function model="account.move" name="action_post">
         <value model="account.move" eval="
@@ -36,4 +75,25 @@
         <value model="stock.picking" eval="obj().search([('sale_id', '=', obj().env.ref('construction.sale_order_6').id), ('backorder_id', '=', False)], limit=1).id"/>
         <value eval="{'date_done': DateTime.now() - relativedelta(months=1)}"/>
     </function>
+
+    <!-- XML IDs on the S00002 down payment and the P00002-P00004 vendor bill (grouped into one bill, same vendor) -->
+    <function model="ir.model.data" name="_update_xmlids">
+        <value model="account.move" eval="[
+            {'xml_id': 'construction.account_move_down_payment_s00002', 'record': obj().env.ref('construction.sale_order_6').invoice_ids},
+            {'xml_id': 'construction.account_move_vendor_bill_p00002', 'record': obj().env.ref('construction.purchase_order_2').invoice_ids},
+        ]"/>
+    </function>
+
+    <!-- Register their payments two weeks ago -->
+    <record model="account.payment.register" id="account_payment_register_down_payment_s00002"
+            context="{'active_model': 'account.move', 'active_ids': [ref('account_move_down_payment_s00002')]}">
+        <field name="payment_date" eval="DateTime.now() - relativedelta(days=14)"/>
+    </record>
+    <function model="account.payment.register" name="action_create_payments" eval="[ref('account_payment_register_down_payment_s00002')]"/>
+
+    <record model="account.payment.register" id="account_payment_register_vendor_bill_p00002"
+            context="{'active_model': 'account.move', 'active_ids': [ref('account_move_vendor_bill_p00002')]}">
+        <field name="payment_date" eval="DateTime.now() - relativedelta(days=14)"/>
+    </record>
+    <function model="account.payment.register" name="action_create_payments" eval="[ref('account_payment_register_vendor_bill_p00002')]"/>
 </odoo>

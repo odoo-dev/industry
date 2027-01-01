@@ -15,7 +15,6 @@
     <record model="product.product" id="product_product_61" forcecreate="0">
         <field name="default_code">02.4.15.005</field>
         <field name="product_tmpl_id" ref="product_template_62"/>
-        <field name="standard_price">41.0</field>
         <field name="is_favorite" eval="True"/>
     </record>
 
@@ -70,7 +69,6 @@
     <record model="product.product" id="product_product_69" forcecreate="0">
         <field name="default_code">08.6.10.001</field>
         <field name="product_tmpl_id" ref="product_template_70"/>
-        <field name="standard_price">313.5</field>
         <field name="is_favorite" eval="True"/>
     </record>
 
@@ -120,7 +118,6 @@
     <record model="product.product" id="product_product_68" forcecreate="0">
         <field name="default_code">08.2.25.020</field>
         <field name="product_tmpl_id" ref="product_template_69"/>
-        <field name="standard_price">21.65</field>
         <field name="is_favorite" eval="True"/>
     </record>
 
@@ -165,7 +162,6 @@
     <record model="product.product" id="product_product_67" forcecreate="0">
         <field name="default_code">04.3.30.010</field>
         <field name="product_tmpl_id" ref="product_template_68"/>
-        <field name="standard_price">15.75</field>
         <field name="is_favorite" eval="True"/>
     </record>
 
@@ -211,7 +207,6 @@
         <field name="default_code">02.1.20.001</field>
         <field name="product_tmpl_id" ref="product_template_66"/>
         <field name="barcode">02.1.20.001</field>
-        <field name="standard_price">15.75</field>
         <field name="is_favorite" eval="True"/>
     </record>
 
@@ -259,7 +254,6 @@
     <record model="product.product" id="product_product_66" forcecreate="0">
         <field name="default_code">03.2.10.015</field>
         <field name="product_tmpl_id" ref="product_template_67"/>
-        <field name="standard_price">81.0</field>
         <field name="is_favorite" eval="True"/>
     </record>
 
@@ -293,4 +287,24 @@
         <field name="bom_id" ref="mrp_bom_6"/>
         <field name="product_qty">0.05</field>
     </record>
+
+    <!-- Compute product costs from BoMs -->
+    <function name="button_bom_cost" model="product.template">
+        <value eval="[ref('product_template_62')]"/>
+    </function>
+    <function name="button_bom_cost" model="product.template">
+        <value eval="[ref('product_template_70')]"/>
+    </function>
+    <function name="button_bom_cost" model="product.template">
+        <value eval="[ref('product_template_69')]"/>
+    </function>
+    <function name="button_bom_cost" model="product.template">
+        <value eval="[ref('product_template_68')]"/>
+    </function>
+    <function name="button_bom_cost" model="product.template">
+        <value eval="[ref('product_template_66')]"/>
+    </function>
+    <function name="button_bom_cost" model="product.template">
+        <value eval="[ref('product_template_67')]"/>
+    </function>
 </odoo>

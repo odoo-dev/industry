@@ -1,6 +1,6 @@
 {
     'name': 'General Contractor',
-    'version': '1.11',
+    'version': '1.12',
     'category': 'Construction',
     'depends': [
         'base_industry_data',

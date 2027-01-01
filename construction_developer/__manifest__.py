@@ -1,6 +1,6 @@
 {
     'name': 'Property Developer',
-    'version': '2.16',
+    'version': '2.17',
     'category': 'Construction',
     'depends': [
         'base_industry_data',
@@ -20,6 +20,7 @@
 
         'features/remarks/project_project.xml',
         'features/remarks/project_task.xml',
+        'features/remarks/close_on_stage.xml',
         'features/remarks/menus_and_task_override.xml',
         'data/project_tags.xml',
 
@@ -64,6 +65,9 @@
         'demo/res_company.xml',
         'demo/project_project.xml',
         'demo/carport_showcase.xml',
+        'demo/sale_order.xml',
+        'demo/carport_change_order.xml',
+        'demo/cost_change.xml',
         'demo/remarks.xml',
         'demo/ir_attachment.xml',
     ],

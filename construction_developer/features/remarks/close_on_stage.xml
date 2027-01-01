@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+    <!--
+        This feature closes remarks automatically: moving a remark task to the Done or Cancelled
+        stage sets its state to Done or Cancelled. Normal tasks are not affected.
+        Limitation: only the Done and Cancelled stages of this module trigger it, so remarks
+        projects using their own stages are not covered.
+    -->
+
+    <record model="ir.actions.server" id="action_remark_set_state_done">
+        <field name="name">Construction Developer: Set Remark State to Done</field>
+        <field name="model_id" ref="project.model_project_task"/>
+        <field name="state">object_write</field>
+        <field name="update_path">state</field>
+        <field name="update_field_id" ref="project.field_project_task__state"/>
+        <field name="evaluation_type">value</field>
+        <field name="selection_value" ref="project.selection__project_task__state__1_done"/>
+        <field name="value">1_done</field>
+    </record>
+
+    <record model="ir.actions.server" id="action_remark_set_state_canceled">
+        <field name="name">Construction Developer: Set Remark State to Cancelled</field>
+        <field name="model_id" ref="project.model_project_task"/>
+        <field name="state">object_write</field>
+        <field name="update_path">state</field>
+        <field name="update_field_id" ref="project.field_project_task__state"/>
+        <field name="evaluation_type">value</field>
+        <field name="selection_value" ref="project.selection__project_task__state__1_canceled"/>
+        <field name="value">1_canceled</field>
+    </record>
+
+    <record model="base.automation" id="automation_remark_close_on_done_stage">
+        <field name="name">Construction Developer: Close Remark on Done Stage</field>
+        <field name="model_id" ref="project.model_project_task"/>
+        <field name="trigger">on_stage_set</field>
+        <field name="trg_field_ref" ref="construction.planning_project_stage_3"/>
+        <field name="trigger_field_ids" eval="[(6, 0, [ref('project.field_project_task__stage_id')])]"/>
+        <field name="filter_domain" eval="[('x_is_remark', '!=', False), ('stage_id', '=', ref('construction.planning_project_stage_3'))]"/>
+        <field name="action_server_ids" eval="[(6, 0, [ref('action_remark_set_state_done')])]"/>
+    </record>
+
+    <record model="base.automation" id="automation_remark_close_on_canceled_stage">
+        <field name="name">Construction Developer: Close Remark on Cancelled Stage</field>
+        <field name="model_id" ref="project.model_project_task"/>
+        <field name="trigger">on_stage_set</field>
+        <field name="trg_field_ref" ref="construction.planning_project_stage_4"/>
+        <field name="trigger_field_ids" eval="[(6, 0, [ref('project.field_project_task__stage_id')])]"/>
+        <field name="filter_domain" eval="[('x_is_remark', '!=', False), ('stage_id', '=', ref('construction.planning_project_stage_4'))]"/>
+        <field name="action_server_ids" eval="[(6, 0, [ref('action_remark_set_state_canceled')])]"/>
+    </record>
+</odoo>

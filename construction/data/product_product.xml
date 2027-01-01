@@ -230,7 +230,7 @@
     </record>
     <record id="product_product_79" model="product.product" forcecreate="0">
         <field name="product_tmpl_id" ref="product_template_79"/>
-        <field name="standard_price" model="product.template" eval="0.66666666666 * obj().env.ref('construction.product_template_79').list_price"/>
+        <field name="standard_price">400.0</field>
     </record>
     <record id="product_product_80" model="product.product" forcecreate="0">
         <field name="product_tmpl_id" ref="product_template_80"/>

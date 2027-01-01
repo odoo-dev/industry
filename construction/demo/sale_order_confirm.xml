@@ -4,12 +4,20 @@
     <!-- Confirm sale orders and assign XML IDs to their created projects -->
     <!-- S00001 -->
     <function name="action_confirm" model="sale.order" eval="[[ref('sale_order_1')]]"/>
+    <function name="write" model="sale.order">
+        <value eval="[ref('sale_order_1')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=42)}"/>
+    </function>
     <function model="ir.model.data" name="_update_xmlids">
         <value model="project.project" eval="[{'xml_id': 'construction.project_project_4', 'record': obj().search([('sale_order_id', '=', ref('construction.sale_order_1'))])}]"/>
     </function>
 
     <!-- S00002 -->
     <function name="action_confirm" model="sale.order" eval="[[ref('sale_order_6')]]"/>
+    <function name="write" model="sale.order">
+        <value eval="[ref('sale_order_6')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=35)}"/>
+    </function>
     <function model="ir.model.data" name="_update_xmlids">
         <value model="project.project" eval="[{'xml_id': 'construction.project_project_7', 'record': obj().search([('sale_order_id', '=', ref('construction.sale_order_6'))])}]"/>
     </function>
@@ -35,6 +43,10 @@
     <function name="create_invoices" model="sale.advance.payment.inv" eval="[ref('sale_advance_payment_inv_2')]"/>
 
     <!-- Validate invoices -->
+    <function model="account.move" name="write">
+        <value model="account.move" eval="obj().env.ref('construction.sale_order_6').invoice_ids.ids"/>
+        <value eval="{'invoice_date': DateTime.now() - relativedelta(days=34)}"/>
+    </function>
     <function model="account.move" name="action_post">
         <value model="account.move" eval="obj().env.ref('construction.sale_order_6').invoice_ids.ids"/>
     </function>

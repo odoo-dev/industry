@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo noupdate="1" context="{'mail_auto_subscribe_no_notify': True}">
+    <!--
+        Quote waiting with a cost change: a Carport quote is sent to Matte Finish, then the Steel Beam
+        gets more expensive on a new purchase order, so the Structure line of the quote has to be
+        checked against its updated BOM cost.
+    -->
+
+    <!-- customer of the Wooden Terrace lead, which had none -->
+    <record model="res.partner" id="res_partner_matte_finish">
+        <field name="name">Matte Finish</field>
+        <field name="email">m.finish@interiors.com</field>
+    </record>
+    <function name="write" model="crm.lead">
+        <value eval="[ref('construction.crm_lead_14')]"/>
+        <value eval="{'partner_id': ref('res_partner_matte_finish')}"/>
+    </function>
+
+    <!-- S00005: Carport quote, sent three days ago -->
+    <record model="sale.order" id="sale_order_cost_change_matte_finish">
+        <field name="partner_id" ref="res_partner_matte_finish"/>
+        <field name="opportunity_id" ref="construction.crm_lead_14"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="sale_order_template_id" ref="sale_order_template_2"/>
+    </record>
+    <function name="_onchange_sale_order_template_id" model="sale.order" eval="[[ref('sale_order_cost_change_matte_finish')]]"/>
+    <function name="write" model="sale.order">
+        <value eval="[ref('sale_order_cost_change_matte_finish')]"/>
+        <value eval="{'state': 'sent', 'date_order': DateTime.now() - relativedelta(days=3)}"/>
+    </function>
+
+    <!-- P00006: Steel Beam bought at 115 instead of 100 yesterday, which updates its cost -->
+    <record model="purchase.order" id="purchase_order_cost_change_steel_beam">
+        <field name="partner_id" ref="base_industry_data.res_partner_34"/>
+        <field name="user_id" ref="base.user_admin"/>
+    </record>
+    <record model="purchase.order.line" id="purchase_order_line_cost_change_steel_beam">
+        <field name="order_id" ref="purchase_order_cost_change_steel_beam"/>
+        <field name="product_id" ref="product_product_75"/>
+        <field name="product_qty">30.0</field>
+        <field name="price_unit">115.0</field>
+    </record>
+    <function name="button_confirm" model="purchase.order" eval="[[ref('purchase_order_cost_change_steel_beam')]]"/>
+    <function name="write" model="purchase.order">
+        <value eval="[ref('purchase_order_cost_change_steel_beam')]"/>
+        <value eval="{'date_order': DateTime.now() - relativedelta(days=1), 'date_approve': DateTime.now() - relativedelta(days=1)}"/>
+    </function>
+
+    <!-- flag the Structure line so "Check Cost Changes" proposes the new BOM cost -->
+    <function name="write" model="sale.order.line">
+        <value model="sale.order.line" search="[('order_id', '=', ref('sale_order_cost_change_matte_finish')), ('product_id', '=', ref('product_product_69'))]"/>
+        <value eval="{'x_different_bom_cost': True}"/>
+    </function>
+</odoo>
